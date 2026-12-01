@@ -1941,8 +1941,8 @@
 "files": [
 "AlGreen-01"
 ],
-"fact": null,
-"source": null
+"fact": "\"Let's Get Married\" is on Livin' for You, Al Green's 1973 album for Hi Records, made with longtime producer Willie Mitchell. The song was also released as a single. The album topped Billboard's soul albums chart.",
+"source": "https://en.wikipedia.org/wiki/Livin%27_for_You"
 },
 {
 "artist": "Al Green",
@@ -2280,8 +2280,8 @@
 "files": [
 "AlanisMorissette-01"
 ],
-"fact": null,
-"source": null
+"fact": "Alanis Morissette wrote \"Ironic\" with producer Glen Ballard for her 1995 album Jagged Little Pill. The video, directed by Stephane Sednaoui, shows Morissette on a snowy road trip with several versions of herself in the same car. The song earned Grammy nominations in 1997, including Record of the Year.",
+"source": "https://en.wikipedia.org/wiki/Ironic_(song)"
 },
 {
 "artist": "Alanis Morissette",
@@ -3362,8 +3362,8 @@
 "files": [
 "AliciaKeys-02"
 ],
-"fact": null,
-"source": null
+"fact": "Alicia Keys wrote \"Un-Thinkable (I'm Ready)\" with collaborators including Drake and producer Noah \"40\" Shebib. It appears on The Element of Freedom from 2009 and spent more than two months at No. 1 on Billboard's R&B/Hip-Hop chart. A remix added Drake as a featured artist.",
+"source": "https://en.wikipedia.org/wiki/Un-Thinkable_(I%27m_Ready)"
 },
 {
 "artist": "Aliotta haynes Jeremiah",
@@ -3676,6 +3676,18 @@
 ],
 "fact": "\"Dreams Tonite\" is the second track on Alvvays' 2017 album Antisocialites and was released as a single in July 2017. Molly Rankin and Alec O'Hanley wrote all the album's songs, and the song earned a 2018 SOCAN Songwriting Prize nomination.",
 "source": "https://en.wikipedia.org/wiki/Antisocialites"
+},
+{
+"artist": "Alvvays",
+"title": "Easy On Your Own",
+"album": "Blue Rev",
+"year": 2022,
+"station": "WCYT",
+"files": [
+"Alvvays-11"
+],
+"fact": "Alvvays' song is officially titled \"Easy on Your Own?\" (with a question mark) and appears as the second track on the band's 2022 album Blue Rev. Singer Molly Rankin wrote it about feeling unmoored after leaving school, opening with the line \"I dropped out of college, education's a dull knife.\"",
+"source": "https://stereogum.com/2195757/alvvays-easy-on-your-own/music"
 },
 {
 "artist": "Alvvays",
@@ -5847,8 +5859,8 @@
 "files": [
 "ANIMALC-18"
 ],
-"fact": null,
-"source": null
+"fact": "\"My Girls\" is from Animal Collective's 2009 album Merriweather Post Pavilion. It resembles \"Your Love,\" an early house music classic by Frankie Knuckles and Jamie Principle, and the band called it \"House\" while playing it on tour. Pitchfork named it the best song of 2009.",
+"source": "https://en.wikipedia.org/wiki/My_Girls_(Animal_Collective_song)"
 },
 {
 "artist": "Animal Collective",
@@ -10896,8 +10908,8 @@
 "files": [
 "BEACHH-38"
 ],
-"fact": null,
-"source": null
+"fact": "This opens 7, Beach House's seventh album, released in 2018. For that record the Baltimore duo worked with Peter Kember, also known as Sonic Boom of the band Spacemen 3, and touring drummer James Barone.",
+"source": "https://stereogum.com/1993074/premature-evaluation-beach-house-7/reviews/premature-evaluation"
 },
 {
 "artist": "Beach House",
@@ -11675,8 +11687,8 @@
 "files": [
 "BeatHappening-00"
 ],
-"fact": null,
-"source": null
+"fact": "At more than nine minutes, \"Godsend\" is the longest song on You Turn Me On, the 1992 album by Beat Happening of Olympia, Washington. Stuart Moxham of Young Marble Giants and Steve Fisk shared production duties on the record. It was released by K Records, the label run by band member Calvin Johnson, along with Sub Pop.",
+"source": "https://en.wikipedia.org/wiki/You_Turn_Me_On"
 },
 {
 "artist": "Beat Happening",
@@ -12219,8 +12231,8 @@
 "files": [
 "BECK-25"
 ],
-"fact": null,
-"source": null
+"fact": "This is the title track of Beck's 2008 album, which he co-produced with Danger Mouse. The record has a 1960s-flavored sound and is a compact one at about 33 minutes long.",
+"source": "https://en.wikipedia.org/wiki/Modern_Guilt"
 },
 {
 "artist": "Beck",
@@ -14835,8 +14847,8 @@
 "files": [
 "BigThief-02"
 ],
-"fact": null,
-"source": null
+"fact": "This was one of the early singles from Big Thief's 20-song double album Dragon New Warm Mountain I Believe in You. The band wrote and recorded far more than they used, cutting 45 finished songs down to 20. The sessions took place in several parts of the country, including a studio high in the Colorado Rockies.",
+"source": "https://en.wikipedia.org/wiki/Dragon_New_Warm_Mountain_I_Believe_in_You"
 },
 {
 "artist": "Big Thief",
@@ -15572,8 +15584,8 @@
 "files": [
 "BillyJoel-04"
 ],
-"fact": null,
-"source": null
+"fact": "Billy Joel wrote \"And So It Goes\" in 1983, but it didn't come out until 1989, when it closed his album Storm Front. The quiet ballad has since become popular with vocal groups; the King's Singers recorded an arrangement by Bob Chilcott, and school choirs often perform it.",
+"source": "https://en.wikipedia.org/wiki/And_So_It_Goes"
 },
 {
 "artist": "Billy Joel",
@@ -15657,8 +15669,8 @@
 "files": [
 "BillyJoel-12"
 ],
-"fact": null,
-"source": null
+"fact": "Peter Cetera and Donnie Dacus of the band Chicago sing backing vocals on \"My Life,\" from Billy Joel's 1978 album 52nd Street. The single became a top-five hit on the Billboard Hot 100. A version of the song, sung by a different vocalist, was later used as the theme for the TV sitcom Bosom Buddies.",
+"source": "https://en.wikipedia.org/wiki/My_Life_(Billy_Joel_song)"
 },
 {
 "artist": "Billy Joel",
@@ -19425,8 +19437,8 @@
 "files": [
 "BobSeger-12"
 ],
-"fact": null,
-"source": null
+"fact": "Bob Seger has said the chorus of \"Hollywood Nights\" popped into his head while he was driving around the Hollywood Hills. The song appears on his 1978 album Stranger in Town. As a single, it climbed to No. 12 on the Billboard Hot 100.",
+"source": "https://en.wikipedia.org/wiki/Hollywood_Nights"
 },
 {
 "artist": "Bob Seger & The Silver Bullet Band",
@@ -24504,8 +24516,8 @@
 "files": [
 "CALIFONE-02"
 ],
-"fact": null,
-"source": null
+"fact": "Califone's \"The Orchids,\" from the 2006 album Roots & Crowns, is a cover of a song by the English group Psychic TV. Frontman Tim Rutili has said that listening to the original over and over made him want to start writing songs again, and it helped spark the album.",
+"source": "https://en.wikipedia.org/wiki/Roots_%26_Crowns"
 },
 {
 "artist": "Calvin Harris",
@@ -25730,8 +25742,8 @@
 "files": [
 "CarolinePolachek-04"
 ],
-"fact": null,
-"source": null
+"fact": "Part of this collaboration was recorded at 6 a.m. in Grimes' bedroom. Polachek got Dido involved by writing her a letter, and the two then wrote and recorded the rest of the song on the lawn at Dido's Los Angeles home.",
+"source": "https://thelineofbestfit.com/news/caroline-polachek-got-dido-on-her-album-after-writing-her-a-letter"
 },
 {
 "artist": "Caroline Polachek",
@@ -26584,8 +26596,8 @@
 "files": [
 "CATP-17"
 ],
-"fact": null,
-"source": null
+"fact": "\"Top Expert\" comes from You Are Free, the 2003 Cat Power album led by singer-songwriter Chan Marshall. Adam Kasper engineered and mixed the record. Its guest list includes Dave Grohl, Eddie Vedder and violinist Warren Ellis of Dirty Three.",
+"source": "https://en.wikipedia.org/wiki/You_Are_Free"
 },
 {
 "artist": "Cat Power",
@@ -29212,8 +29224,8 @@
 "files": [
 "Chordettes-02"
 ],
-"fact": null,
-"source": null
+"fact": "The Chordettes had a top-five U.S. hit with \"Born to Be with You\" in 1956. Songwriter Don Robertson wrote it, and it came out on Cadence Records, the label founded by bandleader Archie Bleyer. Bing Crosby also took a turn at the song that same year.",
+"source": "https://en.wikipedia.org/wiki/Born_to_Be_with_You_(song)"
 },
 {
 "artist": "Chordettes",
@@ -32301,8 +32313,8 @@
 "files": [
 "CountingCrows-04"
 ],
-"fact": null,
-"source": null
+"fact": "\"She Don't Want Nobody Near\" was a previously unreleased song included on Films About Ghosts, the 2003 best-of collection from Counting Crows. It was also released as a single to go along with the compilation.",
+"source": "https://en.wikipedia.org/wiki/She_Don%27t_Want_Nobody_Near"
 },
 {
 "artist": "Courting",
@@ -40483,8 +40495,8 @@
 "files": [
 "DinosaurJr-01"
 ],
-"fact": null,
-"source": null
+"fact": "\"Almost Ready\" opens Beyond, Dinosaur Jr.'s 2007 album. It was the first record in nearly two decades from the original lineup of J Mascis, Lou Barlow and Murph, who had reunited to play live before making new music together.",
+"source": "https://en.wikipedia.org/wiki/Beyond_(Dinosaur_Jr._album)"
 },
 {
 "artist": "Dinosaur Jr.",
@@ -43900,8 +43912,8 @@
 "files": [
 "Eartheater-00"
 ],
-"fact": null,
-"source": null
+"fact": "Eartheater co-produced this track with frequent collaborator Sega Bodega. It was released in 2023 as the lead single from the album Powders.",
+"source": "https://stereogum.com/2234050/eartheater-pure-smile-snake-venom/music"
 },
 {
 "artist": "East Cameron Folkcore",
@@ -45238,8 +45250,8 @@
 "ELLIOTTS-25",
 "ElliottSmith-25"
 ],
-"fact": null,
-"source": null
+"fact": "\"Everything Reminds Me of Her\" is on Figure 8, Elliott Smith's 2000 album on DreamWorks. Smith produced it with Rob Schnapf and Tom Rothrock, with sessions in Los Angeles and at Abbey Road Studios in London. Smith played most of the instruments on the album.",
+"source": "https://en.wikipedia.org/wiki/Figure_8_(album)"
 },
 {
 "artist": "Elliott Smith",
@@ -46687,8 +46699,8 @@
 "files": [
 "EnriqueIglesias-00"
 ],
-"fact": null,
-"source": null
+"fact": "Enrique Iglesias wrote \"Hero\" with Paul Barry and Mark Taylor, who also produced it, for the 2001 album Escape. The song went to No. 1 in the UK. Its music video stars Iglesias with actors Jennifer Love Hewitt and Mickey Rourke.",
+"source": "https://en.wikipedia.org/wiki/Hero_(Enrique_Iglesias_song)"
 },
 {
 "artist": "Enrique Iglesias",
@@ -47202,8 +47214,8 @@
 "files": [
 "ErykahBadu-01"
 ],
-"fact": null,
-"source": null
+"fact": "\"Penitentiary Philosophy\" opens Mama's Gun, Erykah Badu's second studio album, released in 2000. She wrote it with James Poyser, Questlove and bassist Pino Palladino. Sessions for the album took place at Electric Lady Studios in New York, with help from members of the Soulquarians collective.",
+"source": "https://en.wikipedia.org/wiki/Mama%27s_Gun"
 },
 {
 "artist": "Erykah Badu",
@@ -47313,8 +47325,8 @@
 "files": [
 "EstherWilliams-00"
 ],
-"fact": null,
-"source": null
+"fact": "\"Last Night Changed It All\" appears on Esther Williams' 1976 album Let Me Show You on the Friends & Co. label. The soulful track became a lasting DJ favorite for its breakbeat. It has since been sampled by hip-hop acts, including De La Soul and Boogie Down Productions.",
+"source": "https://honestjons.com/shop/label/Friends_And_Co"
 },
 {
 "artist": "Ethel Cain",
@@ -55037,8 +55049,8 @@
 "files": [
 "Genesis-03"
 ],
-"fact": null,
-"source": null
+"fact": "Phil Collins wrote \"Misunderstanding\" for the 1980 Genesis album Duke. It reached No. 14 on the Billboard Hot 100, and it did even better in Canada, where it went to No. 1.",
+"source": "https://en.wikipedia.org/wiki/Misunderstanding_(Genesis_song)"
 },
 {
 "artist": "Genesis",
@@ -59122,8 +59134,8 @@
 "files": [
 "Haim-09"
 ],
-"fact": null,
-"source": null
+"fact": "\"Falling\" is the opening track on Days Are Gone, the 2013 debut album from sisters Este, Danielle and Alana Haim. It was released as a single earlier that year and reached the UK top 40. Tabitha Denholm directed the music video.",
+"source": "https://en.wikipedia.org/wiki/Falling_(Haim_song)"
 },
 {
 "artist": "Haim",
@@ -59374,8 +59386,8 @@
 "files": [
 "HallOates-13"
 ],
-"fact": null,
-"source": null
+"fact": "Daryl Hall wrote \"Kiss on My List\" with Janna Allen, the sister of his longtime partner Sara Allen, and it was originally meant for Janna to sing. It was Janna's first try at songwriting. Hall & Oates put it on their album Voices, and it became their second No. 1 on the Billboard Hot 100 in 1981.",
+"source": "https://en.wikipedia.org/wiki/Kiss_on_My_List"
 },
 {
 "artist": "Hall & Oates",
@@ -66137,8 +66149,8 @@
 "files": [
 "JanetJackson-05"
 ],
-"fact": null,
-"source": null
+"fact": "Janet Jackson wrote and produced this 1993 hit with Jimmy Jam and Terry Lewis, building it around a sample of James Brown's \"Papa Don't Take No Mess.\" Jam and Lewis pushed to make it the first single from the album. It spent eight weeks at No. 1 on the Billboard Hot 100 and won a Grammy for Best R&B Song.",
+"source": "https://en.wikipedia.org/wiki/That%27s_the_Way_Love_Goes_(Janet_Jackson_song)"
 },
 {
 "artist": "Janet Jackson",
@@ -73384,8 +73396,8 @@
 "files": [
 "KennyLoggins-05"
 ],
-"fact": null,
-"source": null
+"fact": "Kenny Loggins wrote this song with Melissa Manchester and hoped to sing it with her, but their record contracts got in the way. Stevie Nicks sang the duet instead, on Loggins' 1978 album Nightwatch, although she wasn't officially credited on the single. It reached No. 5 on the Billboard Hot 100.",
+"source": "https://en.wikipedia.org/wiki/Whenever_I_Call_You_%22Friend%22"
 },
 {
 "artist": "Kenny Rogers",
@@ -75330,8 +75342,8 @@
 "files": [
 "KingGizzard-24"
 ],
-"fact": null,
-"source": null
+"fact": "This opens The Silver Cord, a synth-driven 2023 album from the Australian band. The record came in two versions, and on the extended one this song stretches to about 20 minutes. The title refers to Theia, the ancient body that scientists hypothesize collided with early Earth and led to the Moon's formation.",
+"source": "https://stereogum.com/2237851/king-gizzard-the-lizard-wizard-theia-the-silver-cord-set/music"
 },
 {
 "artist": "King Gizzard & The Lizard Wizard",
@@ -77131,8 +77143,8 @@
 "files": [
 "KURTV-24"
 ],
-"fact": null,
-"source": null
+"fact": "This is Kurt Vile's cover of a song by John Prine, whom Vile has called a longtime hero. It opens Vile's 2020 EP Speed, Sound, Lonely KV, which also features a duet with Prine on \"How Lucky.\" The EP was recorded in sessions spread over four years in Nashville.",
+"source": "https://exclaim.ca/music/article/kurt_vile_duets_with_john_prine_on_new_ep"
 },
 {
 "artist": "Kurt Vile",
@@ -80160,8 +80172,8 @@
 "files": [
 "LionelRichie-06"
 ],
-"fact": null,
-"source": null
+"fact": "Lionel Richie wrote \"Say You, Say Me\" for the 1985 film White Nights, and it won the Academy Award for Best Original Song. The hit was left off the movie's soundtrack album and later appeared on Richie's own album Dancing on the Ceiling.",
+"source": "https://en.wikipedia.org/wiki/Say_You,_Say_Me"
 },
 {
 "artist": "Lionel Richie",
@@ -82874,8 +82886,8 @@
 "files": [
 "M-00"
 ],
-"fact": null,
-"source": null
+"fact": "M was the project of British musician Robin Scott, who wrote and produced \"Pop Muzik.\" It was recorded at Mountain Studios in Montreux, Switzerland. The song reached No. 2 in the UK and went on to top the Billboard Hot 100 in the U.S. in 1979.",
+"source": "https://en.wikipedia.org/wiki/Pop_Muzik"
 },
 {
 "artist": "M(h)aol ~pronounced Male~",
@@ -84540,8 +84552,8 @@
 "files": [
 "MAGNOLIAE-01"
 ],
-"fact": null,
-"source": null
+"fact": "This track appears on What Comes After the Blues, an album by Magnolia Electric Co., the band led by songwriter Jason Molina. A mournful trumpet takes center stage over the country-style guitar and piano, and reviewers have singled the song out as a highlight.",
+"source": "https://www.treblezine.com/reviews/magnolia-electric-co-what-comes-after-the-blues/"
 },
 {
 "artist": "Magnolia Electric Co.",
@@ -86378,8 +86390,8 @@
 "MAZZYS-02",
 "MazzyStar-00"
 ],
-"fact": null,
-"source": null
+"fact": "\"Into Dust\" is a hushed, acoustic track from Mazzy Star's 1993 album So Tonight That I Might See, with words by singer Hope Sandoval and production by David Roback. It found a new audience years later through TV and advertising. After appearing in a Virgin Media commercial, it entered the UK singles chart in 2009.",
+"source": "https://en.wikipedia.org/wiki/Into_Dust"
 },
 {
 "artist": "Mazzy Star",
@@ -89827,8 +89839,8 @@
 "files": [
 "MODESTM-25"
 ],
-"fact": null,
-"source": null
+"fact": "This song is on Modest Mouse's 2007 album We Were Dead Before the Ship Even Sank, made with Johnny Marr in the lineup. That year Apple and the band ran a fan contest for music videos shot against a green screen, and this was one of the three songs used.",
+"source": "https://en.wikipedia.org/wiki/Fire_It_Up_(Modest_Mouse_song)"
 },
 {
 "artist": "Modest Mouse",
@@ -91577,8 +91589,8 @@
 "files": [
 "MMJA-25"
 ],
-"fact": null,
-"source": null
+"fact": "This track is from My Morning Jacket's 2015 album The Waterfall, produced by frontman Jim James with Tucker Martine. Just before the album came out, the band played the song on Jimmy Fallon's Tonight Show.",
+"source": "https://www.stereogum.com/1798802/watch-my-morning-jacket-debut-new-song-compound-fracture-on-jimmy-fallon/news/"
 },
 {
 "artist": "My Morning Jacket",
@@ -94938,8 +94950,8 @@
 "files": [
 "NiluferYanya-01"
 ],
-"fact": null,
-"source": null
+"fact": "This track is from London singer-guitarist Nilüfer Yanya's second album, Painless, released in 2022. Yanya wrote it with Bullion, who also produced it.",
+"source": "https://en.wikipedia.org/wiki/Painless_(album)"
 },
 {
 "artist": "Nilufer Yanya",
@@ -95577,8 +95589,8 @@
 "files": [
 "NittyGrittyDirtBand-01"
 ],
-"fact": null,
-"source": null
+"fact": "Songwriter Jerry Jeff Walker wrote and first recorded \"Mr. Bojangles.\" Jeff Hanna of the Nitty Gritty Dirt Band heard it on the radio without catching who it was, and bandmate Jimmy Ibbotson turned out to have a copy in his car trunk. The band's version, from the album Uncle Charlie & His Dog Teddy, became a Billboard top-ten hit.",
+"source": "https://en.wikipedia.org/wiki/Mr._Bojangles_(song)"
 },
 {
 "artist": "No Age",
@@ -96721,8 +96733,8 @@
 "files": [
 "OliviaRodrigo-01"
 ],
-"fact": null,
-"source": null
+"fact": "\"drop dead\" was the lead single from Olivia Rodrigo's third album, you seem pretty sad for a girl so in love, released in 2026. Her longtime collaborator Dan Nigro produced it and co-wrote it with Rodrigo and Amy Allen. It debuted at No. 1 on the Billboard Hot 100.",
+"source": "https://en.wikipedia.org/wiki/Drop_Dead"
 },
 {
 "artist": "Olivia Rodrigo",
@@ -96784,8 +96796,8 @@
 "files": [
 "OliviaRodrigo-03"
 ],
-"fact": null,
-"source": null
+"fact": "\"the cure\" was the second single from Olivia Rodrigo's 2026 album you seem pretty sad for a girl so in love, and she co-wrote it with Dan Nigro. Rodrigo has called it the album's \"thesis statement\" and has said the title has nothing to do with the band the Cure. The song also helped name her Unraveled Tour.",
+"source": "https://en.wikipedia.org/wiki/The_Cure_(Olivia_Rodrigo_song)"
 },
 {
 "artist": "Olivia Rodrigo",
@@ -97199,8 +97211,8 @@
 "files": [
 "Orleans-00"
 ],
-"fact": null,
-"source": null
+"fact": "Johanna Hall wrote the lyrics to \"Still the One\" after a friend asked about songs for long-term couples, and John Hall of Orleans set them to music. The song reached No. 5 on the Billboard Hot 100 in 1976. Soon afterward ABC adopted it as the theme for its network promos.",
+"source": "https://en.wikipedia.org/wiki/Still_the_One"
 },
 {
 "artist": "Orlons",
@@ -99615,8 +99627,8 @@
 "files": [
 "PaulSimon-02"
 ],
-"fact": null,
-"source": null
+"fact": "Paul Simon has said the playful chorus grew out of teaching his young son Harper how to rhyme. Drummer Steve Gadd created the famous marching-style beat that opens the song, drawing on his time drumming in an Army band. It became Simon's first solo No. 1 on the Billboard Hot 100 in 1976.",
+"source": "https://en.wikipedia.org/wiki/50_Ways_to_Leave_Your_Lover"
 },
 {
 "artist": "Paul Simon",
@@ -103425,8 +103437,8 @@
 "PJH-02",
 "PJHarvey-03"
 ],
-"fact": null,
-"source": null
+"fact": "\"Sheela-Na-Gig\" was the second single from PJ Harvey's debut album Dry, released on the Too Pure label in 1992. The album was recorded at the Icehouse, a studio in Yeovil, England, by Harvey's original trio with drummer Rob Ellis and bassist Stephen Vaughan. The single reached the top ten of Billboard's Modern Rock chart in the U.S.",
+"source": "https://en.wikipedia.org/wiki/Sheela-Na-Gig_(song)"
 },
 {
 "artist": "PJ Harvey",
@@ -104686,8 +104698,8 @@
 "files": [
 "Prince-22"
 ],
-"fact": null,
-"source": null
+"fact": "\"Partyman\" comes from Prince's 1989 Batman album and was the follow-up single to \"Batdance.\" It is one of the album's songs heard prominently in the film, playing as the Joker and his henchmen make a mess of a museum. Albert Magnoli, who directed Purple Rain, directed the music video.",
+"source": "https://en.wikipedia.org/wiki/Partyman"
 },
 {
 "artist": "Prince",
@@ -104698,8 +104710,8 @@
 "files": [
 "Prince-06"
 ],
-"fact": null,
-"source": null
+"fact": "Prince recorded \"Pink Cashmere\" at his Paisley Park complex in 1988, but it stayed unreleased for about five years. It finally surfaced in 1993 as one of the new tracks on his hits collection and was released as a single.",
+"source": "https://en.wikipedia.org/wiki/Pink_Cashmere"
 },
 {
 "artist": "Prince",
@@ -111623,8 +111635,8 @@
 "files": [
 "ROGUEW-06"
 ],
-"fact": null,
-"source": null
+"fact": "Zach Rogue of Rogue Wave has said this started as an acoustic guitar song, but that version didn't sound very good. It turned into a synthesizer and drum machine song instead, and it appears on the 2016 album Delusions of Grand Fur.",
+"source": "https://popmatters.com/curious-them-an-interview-with-rogue-wave-2495434949.html"
 },
 {
 "artist": "Rolling Blackouts Coastal Fever",
@@ -112214,8 +112226,8 @@
 "files": [
 "RollingStones-23"
 ],
-"fact": null,
-"source": null
+"fact": "The Rolling Stones recorded \"Wild Horses\" at Muscle Shoals Sound Studio in Alabama in December 1969. Country-rock pioneer Gram Parsons asked to record it too, and his group the Flying Burrito Brothers released their version in 1970. That was before the Stones' own take came out on Sticky Fingers in 1971.",
+"source": "https://en.wikipedia.org/wiki/Wild_Horses_(Rolling_Stones_song)"
 },
 {
 "artist": "Rolling Stones",
@@ -114909,8 +114921,8 @@
 "files": [
 "SAVAGES-04"
 ],
-"fact": null,
-"source": null
+"fact": "This opens Silence Yourself, the 2013 debut album by the London band Savages. It begins with a snippet of dialogue from John Cassavetes' 1977 film Opening Night, which follows a Broadway actress. The album's cover text also draws on the film.",
+"source": "https://www.songfacts.com/facts/savages/shut-up"
 },
 {
 "artist": "Savages",
@@ -117197,8 +117209,8 @@
 "files": [
 "SimpleMinds-01"
 ],
-"fact": null,
-"source": null
+"fact": "Producer Keith Forsey and guitarist Steve Schiff wrote this song for the 1985 film The Breakfast Club. Simple Minds at first turned it down because they preferred to record their own material, and others including Bryan Ferry also passed. The band eventually said yes, and it became a No. 1 hit in the United States, their biggest there.",
+"source": "https://en.wikipedia.org/wiki/Don%27t_You_(Forget_About_Me)"
 },
 {
 "artist": "Simply Red",
@@ -117643,8 +117655,8 @@
 "files": [
 "SisterRosettaTharpe-01"
 ],
-"fact": null,
-"source": null
+"fact": "Sister Rosetta Tharpe sang and played electric guitar on this 1944 Decca recording, with boogie-woogie pianist Sammy Price among her backing musicians. It crossed over to the R&B charts, which was rare for a gospel record. Some music scholars have argued it can be considered the first rock and roll song.",
+"source": "https://en.wikipedia.org/wiki/Strange_Things_Happening_Every_Day"
 },
 {
 "artist": "Sister Rosetta Tharpe",
@@ -118075,8 +118087,8 @@
 "files": [
 "SLEATERK-15"
 ],
-"fact": null,
-"source": null
+"fact": "\"Little Babies\" is on Dig Me Out, Sleater-Kinney's 1997 album and the first with drummer Janet Weiss. John Goodmanson produced it in Seattle, and it was the band's first release on Kill Rock Stars. The song was also issued as a single.",
+"source": "https://en.wikipedia.org/wiki/Dig_Me_Out"
 },
 {
 "artist": "Sleater-Kinney",
@@ -123848,8 +123860,8 @@
 "files": [
 "SteelyDan-07"
 ],
-"fact": null,
-"source": null
+"fact": "\"Josie\" comes from Steely Dan's 1977 album Aja and features some of the era's top studio players. Chuck Rainey plays bass, Jim Keltner handles drums and percussion, and Larry Carlton is among the guitarists. Timothy B. Schmit adds backing vocals behind Donald Fagen's lead.",
+"source": "https://en.wikipedia.org/wiki/Josie_(Steely_Dan_song)"
 },
 {
 "artist": "Steely Dan",
@@ -124749,8 +124761,8 @@
 "files": [
 "SteveMillerBand-05"
 ],
-"fact": null,
-"source": null
+"fact": "\"Jet Airliner\" was written by singer-songwriter Paul Pena, whose own version sat on an album that had not been released. The Steve Miller Band's take, on the 1977 album Book of Dreams, reached No. 8 on the Billboard chart. Royalties from the hit helped support Pena for the rest of his life.",
+"source": "https://en.wikipedia.org/wiki/Jet_Airliner_(Steve_Miller_Band_song)"
 },
 {
 "artist": "Steve Perry",
@@ -124930,8 +124942,8 @@
 "files": [
 "StevieWonder-07"
 ],
-"fact": null,
-"source": null
+"fact": "Stevie Wonder has said he wrote and recorded \"Higher Ground\" in about three hours in 1973. He built the track largely by himself through overdubbing, and its rubbery wah sound comes from running a clavinet through an envelope filter pedal. It appears on his album Innervisions.",
+"source": "https://en.wikipedia.org/wiki/Higher_Ground_(Stevie_Wonder_song)"
 },
 {
 "artist": "Stevie Wonder",
@@ -125628,8 +125640,8 @@
 "files": [
 "STRANDO-11"
 ],
-"fact": null,
-"source": null
+"fact": "This was the lead single from Eraserland, the 2019 album by Strand of Oaks, led by Tim Showalter. It began with a text from My Morning Jacket guitarist Carl Broemel, and four members of that band ended up backing Showalter on the record. Jason Isbell also contributes.",
+"source": "https://www.jambase.com/article/strand-of-oaks-new-album-my-morning-jacket-eraserland-tour-dates"
 },
 {
 "artist": "Strand of Oaks",
@@ -125700,8 +125712,8 @@
 "files": [
 "StrayCats-01"
 ],
-"fact": null,
-"source": null
+"fact": "Brian Setzer wrote \"Rock This Town,\" and Dave Edmunds produced it, as the Stray Cats led a rockabilly revival. American listeners got it on Built for Speed, a 1982 album compiled largely from the band's first two British releases. The single reached No. 9 on the Billboard Hot 100.",
+"source": "https://en.wikipedia.org/wiki/Rock_This_Town"
 },
 {
 "artist": "Streetlamps For Spotlights",
@@ -131348,8 +131360,8 @@
 "files": [
 "Tesla-01"
 ],
-"fact": null,
-"source": null
+"fact": "Tesla's \"Love Song,\" from the 1989 album The Great Radio Controversy, opens on the album with a long acoustic guitar prelude by Frank Hannon that was mostly trimmed for the single. The song reached No. 10 on the Billboard Hot 100. The band later gave it an even longer intro on the live acoustic album Five Man Acoustical Jam.",
+"source": "https://www.songfacts.com/facts/tesla/love-song"
 },
 {
 "artist": "Tevin Campbell",
@@ -131684,8 +131696,8 @@
 "files": [
 "ANTLERS-10"
 ],
-"fact": null,
-"source": null
+"fact": "The title of this song from The Antlers' 2011 album Burst Apart nods to the familiar dream of losing your teeth. Frontman Peter Silberman reportedly has that dream constantly.",
+"source": "https://stereogum.com/684561/the-antlers-every-night-my-teeth-are-falling-out/music"
 },
 {
 "artist": "The Antlers",
@@ -133169,8 +133181,8 @@
 "TheBeatles- (31)",
 "TheBeatles-128-00"
 ],
-"fact": null,
-"source": null
+"fact": "Paul McCartney said \"All My Loving\" was the first song where he wrote the words before the music, starting it like a poem while on a tour bus. John Lennon was proud of the driving rhythm guitar part he played on it. The Beatles opened their first appearance on The Ed Sullivan Show with the song in February 1964.",
+"source": "https://en.wikipedia.org/wiki/All_My_Loving"
 },
 {
 "artist": "The Beatles",
@@ -133234,8 +133246,8 @@
 "TheBeatles- (32)",
 "TheBeatles-131-00"
 ],
-"fact": null,
-"source": null
+"fact": "\"Anna (Go to Him)\" was originally a 1962 single by American singer-songwriter Arthur Alexander. John Lennon sang it for the Beatles in February 1963, during the marathon session for their debut album, Please Please Me. The band got it on the third take.",
+"source": "https://en.wikipedia.org/wiki/Anna_(Go_to_Him)"
 },
 {
 "artist": "The Beatles",
@@ -133312,8 +133324,8 @@
 "TheBeatles- (33)",
 "TheBeatles-134-00"
 ],
-"fact": null,
-"source": null
+"fact": "\"Baby's in Black\" was the first song the Beatles recorded for Beatles for Sale, in August 1964. John Lennon and Paul McCartney wrote it together and sang it into a single microphone. McCartney said they wanted to try something with a waltz feel.",
+"source": "https://en.wikipedia.org/wiki/Baby%27s_in_Black"
 },
 {
 "artist": "The Beatles",
@@ -133325,8 +133337,8 @@
 "TheBeatles- (3)",
 "TheBeatles-132-00"
 ],
-"fact": null,
-"source": null
+"fact": "\"Back in the U.S.S.R.\" is Paul McCartney's playful send-up of Chuck Berry's \"Back in the U.S.A.,\" with Beach Boys-style harmonies. Ringo Starr had temporarily walked out of the band when it was recorded, so McCartney played drums. The song opens the White Album.",
+"source": "https://en.wikipedia.org/wiki/Back_in_the_U.S.S.R."
 },
 {
 "artist": "The Beatles",
@@ -133507,8 +133519,8 @@
 "TheBeatles- (17)",
 "TheBeatles-13"
 ],
-"fact": null,
-"source": null
+"fact": "John Lennon wrote \"Dear Prudence\" during the Beatles' 1968 stay in Rishikesh, India, about Prudence Farrow, sister of actress Mia Farrow, who was spending long stretches meditating alone. Its rolling guitar pattern is a fingerpicking style Lennon learned from the singer Donovan, who was also there.",
+"source": "https://en.wikipedia.org/wiki/Dear_Prudence"
 },
 {
 "artist": "The Beatles",
@@ -133520,8 +133532,8 @@
 "TheBeatles- (163)",
 "TheBeatles-14"
 ],
-"fact": null,
-"source": null
+"fact": "George Harrison sings lead on \"Devil in Her Heart,\" from With the Beatles. It began as \"Devil in His Heart,\" a little-known 1962 single by the Donays, a girl group from Michigan. Harrison recalled that the Beatles found the record in manager Brian Epstein's music store, NEMS.",
+"source": "https://en.wikipedia.org/wiki/Devil_in_His_Heart"
 },
 {
 "artist": "The Beatles",
@@ -133728,8 +133740,8 @@
 "TheBeatles- (34)",
 "TheBeatles-135-00"
 ],
-"fact": null,
-"source": null
+"fact": "\"Flying,\" from Magical Mystery Tour, was the first Beatles recording to credit all four members as songwriters. The mostly instrumental piece, with wordless vocals, was made as incidental music for the film and was first called \"Aerial Tour Instrumental.\" On screen it plays over aerial landscape footage.",
+"source": "https://en.wikipedia.org/wiki/Flying_(Beatles_instrumental)"
 },
 {
 "artist": "The Beatles",
@@ -133819,8 +133831,8 @@
 "TheBeatles- (35)",
 "TheBeatles-136-00"
 ],
-"fact": null,
-"source": null
+"fact": "John Lennon filled \"Glass Onion\" with nods to earlier Beatles songs, including \"Strawberry Fields Forever,\" \"I Am the Walrus\" and \"The Fool on the Hill,\" partly to tease fans who read too much into the band's lyrics. George Martin added the string arrangement after returning from a vacation.",
+"source": "https://en.wikipedia.org/wiki/Glass_Onion_(song)"
 },
 {
 "artist": "The Beatles",
@@ -134248,8 +134260,8 @@
 "TheBeatles- (22)",
 "TheBeatles-125-00"
 ],
-"fact": null,
-"source": null
+"fact": "John Lennon pointed to Bob Dylan as an influence on \"I'm a Loser,\" once describing it as part of his \"Dylan period.\" Lennon also plays harmonica on the track, which appears on Beatles for Sale from 1964.",
+"source": "https://en.wikipedia.org/wiki/I%27m_a_Loser"
 },
 {
 "artist": "The Beatles",
@@ -134352,8 +134364,8 @@
 "TheBeatles- (36)",
 "TheBeatles-138-00"
 ],
-"fact": null,
-"source": null
+"fact": "For \"If I Fell,\" from A Hard Day's Night, John Lennon and Paul McCartney suggested singing their two-part harmony together into a single microphone. Lennon took the lower part, with McCartney singing above him. The close harmonies are often compared to those of the Everly Brothers.",
+"source": "https://en.wikipedia.org/wiki/If_I_Fell"
 },
 {
 "artist": "The Beatles",
@@ -134572,8 +134584,8 @@
 "TheBeatles- (38)",
 "TheBeatles-139-00"
 ],
-"fact": null,
-"source": null
+"fact": "The title came from a picture that John Lennon's young son Julian made of a nursery school classmate, Lucy O'Donnell. When his father asked about it, Julian said it was Lucy in the sky with diamonds. Decades later, Julian released a song called \"Lucy\" in her memory to benefit lupus charities.",
+"source": "https://en.wikipedia.org/wiki/Lucy_in_the_Sky_with_Diamonds"
 },
 {
 "artist": "The Beatles",
@@ -134676,8 +134688,8 @@
 "TheBeatles- (23)",
 "TheBeatles-124-00"
 ],
-"fact": null,
-"source": null
+"fact": "John Lennon and Paul McCartney began \"Misery\" while touring with British pop singer Helen Shapiro in 1963, hoping Shapiro might record it. Her manager turned it down, but Kenny Lynch, another singer on the tour, recorded it. His version is often called the first cover of a Lennon-McCartney song.",
+"source": "https://en.wikipedia.org/wiki/Misery_(Beatles_song)"
 },
 {
 "artist": "The Beatles",
@@ -135157,8 +135169,8 @@
 "TheBeatles- (25)",
 "TheBeatles-123-00"
 ],
-"fact": null,
-"source": null
+"fact": "George Harrison wrote \"Something,\" which appeared on Abbey Road in 1969 and was released as a double A-side single with \"Come Together.\" Frank Sinatra famously praised it as one of the greatest love songs of the previous 50 years. Shirley Bassey had a UK top-five hit with her own version in 1970.",
+"source": "https://en.wikipedia.org/wiki/Something_(Beatles_song)"
 },
 {
 "artist": "The Beatles",
@@ -135274,8 +135286,8 @@
 "TheBeatles- (26)",
 "TheBeatles-126-00"
 ],
-"fact": null,
-"source": null
+"fact": "Paul McCartney plays recorder on \"The Fool on the Hill,\" from Magical Mystery Tour. For the film sequence, he flew to Nice, France, with a cameraman and shot footage at dawn, apart from the other Beatles. They didn't use a clapperboard, which made the segment tricky to edit later.",
+"source": "https://en.wikipedia.org/wiki/The_Fool_on_the_Hill"
 },
 {
 "artist": "The Beatles",
@@ -135313,8 +135325,8 @@
 "TheBeatles- (27)",
 "TheBeatles-130-00"
 ],
-"fact": null,
-"source": null
+"fact": "Paul McCartney's \"The Night Before,\" from Help!, was the first Beatles song to feature electric piano, with John Lennon playing a Hohner Pianet. In the film Help!, the band performs it in a scene shot on England's Salisbury Plain.",
+"source": "https://en.wikipedia.org/wiki/The_Night_Before_(song)"
 },
 {
 "artist": "The Beatles",
@@ -135469,8 +135481,8 @@
 "TheBeatles- (28)",
 "TheBeatles-127-00"
 ],
-"fact": null,
-"source": null
+"fact": "Paul McCartney brought the start of \"We Can Work It Out\" to John Lennon, and the two finished it together. McCartney credited George Harrison with the idea of shifting part of the song into waltz time. A harmonium found in the studio adds to its distinctive sound, and the song was released as a double A-side with \"Day Tripper.\"",
+"source": "https://en.wikipedia.org/wiki/We_Can_Work_It_Out"
 },
 {
 "artist": "The Beatles",
@@ -135573,8 +135585,8 @@
 "TheBeatles- (29)",
 "TheBeatles-129-00"
 ],
-"fact": null,
-"source": null
+"fact": "Ringo Starr sings lead on this Sgt. Pepper track, introduced as the character \"Billy Shears\" as the title song flows straight into it. The song's working title was \"Bad Finger Boogie.\" Joe Cocker's 1968 cover became a famous version in its own right.",
+"source": "https://en.wikipedia.org/wiki/With_a_Little_Help_from_My_Friends"
 },
 {
 "artist": "The Beatles",
@@ -136261,8 +136273,8 @@
 "files": [
 "BLACKK-18"
 ],
-"fact": null,
-"source": null
+"fact": "\"Everywhere I Go\" is the Black Keys' cover of a song by Mississippi bluesman Junior Kimbrough. It appears on Thickfreakness, which the Akron duo recorded in drummer Patrick Carney's basement in one long session in December 2002. They later honored Kimbrough with a whole EP of his songs, Chulahoma.",
+"source": "https://en.wikipedia.org/wiki/Thickfreakness"
 },
 {
 "artist": "The Black Keys",
@@ -137016,8 +137028,8 @@
 "files": [
 "Carpenters-05"
 ],
-"fact": null,
-"source": null
+"fact": "Roger Nichols and Paul Williams, who also wrote the Carpenters hit \"We've Only Just Begun,\" wrote \"Rainy Days and Mondays.\" Members of the Los Angeles studio group known as the Wrecking Crew played on the recording. It reached No. 2 on the Billboard Hot 100 in 1971.",
+"source": "https://en.wikipedia.org/wiki/Rainy_Days_and_Mondays"
 },
 {
 "artist": "The Carpenters",
@@ -138798,8 +138810,8 @@
 "files": [
 "DECEMBERISTS-23"
 ],
-"fact": null,
-"source": null
+"fact": "\"Billy Liar\" is from Her Majesty the Decemberists, the band's second album, released on Kill Rock Stars in 2003. It borrows its title from the English novel Billy Liar, and the lyrics also nod to a character from Dylan Thomas' Under Milk Wood.",
+"source": "https://en.wikipedia.org/wiki/Billy_Liar_(song)"
 },
 {
 "artist": "The Decemberists",
@@ -138942,8 +138954,8 @@
 "files": [
 "DECEMBERISTS-01"
 ],
-"fact": null,
-"source": null
+"fact": "\"July, July!\" is on Castaways and Cutouts, the first full-length album by the Portland, Oregon, band the Decemberists, led by Colin Meloy. The small Hush Records label first released it in 2002, and Kill Rock Stars reissued it the following year.",
+"source": "https://en.wikipedia.org/wiki/Castaways_and_Cutouts"
 },
 {
 "artist": "The Decemberists",
@@ -139146,8 +139158,8 @@
 "files": [
 "DECEMBERISTS-15"
 ],
-"fact": null,
-"source": null
+"fact": "The Decemberists made Picaresque, home of \"The Engine Driver,\" in a former church in Portland, Oregon. Chris Walla of Death Cab for Cutie co-produced the album with the band. Kill Rock Stars released it in 2005.",
+"source": "https://en.wikipedia.org/wiki/Picaresque_(album)"
 },
 {
 "artist": "The Decemberists",
@@ -143527,8 +143539,8 @@
 "files": [
 "TheLas-00"
 ],
-"fact": null,
-"source": null
+"fact": "Liverpool band The La's first released this as a single in the late 1980s, when it was only a cult hit. A remixed version was reissued in 1990 and climbed to number 13 on the UK chart. Songwriter Lee Mavers was famously hard to please in the studio.",
+"source": "https://en.wikipedia.org/wiki/There_She_Goes_(The_La%27s_song)"
 },
 {
 "artist": "The Last Dinner Party",
@@ -144074,8 +144086,8 @@
 "files": [
 "MAGNETICF-19"
 ],
-"fact": null,
-"source": null
+"fact": "\"Meaningless\" is from 69 Love Songs, the Magnetic Fields' three-volume set from 1999. Songwriter Stephin Merritt first imagined a stage revue of 100 love songs, then did the math on how long that would run and trimmed the plan to 69. The band has occasionally performed all 69 in order over two nights.",
+"source": "https://en.wikipedia.org/wiki/69_Love_Songs"
 },
 {
 "artist": "The Magnetic Fields",
@@ -148281,8 +148293,8 @@
 "files": [
 "TheSmile-04"
 ],
-"fact": null,
-"source": null
+"fact": "The Smile is Radiohead's Thom Yorke and Jonny Greenwood with drummer Tom Skinner, who played in the jazz group Sons of Kemet. This song opens their 2022 debut album, A Light for Attracting Attention, produced by longtime Radiohead collaborator Nigel Godrich.",
+"source": "https://en.wikipedia.org/wiki/A_Light_for_Attracting_Attention"
 },
 {
 "artist": "The Smile",
@@ -149603,8 +149615,8 @@
 "files": [
 "STROKES-34"
 ],
-"fact": null,
-"source": null
+"fact": "Julian Casablancas started writing this after the Mets played the 2016 National League Wild Card Game. The Mets title began as a working joke, but drummer Fabrizio Moretti convinced him to keep it, even though the team is never named in the lyrics. It closes The New Abnormal, produced by Rick Rubin.",
+"source": "https://en.wikipedia.org/wiki/Ode_to_the_Mets"
 },
 {
 "artist": "The Strokes",
@@ -151232,8 +151244,8 @@
 "files": [
 "WARO-03"
 ],
-"fact": null,
-"source": null
+"fact": "This is the title track of the 2014 album from The War on Drugs, a band led by Adam Granduciel. The album took shape between August 2012 and November 2013, with recording at several studios, including ones in Philadelphia, Brooklyn and Asheville, North Carolina.",
+"source": "https://en.wikipedia.org/wiki/Lost_in_the_Dream"
 },
 {
 "artist": "The War on Drugs",
@@ -152957,8 +152969,8 @@
 "files": [
 "ThisHeat-00"
 ],
-"fact": null,
-"source": null
+"fact": "This short track opens Deceit, the 1981 album by the experimental British band This Heat. Much of the band's work was done in Cold Storage, their own studio space in a former refrigerated storeroom at a meat pie factory in Brixton, London.",
+"source": "https://en.wikipedia.org/wiki/Deceit_(album)"
 },
 {
 "artist": "This is Lorelei",
@@ -154581,8 +154593,8 @@
 "TomWaits- (1)",
 "TomWaits-10"
 ],
-"fact": null,
-"source": null
+"fact": "This comes from Tom Waits' 1985 album Rain Dogs, recorded largely in New York City. The track has a loose New Orleans flavor, with Bob Funk's trombone alongside Waits' piano. Across the album, Waits drew on an unusual mix of instruments, including marimba, accordion and banjo.",
+"source": "https://en.wikipedia.org/wiki/Rain_Dogs"
 },
 {
 "artist": "Tom Waits",
@@ -158166,8 +158178,8 @@
 "files": [
 "U2-27"
 ],
-"fact": null,
-"source": null
+"fact": "\"Like a Song...\" is on U2's 1983 album War, the band's third in a row produced by Steve Lillywhite. It was recorded at Windmill Lane Studios in Dublin. The song is a real rarity in concert: U2 is reported to have played it live only once.",
+"source": "https://en.wikipedia.org/wiki/War_(U2_album)"
 },
 {
 "artist": "U2",
@@ -158469,8 +158481,8 @@
 "files": [
 "Ultravox-00"
 ],
-"fact": null,
-"source": null
+"fact": "\"Reap the Wild Wind\" led off Ultravox's 1982 album Quartet, produced by George Martin, who is best known for his work with the Beatles. The single reached No. 12 on the UK chart. The album went on to reach the UK top ten.",
+"source": "https://en.wikipedia.org/wiki/Reap_the_Wild_Wind_(song)"
 },
 {
 "artist": "Uncle Kracker",
@@ -162382,8 +162394,8 @@
 "files": [
 "Weezer-03"
 ],
-"fact": null,
-"source": null
+"fact": "Weezer teamed up with the North Carolina band Wednesday for this 2026 single from their self-titled album nicknamed the Gold Album. Wednesday's Karly Hartzman sings on it and bandmate Xandy Chelmis plays pedal steel. In October 2026 it reached No. 1 on Billboard's Alternative Airplay chart.",
+"source": "https://www.billboard.com/music/chart-beat/weezer-we-might-as-well-be-strangers-tops-alternative-airplay-1236367704/"
 },
 {
 "artist": "Weezer",
@@ -163106,8 +163118,8 @@
 "files": [
 "Whitney-18"
 ],
-"fact": null,
-"source": null
+"fact": "Julien Ehrlich and Max Kakacek of Whitney first wrote this around 2016, and it became a live staple under the working title \"Rolling Blackouts.\" They finally finished it in 2022 while on tour, and it came out as a single in early 2023.",
+"source": "https://www.jambase.com/article/whitney-for-a-while-single-video"
 },
 {
 "artist": "Whitney",
