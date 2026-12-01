@@ -26301,7 +26301,7 @@
       "source": "https://en.wikipedia.org/wiki/Rock_Around_the_Clock"
     },
     "collective soul|shine": {
-      "fact": "\"Shine\" started on a demo that Ed Roland recorded in a basement, hoping to land a publishing deal. Airplay from college station WRAS and Orlando's WJRR helped lead to an Atlantic Records contract. Roland has said the \"yeah\" before the chorus was sung into an empty toilet paper roll.",
+      "fact": "\"Shine\" began on a demo of original songs by Ed Roland. Roland sent it to Georgia State University's station WRAS, which put \"Shine\" into rotation, and WJRR in Orlando soon picked it up. That led to a deal with Atlantic Records, which released the demo as Collective Soul's debut album.",
       "source": "https://www.songfacts.com/blog/interviews/ed-roland-of-collective-soul/1000"
     },
     "traveling wilburys|handle with care": {
@@ -26313,7 +26313,7 @@
       "source": "https://en.wikipedia.org/wiki/Midnight_Train_to_Georgia"
     },
     "looking glass|brandy (you're a fine girl)": {
-      "fact": "Looking Glass formed at Rutgers University in New Jersey. \"Brandy,\" written and sung by Elliot Lurie, started out as a B-side, but heavy play from DJ Harv Moore at Washington, D.C. station WPGC helped turn it into a No. 1 hit in 1972.",
+      "fact": "Looking Glass formed at Rutgers University in New Jersey. \"Brandy,\" written by Elliot Lurie, got a big boost when Harv Moore, program director at Washington, D.C. station WPGC, put it into heavy rotation and listeners lit up the switchboard. It hit No. 1 in 1972.",
       "source": "https://en.wikipedia.org/wiki/Brandy_(You%27re_a_Fine_Girl)"
     },
     "the beatles|day tripper": {
@@ -26475,6 +26475,62 @@
     "the beatles|ask me why": {
       "fact": "The Beatles released \"Ask Me Why\" in early 1963 as the B-side of \"Please Please Me.\" It shows the band's love of Smokey Robinson and the Miracles: its opening guitar figure is derived from the Miracles' \"What's So Good About Goodbye.\"",
       "source": "https://en.wikipedia.org/wiki/Ask_Me_Why"
+    },
+    "hall & oates|out of touch": {
+      "fact": "\"Out of Touch\" was the lead single from \"Big Bam Boom\" and topped the Billboard Hot 100 for two weeks in December 1984. It was the sixth and final No. 1 on that chart for Hall & Oates.",
+      "source": "https://en.wikipedia.org/wiki/Out_of_Touch"
+    },
+    "genesis|that's all": {
+      "fact": "\"That's All\" was built from a Tony Banks piano hook, and the band has cited the Beatles as an influence on it. Phil Collins has explained that the drumming deliberately mimics a beat Ringo Starr might play. It became Genesis's first U.S. top-10 hit.",
+      "source": "https://americansongwriter.com/the-story-and-meaning-behind-thats-all-the-first-of-many-1980s-top-10-u-s-hits-by-genesis"
+    },
+    "the beatles|don't let me down": {
+      "fact": "Billy Preston plays keyboards on \"Don't Let Me Down,\" released in 1969 as the B-side of \"Get Back.\" The Beatles also played it twice during their famous rooftop concert in London that January.",
+      "source": "https://en.wikipedia.org/wiki/Don%27t_Let_Me_Down_(Beatles_song)"
+    },
+    "diana ross|i'm coming out": {
+      "fact": "Nile Rodgers and Bernard Edwards of Chic wrote and produced \"I'm Coming Out\" for the 1980 album \"Diana.\" Near the end you can hear a trombone solo by Meco Monardo, a session player who also had his own disco-era hits.",
+      "source": "https://en.wikipedia.org/wiki/I%27m_Coming_Out"
+    },
+    "the beatles|i want to hold your hand": {
+      "fact": "Recorded in London in October 1963, this was one of the first Beatles songs captured on four-track equipment, along with its B-side, \"This Boy.\" In 1964 it became the band's first No. 1 on the Billboard Hot 100 and stayed there for seven weeks.",
+      "source": "https://en.wikipedia.org/wiki/I_Want_to_Hold_Your_Hand"
+    },
+    "the black keys|girl is on my mind": {
+      "fact": "This track from the 2004 album \"Rubber Factory\" was reportedly written after the duo repeatedly listened to \"Shot Down\" by the garage rock band the Sonics. Its use in a Sony Ericsson commercial featuring tennis players helped raise the Black Keys' profile.",
+      "source": "https://en.wikipedia.org/wiki/%27Till_I_Get_My_Way_/_Girl_Is_on_My_Mind"
+    },
+    "elliott smith|bottle up and explode!": {
+      "fact": "\"Bottle Up and Explode!\" appears on \"XO,\" Elliott Smith's 1998 album. Joey Waronker plays drums on the track, and Jon Brion adds vibraphone and Chamberlin, a vintage keyboard that plays sounds recorded on tape.",
+      "source": "https://en.wikipedia.org/wiki/XO_(Elliott_Smith_album)"
+    },
+    "jimmy buffett|margaritaville": {
+      "fact": "Jimmy Buffett's signature song has earned some serious honors. It was voted into the Grammy Hall of Fame in 2016, and in 2023 the Library of Congress added it to the National Recording Registry, which preserves culturally important recordings.",
+      "source": "https://en.wikipedia.org/wiki/Margaritaville"
+    },
+    "larry young|turn off the lights": {
+      "fact": "Larry Young was known as a jazz organist, and this track comes from the 1975 Arista album \"Larry Young's Fuel.\" It features vocalist Laura \"Tequila\" Logan.",
+      "source": "https://en.wikipedia.org/wiki/Fuel_(Larry_Young_album)"
+    },
+    "justin bieber|all around the world": {
+      "fact": "This track from the 2012 album \"Believe\" features Ludacris, who had earlier teamed with Justin Bieber on \"Baby.\" It first came out as a promotional single in June 2012 and was later released as a full single in 2013.",
+      "source": "https://en.wikipedia.org/wiki/All_Around_the_World_(Justin_Bieber_song)"
+    },
+    "passion pit|take a walk": {
+      "fact": "\"Take a Walk\" was the lead single from Passion Pit's second album, \"Gossamer,\" released in 2012. Frontman Michael Angelakos wrote and produced it, with Chris Zane co-producing.",
+      "source": "https://en.wikipedia.org/wiki/Take_a_Walk"
+    },
+    "lcd soundsystem|all i want": {
+      "fact": "\"All I Want\" is on LCD Soundsystem's album \"This Is Happening,\" and listeners have noted how much it resembles David Bowie's \"Heroes.\" The band played \"Heroes\" at Coachella in 2016 as a tribute to Bowie.",
+      "source": "https://archive.nerdist.com/lcd-soundsystem-proved-david-bowie-was-one-of-their-heroes"
+    },
+    "camera obscura|teenager": {
+      "fact": "Glasgow band Camera Obscura released \"Teenager\" as a single on the Elefant label in 2003. It comes from their second album, \"Underachievers Please Try Harder.\"",
+      "source": "https://en.wikipedia.org/wiki/Camera_Obscura_(band)"
+    },
+    "green day|in the end": {
+      "fact": "\"In the End\" is a quick track on \"Dookie,\" Green Day's 1994 major-label debut. The band recorded the album at Fantasy Studios in Berkeley, California, in its first collaboration with producer Rob Cavallo.",
+      "source": "https://en.wikipedia.org/wiki/Dookie"
     }
   }
 }
