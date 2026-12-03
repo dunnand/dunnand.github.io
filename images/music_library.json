@@ -1275,8 +1275,8 @@
 "files": [
 "ADRIANNEL-04"
 ],
-"fact": null,
-"source": null
+"fact": "\"From\" has two lives: it appeared in a different form on Adrianne Lenker's solo work before her band Big Thief recorded it for their 2019 album U.F.O.F. \"Terminal Paradise,\" another song on that album, made the same jump.",
+"source": "https://en.wikipedia.org/wiki/U.F.O.F."
 },
 {
 "artist": "Adrianne Lenker",
@@ -4899,8 +4899,8 @@
 "files": [
 "ANDYS-04"
 ],
-"fact": null,
-"source": null
+"fact": "\"Neon Skyline\" is the title track from Andy Shauf's 2020 concept album, which is built around a night at a neighborhood spot in Toronto. The Saskatchewan-raised songwriter is known for story albums; his 2016 record The Party followed the events of a single house party.",
+"source": "https://www.grammy.com/news/andy-shauf-anticlimactic-storytelling-neon-skyline-essentially-its-album-about-nothing"
 },
 {
 "artist": "Andy Shauf",
@@ -5739,8 +5739,8 @@
 "files": [
 "ANIMALC-10"
 ],
-"fact": null,
-"source": null
+"fact": "\"Golden Gal\" opens with a short audio sample from the sitcom The Golden Girls, featuring Bea Arthur's character Dorothy. The song is from Animal Collective's 2016 album Painting With, recorded at the same Hollywood studio where the Beach Boys made Pet Sounds.",
+"source": "https://www.avclub.com/animal-collective-pays-tribute-to-the-golden-girls-in-n-1798244226"
 },
 {
 "artist": "Animal Collective",
@@ -7965,6 +7965,18 @@
 },
 {
 "artist": "Atlas Sound",
+"title": "This Property Is Condemned",
+"album": "Thanatos",
+"year": 2026,
+"station": "WCYT",
+"files": [
+"AtlasSound-02"
+],
+"fact": null,
+"source": null
+},
+{
+"artist": "Atlas Sound",
 "title": "Walkabout",
 "album": "Logos",
 "year": 2009,
@@ -8893,8 +8905,8 @@
 "files": [
 "BAIO-01"
 ],
-"fact": null,
-"source": null
+"fact": "Baio is the solo project of Chris Baio, bassist for Vampire Weekend. \"Brainwash yyrr Face\" is the opening track of his 2015 debut solo album, The Names, released on Glassnote.",
+"source": "https://exclaim.ca/music/article/baio_details_debut_solo_lp_shares_brainwash_yyrr_face"
 },
 {
 "artist": "Baio",
@@ -10358,6 +10370,18 @@
 ],
 "fact": "\"Memories\" comes from beabadoobee's 2026 album Pylon, released via Dirty Hit/Interscope. She co-wrote the acoustic-driven track with Shane Moran and Gianluca Buccellati and called it one of the happiest-sounding songs on the record, even though its lyrics dwell on the bittersweet pull of nostalgia.",
 "source": "https://www.udiscovermusic.com/news/beabadoobee-memories/"
+},
+{
+"artist": "beabadoobee",
+"title": "No Punctuation",
+"album": "",
+"year": null,
+"station": "WCYT",
+"files": [
+"beabadoobee-16"
+],
+"fact": null,
+"source": null
 },
 {
 "artist": "beabadoobee",
@@ -13150,6 +13174,18 @@
 "source": null
 },
 {
+"artist": "Belle & Sebastian",
+"title": "Colette and the Mystery Girl (Feat. Lisa Helps the Blind)",
+"album": "",
+"year": null,
+"station": "WCYT",
+"files": [
+"BelleAndSebastian-09"
+],
+"fact": null,
+"source": null
+},
+{
 "artist": "Belle and Sebastian",
 "title": "A Bit Of Previous",
 "album": "Single",
@@ -14721,8 +14757,8 @@
 "files": [
 "BigStar-03"
 ],
-"fact": null,
-"source": null
+"fact": "\"Kanga Roo\" comes from the Memphis band Big Star's third album, written by Alex Chilton. The song found new listeners through later covers, including a 1984 version by This Mortal Coil and live performances by Jeff Buckley.",
+"source": "https://en.wikipedia.org/wiki/Third/Sister_Lovers"
 },
 {
 "artist": "Big Star",
@@ -14859,8 +14895,8 @@
 "files": [
 "BIGT-12"
 ],
-"fact": null,
-"source": null
+"fact": "\"Contact\" is the opening track of Big Thief's 2019 album U.F.O.F., their first release on the label 4AD. The band recorded the album in June 2018 with producer Andrew Sarlo at Bear Creek, a secluded studio in Woodinville, Washington.",
+"source": "https://en.wikipedia.org/wiki/U.F.O.F."
 },
 {
 "artist": "Big Thief",
@@ -20278,8 +20314,8 @@
 "files": [
 "BONI-16"
 ],
-"fact": null,
-"source": null
+"fact": "\"Hey, Ma\" was released in June 2019 as a lead single from Bon Iver's fourth album, i,i. It earned a Grammy nomination for Record of the Year, and frontman Justin Vernon wrote and produced it with producers Brad Cook and BJ Burton.",
+"source": "https://en.wikipedia.org/wiki/Hey,_Ma_(Bon_Iver_song)"
 },
 {
 "artist": "Bon Iver",
@@ -22199,8 +22235,8 @@
 {
 "artist": "Broken Social Scene",
 "title": "Relief",
-"album": "",
-"year": null,
+"album": "Remember the Humans",
+"year": 2026,
 "station": "WCYT",
 "files": [
 "BrokenSocialScene-04"
@@ -51590,6 +51626,18 @@
 },
 {
 "artist": "Fontaines D.C.",
+"title": "Mimesis",
+"album": "",
+"year": null,
+"station": "WCYT",
+"files": [
+"FontainesDC-24"
+],
+"fact": null,
+"source": null
+},
+{
+"artist": "Fontaines D.C.",
 "title": "Nabokov",
 "album": "Skinty Fia",
 "year": 2022,
@@ -71464,8 +71512,8 @@
 "files": [
 "JuneMcDoom-00"
 ],
-"fact": null,
-"source": null
+"fact": "\"On My Way\" comes from New York singer-songwriter June McDoom's self-titled 2022 EP on Temporary Residence. Seattle station KEXP picked it as its Song of the Day in February 2023.",
+"source": "https://www.kexp.org/podcasts/song-of-the-day/2023/2/27/june-mcdoom-on-my-way/"
 },
 {
 "artist": "Jungle",
@@ -74886,8 +74934,8 @@
 "files": [
 "KINGG-39"
 ],
-"fact": null,
-"source": null
+"fact": "\"If Not Now, Then When?\" came out as a single in December 2020 and then became the opening track of King Gizzard & The Lizard Wizard's 2021 album L.W. That record is a companion to K.G., released only a few months earlier, and continues the band's experiments with microtonal tunings.",
+"source": "https://en.wikipedia.org/wiki/L.W._(album)"
 },
 {
 "artist": "King Gizzard & The Lizard Wizard",
@@ -77179,8 +77227,8 @@
 "files": [
 "KURTV-14"
 ],
-"fact": null,
-"source": null
+"fact": "\"Wakin on a Pretty Day\" is the long, relaxed opening track of Kurt Vile's 2013 album Wakin on a Pretty Daze, whose title is a pun on the song's name. The album cover shows a mural by Philadelphia street artist Steve Powers.",
+"source": "https://en.wikipedia.org/wiki/Wakin_on_a_Pretty_Daze"
 },
 {
 "artist": "Kurt Vile",
@@ -82900,6 +82948,18 @@
 ],
 "fact": "M was the project of British musician Robin Scott, who wrote and produced \"Pop Muzik.\" It was recorded at Mountain Studios in Montreux, Switzerland. The song reached No. 2 in the UK and went on to top the Billboard Hot 100 in the U.S. in 1979.",
 "source": "https://en.wikipedia.org/wiki/Pop_Muzik"
+},
+{
+"artist": "m(h)aol",
+"title": "Male Loneliness Epidemic",
+"album": "",
+"year": null,
+"station": "WCYT",
+"files": [
+"Mhaol-01"
+],
+"fact": null,
+"source": null
 },
 {
 "artist": "M(h)aol ~pronounced Male~",
@@ -90175,8 +90235,8 @@
 "files": [
 "MODESTM-03"
 ],
-"fact": null,
-"source": null
+"fact": "This six-minute, dance-leaning track was the second single from Modest Mouse's 2015 album Strangers to Ourselves. The album credits include banjo on the song, played by William Slater.",
+"source": "https://en.wikipedia.org/wiki/Strangers_to_Ourselves"
 },
 {
 "artist": "Modest Mouse",
@@ -93424,8 +93484,8 @@
 "files": [
 "NEKOC-16"
 ],
-"fact": null,
-"source": null
+"fact": "This seven-minute duet pairs Neko Case with Mark Lanegan, the singer known from Screaming Trees. It takes its name from the highway running down the West Coast and appears on Case's 2018 album Hell-On.",
+"source": "https://www.rollingstone.com/music/music-news/hear-neko-cases-stunning-new-ballad-curse-of-the-i-5-corridor-629266/"
 },
 {
 "artist": "Neko Case",
@@ -94289,8 +94349,8 @@
 "files": [
 "NickCaveTheBadSeeds-01"
 ],
-"fact": null,
-"source": null
+"fact": "\"As I Sat Sadly by Her Side\" opens Nick Cave and the Bad Seeds' 2001 album No More Shall We Part and was released as its first single. It reached No. 42 on the UK Singles Chart.",
+"source": "https://en.wikipedia.org/wiki/No_More_Shall_We_Part"
 },
 {
 "artist": "Nick Cave & the Bad Seeds",
@@ -96243,8 +96303,8 @@
 "files": [
 "OFM-02"
 ],
-"fact": null,
-"source": null
+"fact": "Running nearly 12 minutes, this song is the turning point of of Montreal's 2007 concept album Hissing Fauna, Are You the Destroyer? It is where frontperson Kevin Barnes transforms into a glam-rock alter ego named Georgie Fruit.",
+"source": "https://en.wikipedia.org/wiki/Hissing_Fauna,_Are_You_the_Destroyer%3F"
 },
 {
 "artist": "of Montreal",
@@ -102028,7 +102088,7 @@
 "artist": "Phoebe Bridgers",
 "title": "Anything",
 "album": "",
-"year": null,
+"year": 2026,
 "station": "WCYT",
 "files": [
 "PhoebeBridgers-08"
@@ -113649,8 +113709,8 @@
 "files": [
 "SaintEtienne-01"
 ],
-"fact": null,
-"source": null
+"fact": "\"Spring\" is from Foxbase Alpha, the 1991 debut album by the English band Saint Etienne, released on Heavenly Recordings. The group produced the record themselves, drawing on the club culture and house music of the time.",
+"source": "https://en.wikipedia.org/wiki/Foxbase_Alpha"
 },
 {
 "artist": "Saint Etienne",
@@ -119849,6 +119909,7 @@
 "year": 2026,
 "station": "WCYT",
 "files": [
+"SOAK-09",
 "Soak-08"
 ],
 "fact": "\"death valley fridge magnet\" marked SOAK's (Bridie Monds-Watson) first solo single in more than four years, arriving on Rough Trade after a run that included a 2024 collaboration with Fred again.. Monds-Watson has said the song is really about leaning on friendship to find her way back to herself.",
@@ -119946,6 +120007,18 @@
 "station": "WCYT",
 "files": [
 "SOAK-06"
+],
+"fact": null,
+"source": null
+},
+{
+"artist": "SOAK",
+"title": "transmitter park",
+"album": "",
+"year": null,
+"station": "WCYT",
+"files": [
+"Soak-10"
 ],
 "fact": null,
 "source": null
@@ -137809,6 +137882,78 @@
 "source": null
 },
 {
+"artist": "The Clean",
+"title": "Anything Could Happen",
+"album": "",
+"year": null,
+"station": "WCYT",
+"files": [
+"TheClean-02"
+],
+"fact": null,
+"source": null
+},
+{
+"artist": "The Clean",
+"title": "Billy Two",
+"album": "",
+"year": null,
+"station": "WCYT",
+"files": [
+"TheClean-03"
+],
+"fact": null,
+"source": null
+},
+{
+"artist": "The Clean",
+"title": "Crazy",
+"album": "",
+"year": null,
+"station": "WCYT",
+"files": [
+"TheClean-04"
+],
+"fact": null,
+"source": null
+},
+{
+"artist": "The Clean",
+"title": "Getting Older",
+"album": "",
+"year": null,
+"station": "WCYT",
+"files": [
+"TheClean-00"
+],
+"fact": null,
+"source": null
+},
+{
+"artist": "The Clean",
+"title": "Slug Song",
+"album": "",
+"year": null,
+"station": "WCYT",
+"files": [
+"TheClean-01"
+],
+"fact": null,
+"source": null
+},
+{
+"artist": "The Clean",
+"title": "Tally Ho!",
+"album": "",
+"year": null,
+"station": "WCYT",
+"files": [
+"TheClean-05"
+],
+"fact": null,
+"source": null
+},
+{
 "artist": "The Clientele",
 "title": "Blue Over Blue",
 "album": "Blue Over Blue",
@@ -147103,8 +147248,8 @@
 "Replacements-01",
 "TheReplacements-02"
 ],
-"fact": null,
-"source": null
+"fact": "The Replacements wrote this as a tribute to Alex Chilton, singer of the Box Tops and Big Star, and an idol of the band. It appears on their 1987 album Pleased to Meet Me, produced by Jim Dickinson, and started life as a demo called \"George from Outer Space.\"",
+"source": "https://en.wikipedia.org/wiki/Alex_Chilton_(song)"
 },
 {
 "artist": "The Replacements",
@@ -150473,6 +150618,18 @@
 "source": null
 },
 {
+"artist": "the Tubs",
+"title": "Fade to Black",
+"album": "",
+"year": null,
+"station": "WCYT",
+"files": [
+"TheTubs-02"
+],
+"fact": null,
+"source": null
+},
+{
 "artist": "The Tubs",
 "title": "Stoop To Me",
 "album": "Whos Gonna Love You Now?",
@@ -151412,8 +151569,8 @@
 "files": [
 "WarOnDrugs-05"
 ],
-"fact": null,
-"source": null
+"fact": "\"Wasted\" appears on The War on Drugs' 2021 album I Don't Live Here Anymore. Frontman Adam Granduciel has said it was an early song he had nearly abandoned because the drums felt stale, until he sent it to drummer Patrick Berkery to rework.",
+"source": "https://music.apple.com/us/album/1576851901"
 },
 {
 "artist": "The War on Drugs",
@@ -167097,8 +167254,8 @@
 "files": [
 "YEAHY-00"
 ],
-"fact": null,
-"source": null
+"fact": "\"Rich\" is the opening track of Yeah Yeah Yeahs' 2003 debut album, Fever to Tell. The New York trio turned down major-label offers while making it, paying for the sessions themselves and bringing in David Andrew Sitek of TV on the Radio as co-producer.",
+"source": "https://en.wikipedia.org/wiki/Fever_to_Tell"
 },
 {
 "artist": "Yeah Yeah Yeahs",
@@ -167925,8 +168082,8 @@
 "files": [
 "YoLaTengo-09"
 ],
-"fact": null,
-"source": null
+"fact": "\"Upside-Down\" is a short, catchy song written by Ira Kaplan for Yo La Tengo's 1992 album May I Sing with Me. That record was the band's first with bassist James McNew, who became a permanent member.",
+"source": "https://en.wikipedia.org/wiki/May_I_Sing_with_Me"
 },
 {
 "artist": "Yo La Tengo",
