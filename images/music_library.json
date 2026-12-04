@@ -512,8 +512,8 @@
 "files": [
 "ATribeCalledQuest-07"
 ],
-"fact": null,
-"source": null
+"fact": "\"Can I Kick It?\" appears on A Tribe Called Quest's debut album, People's Instinctive Travels and the Paths of Rhythm, and was released as a single in 1990. Its famous bassline is sampled from Lou Reed's 1972 song \"Walk on the Wild Side.\"",
+"source": "https://en.wikipedia.org/wiki/Can_I_Kick_It%3F"
 },
 {
 "artist": "A Tribe Called Quest",
@@ -1551,8 +1551,8 @@
 "files": [
 "Aerosmith-10"
 ],
-"fact": null,
-"source": null
+"fact": "Aerosmith's \"Rag Doll,\" from the 1987 album Permanent Vacation, was originally called \"Rag Time.\" Songwriter Holly Knight was brought in to help with the title, came up with the new name, and received a songwriting credit.",
+"source": "https://en.wikipedia.org/wiki/Rag_Doll_(Aerosmith_song)"
 },
 {
 "artist": "Aerosmith",
@@ -2845,8 +2845,8 @@
 "files": [
 "ALEXG-12"
 ],
-"fact": null,
-"source": null
+"fact": "\"Judge\" is from Rocket, the 2017 album Alex G released on Domino under the name (Sandy) Alex G. It is a compact track, about two and a half minutes long, on a 14-song record.",
+"source": "https://en.wikipedia.org/wiki/Rocket_(Alex_G_album)"
 },
 {
 "artist": "Alex G",
@@ -2917,8 +2917,8 @@
 "files": [
 "ALEXG-05"
 ],
-"fact": null,
-"source": null
+"fact": "\"Mud\" is a two-minute track from Beach Music, Alex G's 2015 album released on Domino. Alex Giannascoli is credited with producing and engineering the record.",
+"source": "https://en.wikipedia.org/wiki/Beach_Music_(album)"
 },
 {
 "artist": "Alex G",
@@ -4851,8 +4851,8 @@
 "files": [
 "AndyShauf-03"
 ],
-"fact": null,
-"source": null
+"fact": "\"Green Glass\" is from Wilds, a 2021 album Andy Shauf built from songs written during the sessions for The Neon Skyline. Shauf played all the instruments and recorded much of it on a little tape machine in his Toronto studio.",
+"source": "https://spillmagazine.com/60719"
 },
 {
 "artist": "Andy Shauf",
@@ -8489,8 +8489,8 @@
 "files": [
 "Babehoven-00"
 ],
-"fact": null,
-"source": null
+"fact": "\"I'm on Your Team\" was the lead single from Light Moving Time, the 2022 debut album by Hudson, New York band Babehoven on Double Double Whammy. Singer-songwriter Maya Bon works with bandmate and producer Ryan Albert.",
+"source": "https://www.pastemagazine.com/music/babehoven/light-moving-time-im-on-your-team"
 },
 {
 "artist": "Babes in Toyland",
@@ -8500,6 +8500,18 @@
 "station": "2.0",
 "files": [
 "BabesinToyland-00"
+],
+"fact": null,
+"source": null
+},
+{
+"artist": "Baby Berserk",
+"title": "French Manicure",
+"album": "Psycho Dance Sleaze",
+"year": 2027,
+"station": "WCYT",
+"files": [
+"BabyBerserk-00"
 ],
 "fact": null,
 "source": null
@@ -9289,8 +9301,8 @@
 "files": [
 "Bangles-03"
 ],
-"fact": null,
-"source": null
+"fact": "The title \"Eternal Flame\" came up after Susanna Hoffs told co-writer Billy Steinberg about the Bangles visiting Elvis Presley's Graceland, home to an eternal flame. Hoffs wrote the song with Steinberg and Tom Kelly, and it became a number one hit in both the US and UK.",
+"source": "https://en.wikipedia.org/wiki/Eternal_Flame_(song)"
 },
 {
 "artist": "Bangles",
@@ -9397,8 +9409,8 @@
 "files": [
 "baritalia-06"
 ],
-"fact": null,
-"source": null
+"fact": "\"Rooster\" is a single from Some Like It Hot, the 2025 album by London band bar italia on Matador Records. The album's title nods to the classic Billy Wilder film.",
+"source": "https://floodmagazine.com/206306/watch-bar-italia-rooster-live-video/"
 },
 {
 "artist": "bar italia",
@@ -10374,8 +10386,8 @@
 {
 "artist": "beabadoobee",
 "title": "No Punctuation",
-"album": "",
-"year": null,
+"album": "Bananas 4 Cats",
+"year": 2026,
 "station": "WCYT",
 "files": [
 "beabadoobee-16"
@@ -12123,8 +12135,8 @@
 "files": [
 "BECK-03"
 ],
-"fact": null,
-"source": null
+"fact": "\"Girl\" opens with a short, simple chiptune melody before acoustic guitars and drums arrive. Beck and the Dust Brothers started working on it years before it came out on Guero, and its video was inspired by Al Jaffee's fold-ins from MAD magazine.",
+"source": "https://en.wikipedia.org/wiki/Girl_(Beck_song)"
 },
 {
 "artist": "Beck",
@@ -12592,8 +12604,8 @@
 "BECK-31",
 "Beck-60"
 ],
-"fact": null,
-"source": null
+"fact": "\"Where It's At\" was the first single from Beck's album Odelay, released in 1996. Beck made it with the Dust Brothers production team, and the song won him a Grammy for Best Male Rock Vocal Performance.",
+"source": "https://en.wikipedia.org/wiki/Where_It%27s_At_(Beck_song)"
 },
 {
 "artist": "Beck",
@@ -13176,8 +13188,8 @@
 {
 "artist": "Belle & Sebastian",
 "title": "Colette and the Mystery Girl (Feat. Lisa Helps the Blind)",
-"album": "",
-"year": null,
+"album": "If You're Feeling Sinister",
+"year": 2026,
 "station": "WCYT",
 "files": [
 "BelleAndSebastian-09"
@@ -14613,8 +14625,8 @@
 "files": [
 "BigCountry-03"
 ],
-"fact": null,
-"source": null
+"fact": "Big Country's guitars on \"In a Big Country\" are famous for sounding like bagpipes. The song comes from the Scottish band's debut album, The Crossing, produced by Steve Lillywhite, and it reached the US Top 20.",
+"source": "https://en.wikipedia.org/wiki/In_a_Big_Country"
 },
 {
 "artist": "Big Country",
@@ -17640,8 +17652,8 @@
 "files": [
 "Blondie-08"
 ],
-"fact": null,
-"source": null
+"fact": "In 1981, Blondie's \"Rapture\" became the first number one single in the US to feature rap vocals. Hip-hop pioneer Fab 5 Freddy and artist Jean-Michel Basquiat both appear in the music video.",
+"source": "https://en.wikipedia.org/wiki/Rapture_(Blondie_song)"
 },
 {
 "artist": "Blondie",
@@ -23497,8 +23509,8 @@
 "files": [
 "BUILTT-20"
 ],
-"fact": null,
-"source": null
+"fact": "\"Center of the Universe\" was the lead single from Built to Spill's 1999 album Keep It Like a Secret. Phil Ek produced the record, with the early tracks cut at Bear Creek Studio in Woodinville, Washington.",
+"source": "https://en.wikipedia.org/wiki/Keep_It_Like_a_Secret"
 },
 {
 "artist": "Built to Spill",
@@ -24755,6 +24767,18 @@
 "station": "WCYT",
 "files": [
 "CAMERAO-11"
+],
+"fact": null,
+"source": null
+},
+{
+"artist": "Cameron Winter",
+"title": "Emperor XIII in Shades",
+"album": "",
+"year": null,
+"station": "WCYT",
+"files": [
+"CameronWinter-02"
 ],
 "fact": null,
 "source": null
@@ -28230,6 +28254,18 @@
 },
 {
 "artist": "Chastity Belt",
+"title": "Pavement",
+"album": "",
+"year": null,
+"station": "WCYT",
+"files": [
+"ChastityBelt-00"
+],
+"fact": null,
+"source": null
+},
+{
+"artist": "Chastity Belt",
 "title": "Time To Go Home",
 "album": "Time To Go Home",
 "year": 2015,
@@ -29017,8 +29053,8 @@
 "files": [
 "Chicago-18"
 ],
-"fact": null,
-"source": null
+"fact": "Producer David Foster brought in members of Toto, including guitarist Steve Lukather, to play on \"Hard to Say I'm Sorry.\" The song was featured in the film Summer Lovers and became Chicago's second US number one.",
+"source": "https://en.wikipedia.org/wiki/Hard_to_Say_I%27m_Sorry"
 },
 {
 "artist": "Chicago",
@@ -33841,8 +33877,8 @@
 "files": [
 "CultureClub-03"
 ],
-"fact": null,
-"source": null
+"fact": "After their first two singles missed the charts, Culture Club broke through with \"Do You Really Want to Hurt Me.\" It spent three weeks at number one in the UK in 1982 and later reached number two in the US.",
+"source": "https://en.wikipedia.org/wiki/Do_You_Really_Want_to_Hurt_Me"
 },
 {
 "artist": "Culture Club",
@@ -34389,8 +34425,8 @@
 "files": [
 "CyndiLauper-00"
 ],
-"fact": null,
-"source": null
+"fact": "\"All Through the Night\" was first recorded by its writer, Jules Shear, on his 1983 album Watch Dog. Cyndi Lauper's version from She's So Unusual reached number five, making her the first woman with four Top 5 hits on the Hot 100 from one album.",
+"source": "https://en.wikipedia.org/wiki/All_Through_the_Night_(Jules_Shear_song)"
 },
 {
 "artist": "Cyndi Lauper",
@@ -40680,6 +40716,18 @@
 },
 {
 "artist": "Dinosaur Jr.",
+"title": "No Friends",
+"album": "",
+"year": null,
+"station": "WCYT",
+"files": [
+"DinosaurJr-05"
+],
+"fact": null,
+"source": null
+},
+{
+"artist": "Dinosaur Jr.",
 "title": "Over It",
 "album": "Farm",
 "year": 2009,
@@ -42482,8 +42530,8 @@
 "files": [
 "DDOG-01"
 ],
-"fact": null,
-"source": null
+"fact": "\"Old News\" is the short opening track of Dr. Dog's 2007 album We All Belong, which the Philadelphia band recorded on 24-track tape. Rolling Stone ranked the song number 40 on its list of the 100 best songs of 2007.",
+"source": "https://en.wikipedia.org/wiki/We_All_Belong"
 },
 {
 "artist": "Dr. Dog",
@@ -43502,8 +43550,8 @@
 "files": [
 "DuranDuran-03"
 ],
-"fact": null,
-"source": null
+"fact": "\"Notorious\" was Duran Duran's first single as a trio after Roger Taylor and Andy Taylor left the lineup. Nile Rodgers of Chic co-produced it, and it reached number two in the US in 1987.",
+"source": "https://en.wikipedia.org/wiki/Notorious_(Duran_Duran_song)"
 },
 {
 "artist": "Duran Duran",
@@ -45702,8 +45750,8 @@
 "files": [
 "EltonJohn-03"
 ],
-"fact": null,
-"source": null
+"fact": "The video for \"I'm Still Standing,\" from the 1983 album Too Low for Zero, was directed by Russell Mulcahy and shot in Cannes and Nice on the French Riviera. A digitally restored version was released decades later.",
+"source": "https://en.wikipedia.org/wiki/I%27m_Still_Standing"
 },
 {
 "artist": "Elton John",
@@ -46076,8 +46124,8 @@
 "files": [
 "ElvisCostello-01"
 ],
-"fact": null,
-"source": null
+"fact": "\"I Hope You're Happy Now\" appears on Blood & Chocolate, the 1986 album that reunited Elvis Costello with the Attractions and producer Nick Lowe. Costello has said it took several attempts before they landed the final version.",
+"source": "https://en.wikipedia.org/wiki/I_Hope_You%27re_Happy_Now_(Elvis_Costello_song)"
 },
 {
 "artist": "Elvis Costello & The Attractions",
@@ -46843,8 +46891,8 @@
 "files": [
 "EPMD-00"
 ],
-"fact": null,
-"source": null
+"fact": "The title track of EPMD's 1988 debut album, Strictly Business, is built around a sample of Eric Clapton's cover of a Bob Marley song. Erick Sermon has said he liked how funky Clapton's version was.",
+"source": "https://www.complex.com/music/a/erick-sermon/erick-sermon-tells-all-the-stories-behind-his-classic-records-part-1"
 },
 {
 "artist": "EPMD",
@@ -50060,8 +50108,8 @@
 "files": [
 "FiveSatins-00"
 ],
-"fact": null,
-"source": null
+"fact": "The Five Satins recorded this doo-wop classic in 1956 in the basement of St. Bernadette's church in New Haven, Connecticut. Group leader Fred Parris wrote it, and it later turned up on the Dirty Dancing soundtrack.",
+"source": "https://en.wikipedia.org/wiki/In_the_Still_of_the_Night_(The_Five_Satins_song)"
 },
 {
 "artist": "FKA twigs",
@@ -50919,8 +50967,8 @@
 "files": [
 "FleetwoodMac-27"
 ],
-"fact": null,
-"source": null
+"fact": "Christine McVie wrote and sang \"Warm Ways\" for Fleetwood Mac's 1975 self-titled album. It was chosen as the album's first single in the UK, while \"Over My Head\" came out first in the US.",
+"source": "https://en.wikipedia.org/wiki/Warm_Ways"
 },
 {
 "artist": "Fleetwood Mac",
@@ -51627,8 +51675,8 @@
 {
 "artist": "Fontaines D.C.",
 "title": "Mimesis",
-"album": "",
-"year": null,
+"album": "Dopamine Chamber",
+"year": 2026,
 "station": "WCYT",
 "files": [
 "FontainesDC-24"
@@ -52490,8 +52538,8 @@
 "FrankOcean-03",
 "FrankOcean-06"
 ],
-"fact": null,
-"source": null
+"fact": "Frank Ocean originally wrote \"Thinkin Bout You\" for singer Bridget Kelly before releasing his own version. It appears on his album Channel Orange and was nominated for the Grammy for Record of the Year.",
+"source": "https://en.wikipedia.org/wiki/Thinkin_Bout_You_(Frank_Ocean_song)"
 },
 {
 "artist": "Frank Ocean",
@@ -53141,8 +53189,8 @@
 "files": [
 "FRIGHTENEDR-04"
 ],
-"fact": null,
-"source": null
+"fact": "\"The Modern Leper\" opens The Midnight Organ Fight, the 2008 album by Scottish band Frightened Rabbit. To make the record, the band stayed for a month with producer Peter Katis at his home studio in Connecticut.",
+"source": "https://en.wikipedia.org/wiki/The_Midnight_Organ_Fight"
 },
 {
 "artist": "Frightened Rabbit",
@@ -57021,8 +57069,8 @@
 "files": [
 "Gorillaz-00"
 ],
-"fact": null,
-"source": null
+"fact": "\"19-2000\" was the second single from the self-titled debut album by Gorillaz, the animated band created by Damon Albarn and Jamie Hewlett. A remix called the Soulchild Remix got lots of radio play, and the single reached number six in the UK.",
+"source": "https://en.wikipedia.org/wiki/19-2000"
 },
 {
 "artist": "Gorillaz",
@@ -58678,8 +58726,8 @@
 "files": [
 "GBYV-28"
 ],
-"fact": null,
-"source": null
+"fact": "\"Everywhere with Helicopter\" comes from Universal Truths and Cycles, the 2002 album that marked Guided by Voices' return to Matador Records. The Ohio band performed the song on The Late Late Show with Craig Kilborn.",
+"source": "https://en.wikipedia.org/wiki/Universal_Truths_and_Cycles"
 },
 {
 "artist": "Guided by Voices",
@@ -59698,8 +59746,8 @@
 "files": [
 "HanaVu-02"
 ],
-"fact": null,
-"source": null
+"fact": "\"Hammer\" was the second single from Los Angeles singer-songwriter Hana Vu's 2024 album Romanticism, released on Ghostly International. Henry Kaplan directed its video, which moves through a series of seemingly endless loops.",
+"source": "https://www.thelineofbestfit.com/news/hana-vu-shares-second-album-preview-hammer"
 },
 {
 "artist": "Hand Habits",
@@ -60058,8 +60106,8 @@
 "files": [
 "HarryStyles-02"
 ],
-"fact": null,
-"source": null
+"fact": "\"Adore You\" appears on Harry Styles' 2019 album Fine Line. Styles wrote it with Kid Harpoon, Tyler Johnson and Amy Allen, with Kid Harpoon producing.",
+"source": "https://en.wikipedia.org/wiki/Adore_You_(Harry_Styles_song)"
 },
 {
 "artist": "Harry Styles",
@@ -62478,6 +62526,18 @@
 "source": null
 },
 {
+"artist": "Hurray for the Riff Raff",
+"title": "Utopian Impulse",
+"album": "",
+"year": null,
+"station": "WCYT",
+"files": [
+"HurrayForTheRiffRaff-05"
+],
+"fact": null,
+"source": null
+},
+{
 "artist": "Hush Club",
 "title": "Flying Over Utah (radio edit)",
 "album": "Single",
@@ -64139,8 +64199,8 @@
 "files": [
 "IRONW-19"
 ],
-"fact": null,
-"source": null
+"fact": "\"Each Coming Night\" is from Our Endless Numbered Days, the 2004 Sub Pop album by Sam Beam, who records as Iron & Wine. It was made with producer Brian Deck at Engine Studios in Chicago, and the song was later featured in the film The Last Song.",
+"source": "https://en.wikipedia.org/wiki/Our_Endless_Numbered_Days"
 },
 {
 "artist": "Iron & Wine",
@@ -65867,8 +65927,8 @@
 "files": [
 "Jamiexx-02"
 ],
-"fact": null,
-"source": null
+"fact": "\"Treat Each Other Right\" is from Jamie xx's 2024 album In Waves. Its high-pitched vocal hook is sampled from soul singer Almeta Lattimore's 1975 song \"Oh My Love,\" layered over UK garage drums.",
+"source": "https://ra.co/reviews/36206"
 },
 {
 "artist": "Jamies",
@@ -69394,8 +69454,8 @@
 "files": [
 "JohnMayer-03"
 ],
-"fact": null,
-"source": null
+"fact": "John Mayer co-wrote \"No Such Thing\" with Clay Cook. It was the first single from Mayer's album Room for Squares and became his breakthrough hit, reaching number 13 on the Billboard Hot 100.",
+"source": "https://en.wikipedia.org/wiki/No_Such_Thing_(John_Mayer_song)"
 },
 {
 "artist": "John Mayer",
@@ -69689,8 +69749,8 @@
 "files": [
 "JohnTravolta-02"
 ],
-"fact": null,
-"source": null
+"fact": "John Farrar wrote \"You're the One That I Want\" especially for the 1978 film version of Grease. In the UK it spent nine weeks at number one and became one of the best-selling singles in British history.",
+"source": "https://en.wikipedia.org/wiki/You%27re_the_One_That_I_Want"
 },
 {
 "artist": "John Waite",
@@ -74562,8 +74622,8 @@
 "files": [
 "KingFloyd-00"
 ],
-"fact": null,
-"source": null
+"fact": "King Floyd cut \"Groove Me\" at Malaco's studio in Jackson, Mississippi, with producer Wardell Quezergue, in the same session that produced Jean Knight's \"Mr. Big Stuff.\" It started out as a B-side before becoming a hit.",
+"source": "https://en.wikipedia.org/wiki/Groove_Me"
 },
 {
 "artist": "King Gizzard & The Lizard Wizard",
@@ -74922,8 +74982,8 @@
 "files": [
 "KingGizzard-15"
 ],
-"fact": null,
-"source": null
+"fact": "\"Ice V\" comes from an album King Gizzard built around the seven modes of the major scale, with the first letters of the title words matching the modes. Initial recording took seven days of jamming, with Stu Mackenzie assembling each day's jams into songs.",
+"source": "https://en.wikipedia.org/wiki/Ice,_Death,_Planets,_Lungs,_Mushrooms_and_Lava"
 },
 {
 "artist": "King Gizzard & The Lizard Wizard",
@@ -75462,8 +75522,8 @@
 "files": [
 "KingGizzard-20"
 ],
-"fact": null,
-"source": null
+"fact": "\"Witchcraft\" is from King Gizzard's 2023 album PetroDragonic Apocalypse, which marked a return to the band's thrash metal side. It was released ahead of the album as part of a single with \"Gila Monster.\"",
+"source": "https://en.wikipedia.org/wiki/PetroDragonic_Apocalypse"
 },
 {
 "artist": "King Gizzard & The Lizard Wizard",
@@ -76903,8 +76963,8 @@
 "files": [
 "KURTV-16"
 ],
-"fact": null,
-"source": null
+"fact": "\"Bassackwards\" is a nearly ten-minute track from Kurt Vile's 2018 album Bottle It In. Despite its length, it was released as one of the album's advance singles.",
+"source": "https://en.wikipedia.org/wiki/Bottle_It_In"
 },
 {
 "artist": "Kurt Vile",
@@ -78107,6 +78167,18 @@
 ],
 "fact": "\"NIV\" is a track from Lambchop's 2016 album \"FLOTUS,\" with the title referencing the New International Version of the Bible. The song marked a notable sonic shift for the Nashville band, trading their usual chamber-pop sound for jittery, processed synths and a rhythmic bassline.",
 "source": "https://stereogum.com/1894207/lambchop-niv/music"
+},
+{
+"artist": "Lambchop",
+"title": "The New World Wave",
+"album": "",
+"year": null,
+"station": "WCYT",
+"files": [
+"Lambchop-02"
+],
+"fact": null,
+"source": null
 },
 {
 "artist": "Lambchop",
@@ -79683,6 +79755,18 @@
 "source": null
 },
 {
+"artist": "Lex Walton",
+"title": "Ultimate Love 4Ever",
+"album": "",
+"year": null,
+"station": "WCYT",
+"files": [
+"LexWalton-00"
+],
+"fact": null,
+"source": null
+},
+{
 "artist": "Lia Ices",
 "title": "Earthy",
 "album": "Family Album",
@@ -80268,8 +80352,8 @@
 "files": [
 "LippsInc-00"
 ],
-"fact": null,
-"source": null
+"fact": "Lipps Inc. was a Minneapolis project led by Steven Greenberg, who wrote and produced \"Funkytown\" and brought in Cynthia Johnson to sing it. The song spent four weeks at number one on the Billboard Hot 100 in 1980.",
+"source": "https://en.wikipedia.org/wiki/Funkytown"
 },
 {
 "artist": "Liquid Liquid",
@@ -80305,8 +80389,8 @@
 "files": [
 "LiquidLiquid-00"
 ],
-"fact": null,
-"source": null
+"fact": "\"Optimo\" is the title track of New York band Liquid Liquid's 1983 EP on 99 Records. A long-running club night in Glasgow, Scotland, founded in 1997 by DJs JD Twitch and JG Wilkes, took its name from the song and EP.",
+"source": "https://en.wikipedia.org/wiki/Optimo"
 },
 {
 "artist": "Lisa Lisa & The Cult Jam",
@@ -82952,8 +83036,8 @@
 {
 "artist": "m(h)aol",
 "title": "Male Loneliness Epidemic",
-"album": "",
-"year": null,
+"album": "Male Loneliness Epidemic",
+"year": 2027,
 "station": "WCYT",
 "files": [
 "Mhaol-01"
@@ -84576,8 +84660,8 @@
 "files": [
 "MaggieRogers-02"
 ],
-"fact": null,
-"source": null
+"fact": "Maggie Rogers was a student at New York University when she played a demo of \"Alaska\" for Pharrell Williams during a 2016 class critique session. Video of his amazed reaction went viral and helped launch her career.",
+"source": "https://en.wikipedia.org/wiki/Maggie_Rogers"
 },
 {
 "artist": "Maggie Rogers",
@@ -88384,8 +88468,8 @@
 "files": [
 "MileyCyrus-02"
 ],
-"fact": null,
-"source": null
+"fact": "\"Party in the U.S.A.\" was written by Dr. Luke, Claude Kelly and British singer Jessie J. Miley Cyrus' recording debuted at number two on the Billboard Hot 100 in 2009.",
+"source": "https://en.wikipedia.org/wiki/Party_in_the_U.S.A."
 },
 {
 "artist": "Miley Cyrus",
@@ -88552,8 +88636,8 @@
 "files": [
 "MinnieRiperton-01"
 ],
-"fact": null,
-"source": null
+"fact": "\"Les Fleur\" opens Minnie Riperton's 1970 debut solo album, Come to My Garden. Charles Stepney, who had worked with her band Rotary Connection, produced and arranged the album and co-wrote this song with Richard Rudolph.",
+"source": "https://en.wikipedia.org/wiki/Les_Fleur"
 },
 {
 "artist": "Minnie Riperton",
@@ -92009,8 +92093,8 @@
 "files": [
 "MyMorningJacket-08"
 ],
-"fact": null,
-"source": null
+"fact": "\"The Devil's Peanut Butter\" is an outtake from My Morning Jacket's 2005 album Z, released in 2025 for the album's 20th anniversary edition. Jim James says the melody popped into his head while walking across the Sydney Harbour Bridge, and that producer John Leckie did not like the title.",
+"source": "https://www.stereogum.com/2324760/my-morning-jacket-share-previously-unreleased-the-devils-peanut-butter-from-z-20th-anniversary-edition/music"
 },
 {
 "artist": "My Morning Jacket",
@@ -92071,6 +92155,18 @@
 ],
 "fact": "\"Wordless Chorus\" opens My Morning Jacket's 2005 album Z, their first made with an outside producer, John Leckie. The band recorded it at Allaire Studios in the Catskill Mountains of New York instead of at home in Louisville. Guitarist Carl Broemel and keyboardist Bo Koster joined the band for this album.",
 "source": "https://en.wikipedia.org/wiki/Z_(My_Morning_Jacket_album)"
+},
+{
+"artist": "My New Band Believe",
+"title": "Love Story",
+"album": "",
+"year": null,
+"station": "WCYT",
+"files": [
+"MyNewBandBelieve-00"
+],
+"fact": null,
+"source": null
 },
 {
 "artist": "Myles Smith",
@@ -96905,8 +97001,8 @@
 "files": [
 "OllyMurs-00"
 ],
-"fact": null,
-"source": null
+"fact": "\"Troublemaker,\" featuring Flo Rida, was the lead single from Olly Murs' 2012 album Right Place Right Time. It went straight to number one in the UK and was his first chart-topper to stay there for more than a week.",
+"source": "https://en.wikipedia.org/wiki/Troublemaker_(Olly_Murs_song)"
 },
 {
 "artist": "One Direction",
@@ -97320,8 +97416,8 @@
 "ORVILLEP-00",
 "OrvillePeck-01"
 ],
-"fact": null,
-"source": null
+"fact": "\"Turn to Hate\" is from Pony, the 2019 Sub Pop debut album by country singer Orville Peck, who is known for performing in a fringed mask. It was released as a single ahead of the album.",
+"source": "https://en.wikipedia.org/wiki/Pony_(Orville_Peck_album)"
 },
 {
 "artist": "Os Mutantes",
@@ -98904,8 +99000,8 @@
 "files": [
 "PARQUETC-11"
 ],
-"fact": null,
-"source": null
+"fact": "\"One Man, No City\" is a more than six-minute track from Parquet Courts' 2016 album Human Performance, with Austin Brown on lead vocals. Rolling Stone described its guitars as stretching out and doing sitar impressions over bongos.",
+"source": "https://www.rollingstone.com/music/music-album-reviews/human-performance-205624/"
 },
 {
 "artist": "Parquet Courts",
@@ -104511,8 +104607,8 @@
 "files": [
 "PrimalScream-01"
 ],
-"fact": null,
-"source": null
+"fact": "\"Come Together\" was released as a single in 1990 and reached number 26 in the UK. The single and album versions are very different: Terry Farley's mix follows a standard pop structure, while Andrew Weatherall's long album mix draws on house and dub and drops Bobby Gillespie's lead vocal.",
+"source": "https://en.wikipedia.org/wiki/Come_Together_(Primal_Scream_song)"
 },
 {
 "artist": "Primal Scream",
@@ -107058,8 +107154,8 @@
 "REM-21",
 "REM-39"
 ],
-"fact": null,
-"source": null
+"fact": "\"Talk About the Passion\" first appeared on R.E.M.'s 1983 debut album Murmur. In 1988 it was included on the compilation Eponymous and promoted with a black-and-white video directed by Jem Cohen.",
+"source": "https://en.wikipedia.org/wiki/Talk_About_the_Passion"
 },
 {
 "artist": "R.E.M.",
@@ -107375,8 +107471,8 @@
 "Radiohead- (27)",
 "Radiohead-05"
 ],
-"fact": null,
-"source": null
+"fact": "\"Backdrifts\" is an electronic track on Radiohead's 2003 album Hail to the Thief. The band recorded most of the album in just two weeks in Los Angeles with longtime producer Nigel Godrich.",
+"source": "https://en.wikipedia.org/wiki/Hail_to_the_Thief"
 },
 {
 "artist": "Radiohead",
@@ -107939,8 +108035,8 @@
 "Radiohead- (47)",
 "Radiohead-40"
 ],
-"fact": null,
-"source": null
+"fact": "According to guitarist Ed O'Brien's studio diary, \"Knives Out\" took 373 days to complete, even though he called it one of the most straight-ahead things the band had done in years. Its guitar work was influenced by the Smiths, and Michel Gondry directed the video.",
+"source": "https://en.wikipedia.org/wiki/Knives_Out_(song)"
 },
 {
 "artist": "Radiohead",
@@ -109948,8 +110044,8 @@
 "files": [
 "RedHotChiliPeppers-01"
 ],
-"fact": null,
-"source": null
+"fact": "\"Soul to Squeeze\" was recorded during the sessions for Blood Sugar Sex Magik but was left off the album. It was released as a single in 1993 from the Coneheads movie soundtrack and went to number one on the US Modern Rock chart.",
+"source": "https://en.wikipedia.org/wiki/Soul_to_Squeeze"
 },
 {
 "artist": "Red Hot Chili Peppers",
@@ -111647,8 +111743,8 @@
 "files": [
 "ROGUEW-01"
 ],
-"fact": null,
-"source": null
+"fact": "Rogue Wave's \"Eyes\" got a big boost from screen placements, including the movie Just Friends and the pilot episode of the TV series Heroes. The song was later certified gold in the United States.",
+"source": "https://en.wikipedia.org/wiki/Rogue_Wave_(band)"
 },
 {
 "artist": "Rogue Wave",
@@ -114531,8 +114627,8 @@
 "files": [
 "Santana-03"
 ],
-"fact": null,
-"source": null
+"fact": "\"Samba Pa Ti\" is an instrumental from Santana's 1970 album Abraxas, and its title means \"Samba for You.\" Carlos Santana has said it was the first song he felt he could call his own.",
+"source": "https://en.wikipedia.org/wiki/Samba_Pa_Ti"
 },
 {
 "artist": "Santana",
@@ -120014,8 +120110,8 @@
 {
 "artist": "SOAK",
 "title": "transmitter park",
-"album": "",
-"year": null,
+"album": "transmitter park",
+"year": 2027,
 "station": "WCYT",
 "files": [
 "Soak-10"
@@ -122672,8 +122768,8 @@
 "files": [
 "SPOON-30"
 ],
-"fact": null,
-"source": null
+"fact": "Spoon wrote \"The Agony of Laffitte\" about Ron Laffitte, a music executive who had promised to stick with the band before they lost their deal with Elektra. Saddle Creek released it in 1999 on a humorously titled two-song single with \"Laffitte Don't Fail Me Now.\"",
+"source": "https://en.wikipedia.org/wiki/A_Series_of_Sneaks"
 },
 {
 "artist": "Spoon",
@@ -126242,8 +126338,8 @@
 "files": [
 "SUFJANS-13"
 ],
-"fact": null,
-"source": null
+"fact": "This song from Sufjan Stevens' 2005 album Illinois is packed with references to the city of Decatur, but Stevens has said it was also \"an exercise in rhyme schemes.\" Banjo and accordion help drive its folk sound.",
+"source": "https://en.wikipedia.org/wiki/Illinois_(Sufjan_Stevens_album)"
 },
 {
 "artist": "Sufjan Stevens",
@@ -127457,8 +127553,8 @@
 "files": [
 "SUPERCHUNK-13"
 ],
-"fact": null,
-"source": null
+"fact": "\"Hyper Enough\" was the first single from Superchunk's 1995 album Here's Where the Strings Come In, released on Merge Records. The song later showed up in the video game NCAA Football 06 and the movie Yes Man.",
+"source": "https://en.wikipedia.org/wiki/Here%27s_Where_the_Strings_Come_In"
 },
 {
 "artist": "Superchunk",
@@ -129205,8 +129301,8 @@
 "files": [
 "TaioCruz-00"
 ],
-"fact": null,
-"source": null
+"fact": "\"Dynamite\" appears on British singer-songwriter Taio Cruz's album Rokstarr. Cruz worked on it with a team that included Dr. Luke, Max Martin, Benny Blanco and Bonnie McKee, and it became a multimillion seller.",
+"source": "https://en.wikipedia.org/wiki/Dynamite_(Taio_Cruz_song)"
 },
 {
 "artist": "Taio Cruz",
@@ -130571,8 +130667,8 @@
 "files": [
 "TaylorSwift-14"
 ],
-"fact": null,
-"source": null
+"fact": "\"Glitch\" is one of the bonus tracks on the 3am Edition of Taylor Swift's 2022 album Midnights. Swift wrote it with Jack Antonoff, Sounwave and Sam Dew.",
+"source": "https://en.wikipedia.org/wiki/Midnights"
 },
 {
 "artist": "Taylor Swift",
@@ -135032,8 +135128,8 @@
 "TheBeatles- (169)",
 "TheBeatles-65"
 ],
-"fact": null,
-"source": null
+"fact": "The Beatles recorded \"Polythene Pam\" and \"She Came In Through the Bathroom Window\" together as one continuous performance in July 1969. The pair flow into each other as part of the long medley on Abbey Road.",
+"source": "https://en.wikipedia.org/wiki/Polythene_Pam"
 },
 {
 "artist": "The Beatles",
@@ -135110,8 +135206,8 @@
 "TheBeatles- (114)",
 "TheBeatles-69"
 ],
-"fact": null,
-"source": null
+"fact": "The Beatles recorded their cover of Chuck Berry's \"Roll Over Beethoven\" in July 1963 for the album With the Beatles, with George Harrison singing lead. John Lennon had sung it in their early days before George took it over.",
+"source": "https://www.beatlesbible.com/songs/roll-over-beethoven/"
 },
 {
 "artist": "The Beatles",
@@ -135136,8 +135232,8 @@
 "TheBeatles- (141)",
 "TheBeatles-70"
 ],
-"fact": null,
-"source": null
+"fact": "George Harrison wrote \"Savoy Truffle\" as a playful tribute to his friend Eric Clapton's sweet tooth. Many of the lyrics came straight from the names of candies in a box of Mackintosh's Good News chocolates.",
+"source": "https://en.wikipedia.org/wiki/Savoy_Truffle"
 },
 {
 "artist": "The Beatles",
@@ -135162,8 +135258,8 @@
 "TheBeatles- (13)",
 "TheBeatles-71"
 ],
-"fact": null,
-"source": null
+"fact": "Paul McCartney came up with the idea of the Beatles posing as a fictional group called Sgt. Pepper's Lonely Hearts Club Band. The title track, recorded in early 1967, features a quartet of French horns.",
+"source": "https://en.wikipedia.org/wiki/Sgt._Pepper%27s_Lonely_Hearts_Club_Band_(song)"
 },
 {
 "artist": "The Beatles",
@@ -135175,8 +135271,8 @@
 "TheBeatles- (170)",
 "TheBeatles-72"
 ],
-"fact": null,
-"source": null
+"fact": "The idea for this reprise is credited to the Beatles' road manager Neil Aspinall, who figured that if the album had a welcome song, it should have a goodbye song too. The faster version was recorded on April 1, 1967.",
+"source": "https://en.wikipedia.org/wiki/Sgt._Pepper%27s_Lonely_Hearts_Club_Band_(song)"
 },
 {
 "artist": "The Beatles",
@@ -135188,8 +135284,8 @@
 "TheBeatles- (183)",
 "TheBeatles-73"
 ],
-"fact": null,
-"source": null
+"fact": "This Abbey Road song was recorded in one go with \"Polythene Pam,\" which leads straight into it in the album's medley. Joe Cocker also released a well-known cover version.",
+"source": "https://en.wikipedia.org/wiki/She_Came_In_Through_the_Bathroom_Window"
 },
 {
 "artist": "The Beatles",
@@ -135214,8 +135310,8 @@
 "TheBeatles- (100)",
 "TheBeatles-74"
 ],
-"fact": null,
-"source": null
+"fact": "\"She Said She Said\" was the last song the Beatles recorded for Revolver, in June 1966. Paul McCartney left partway through the session, so George Harrison is believed to have played bass on the finished track.",
+"source": "https://en.wikipedia.org/wiki/She_Said_She_Said"
 },
 {
 "artist": "The Beatles",
@@ -135253,8 +135349,8 @@
 "TheBeatles- (171)",
 "TheBeatles-75"
 ],
-"fact": null,
-"source": null
+"fact": "\"Slow Down\" is the Beatles' cover of a 1958 song by Larry Williams, one of their rock and roll favorites. Producer George Martin added a pounding piano part a few days after the band recorded it in June 1964.",
+"source": "https://en.wikipedia.org/wiki/Slow_Down_(Larry_Williams_song)"
 },
 {
 "artist": "The Beatles",
@@ -135279,8 +135375,8 @@
 "TheBeatles- (115)",
 "TheBeatles-76"
 ],
-"fact": null,
-"source": null
+"fact": "The finished \"Strawberry Fields Forever\" is two different takes joined together, even though they were in different keys and tempos. George Martin and engineer Geoff Emerick adjusted the tape speed until they matched, and the splice comes about a minute in.",
+"source": "https://en.wikipedia.org/wiki/Strawberry_Fields_Forever"
 },
 {
 "artist": "The Beatles",
@@ -135292,8 +135388,8 @@
 "TheBeatles- (142)",
 "TheBeatles-77"
 ],
-"fact": null,
-"source": null
+"fact": "George Harrison said \"Sun King\" was inspired by Fleetwood Mac's instrumental hit \"Albatross.\" The song's working title was \"Here Comes the Sun King,\" shortened to avoid confusion with Harrison's \"Here Comes the Sun.\"",
+"source": "https://en.wikipedia.org/wiki/Sun_King_(song)"
 },
 {
 "artist": "The Beatles",
@@ -135318,8 +135414,8 @@
 "TheBeatles- (160)",
 "TheBeatles-79"
 ],
-"fact": null,
-"source": null
+"fact": "\"Tell Me What You See\" was recorded in February 1965 and appears on the Help! album. Paul McCartney added electric piano, and the percussion includes a scraping instrument called a guiro.",
+"source": "https://en.wikipedia.org/wiki/Tell_Me_What_You_See"
 },
 {
 "artist": "The Beatles",
@@ -137197,8 +137293,8 @@
 "files": [
 "Cars-10"
 ],
-"fact": null,
-"source": null
+"fact": "Ric Ocasek wrote \"Drive,\" but bassist Benjamin Orr sang lead on it. Produced with Mutt Lange for the 1984 album Heartbeat City, it became the Cars' highest-charting single in most countries.",
+"source": "https://en.wikipedia.org/wiki/Drive_(The_Cars_song)"
 },
 {
 "artist": "The Cars",
@@ -137884,8 +137980,8 @@
 {
 "artist": "The Clean",
 "title": "Anything Could Happen",
-"album": "",
-"year": null,
+"album": "Boodle Boodle Boodle",
+"year": 1981,
 "station": "WCYT",
 "files": [
 "TheClean-02"
@@ -137896,8 +137992,8 @@
 {
 "artist": "The Clean",
 "title": "Billy Two",
-"album": "",
-"year": null,
+"album": "Boodle Boodle Boodle",
+"year": 1981,
 "station": "WCYT",
 "files": [
 "TheClean-03"
@@ -137908,8 +138004,8 @@
 {
 "artist": "The Clean",
 "title": "Crazy",
-"album": "",
-"year": null,
+"album": "Getaway",
+"year": 2001,
 "station": "WCYT",
 "files": [
 "TheClean-04"
@@ -137920,8 +138016,8 @@
 {
 "artist": "The Clean",
 "title": "Getting Older",
-"album": "",
-"year": null,
+"album": "Getting Older",
+"year": 1982,
 "station": "WCYT",
 "files": [
 "TheClean-00"
@@ -137932,8 +138028,8 @@
 {
 "artist": "The Clean",
 "title": "Slug Song",
-"album": "",
-"year": null,
+"album": "Great Sounds Great, Good Sounds Good, So-So Sounds So-So, Bad Sounds Bad, Rotten Sounds Rotten",
+"year": 1982,
 "station": "WCYT",
 "files": [
 "TheClean-01"
@@ -137944,8 +138040,8 @@
 {
 "artist": "The Clean",
 "title": "Tally Ho!",
-"album": "",
-"year": null,
+"album": "single",
+"year": 1981,
 "station": "WCYT",
 "files": [
 "TheClean-05"
@@ -139483,8 +139579,8 @@
 "files": [
 "DECEMBERISTS-09"
 ],
-"fact": null,
-"source": null
+"fact": "\"Why Would I Now?\" is the opening track of The Decemberists' five-song EP Florasongs. The EP arrived in October 2015 as a quick follow-up to their album What a Terrible World, What a Beautiful World, released that January.",
+"source": "https://diymag.com/news/the-decemberists-announce-new-florasongs-ep-share-why-would-i-now-track"
 },
 {
 "artist": "The Decemberists",
@@ -140871,8 +140967,8 @@
 "files": [
 "FLAMINGL-09"
 ],
-"fact": null,
-"source": null
+"fact": "\"Watching the Planets\" closes The Flaming Lips' 2009 double album Embryonic and features Karen O of the Yeah Yeah Yeahs. Her contributions were recorded by Wayne Coyne over the phone.",
+"source": "https://en.wikipedia.org/wiki/Embryonic_(album)"
 },
 {
 "artist": "The Flaming Lips",
@@ -144015,8 +144111,8 @@
 "files": [
 "Lumineers-01"
 ],
-"fact": null,
-"source": null
+"fact": "\"Ho Hey\" was the breakout single from The Lumineers' self-titled 2012 debut album and climbed to number three on the Billboard Hot 100. The band went on to earn Grammy nominations for Best New Artist and Best Americana Album.",
+"source": "https://en.wikipedia.org/wiki/The_Lumineers"
 },
 {
 "artist": "The Magnetic Fields",
@@ -144636,8 +144732,8 @@
 "files": [
 "MICROPHONES-03"
 ],
-"fact": null,
-"source": null
+"fact": "\"I Felt Your Shape\" is from The Glow Pt. 2, recorded by Phil Elverum at Dub Narcotic studio in Olympia, Washington. Elverum aimed for an organic sound on 16-track analog tape and generally recorded alone early in the morning.",
+"source": "https://en.wikipedia.org/wiki/The_Glow_Pt._2"
 },
 {
 "artist": "The Microphones",
@@ -146096,8 +146192,8 @@
 "files": [
 "NEWP-15"
 ],
-"fact": null,
-"source": null
+"fact": "\"Letter from an Occupant\" is a standout from Mass Romantic, the debut album by the Canadian indie rock group The New Pornographers. Neko Case takes the lead vocal on this burst of power pop.",
+"source": "https://en.wikipedia.org/wiki/Mass_Romantic"
 },
 {
 "artist": "The New Pornographers",
@@ -149710,8 +149806,8 @@
 "files": [
 "STROKES-01"
 ],
-"fact": null,
-"source": null
+"fact": "\"Juicebox\" was the lead single from The Strokes' third album, First Impressions of Earth, and was produced by David Kahne. It reached number 5 in the UK and became the band's first song to chart on the Billboard Hot 100, at number 98.",
+"source": "https://en.wikipedia.org/wiki/Juicebox_(song)"
 },
 {
 "artist": "The Strokes",
@@ -150621,7 +150717,7 @@
 "artist": "the Tubs",
 "title": "Fade to Black",
 "album": "",
-"year": null,
+"year": 2026,
 "station": "WCYT",
 "files": [
 "TheTubs-02"
@@ -150725,8 +150821,8 @@
 "TheUnicorns-00",
 "UNICORNS-00"
 ],
-"fact": null,
-"source": null
+"fact": "\"Rocket Ship\" is The Unicorns' cover of a Daniel Johnston song. It surfaced in 2014 as one of the bonus tracks on a reissue of the Montreal band's album Who Will Cut Our Hair When We're Gone?, around the time they reunited to tour.",
+"source": "https://www.stereogum.com/1693587/the-unicorns-rocketship-daniel-johnston-cover/news"
 },
 {
 "artist": "The Unicorns",
@@ -153462,8 +153558,8 @@
 "files": [
 "ThreeDogNight-04"
 ],
-"fact": null,
-"source": null
+"fact": "Paul Williams wrote \"An Old Fashioned Love Song\" with the Carpenters in mind, but Richard Carpenter passed on it. Three Dog Night recorded it instead and took it into the Billboard Top 5 in 1971.",
+"source": "https://en.wikipedia.org/wiki/An_Old_Fashioned_Love_Song"
 },
 {
 "artist": "Three Dog Night",
@@ -157062,8 +157158,8 @@
 "files": [
 "TwentyOnePilots-01"
 ],
-"fact": null,
-"source": null
+"fact": "\"Holding On to You\" first appeared on Twenty One Pilots' 2011 album Regional at Best. The band reworked it with producer Greg Wells, and it became the first single from Vessel, their debut on Fueled by Ramen.",
+"source": "https://en.wikipedia.org/wiki/Holding_On_to_You_(Twenty_One_Pilots_song)"
 },
 {
 "artist": "Twin Shadow",
@@ -157085,6 +157181,18 @@
 "station": "2.0",
 "files": [
 "TwistedSister-00"
+],
+"fact": null,
+"source": null
+},
+{
+"artist": "Twisted Teens",
+"title": "Be An Angel",
+"album": "",
+"year": null,
+"station": "WCYT",
+"files": [
+"TwistedTeens-07"
 ],
 "fact": null,
 "source": null
@@ -159069,6 +159177,18 @@
 "station": "WCYT",
 "files": [
 "UnknownMortalOrchestra-00"
+],
+"fact": null,
+"source": null
+},
+{
+"artist": "untitled (halo)",
+"title": "easy rider (CLEAN)",
+"album": "",
+"year": null,
+"station": "WCYT",
+"files": [
+"untitledHalo-01"
 ],
 "fact": null,
 "source": null
@@ -161681,8 +161801,8 @@
 "files": [
 "Wednesday-07"
 ],
-"fact": null,
-"source": null
+"fact": "\"Candy Breath\" is from Bleeds, the 2025 album by North Carolina band Wednesday on Dead Oceans. It was recorded in Asheville with producer Alex Farrar, who had also worked on the band's albums Twin Plagues and Rat Saw God.",
+"source": "https://en.wikipedia.org/wiki/Bleeds_(Wednesday_album)"
 },
 {
 "artist": "Wednesday",
@@ -164438,8 +164558,8 @@
 "Wilco- (25)",
 "Wilco-41"
 ],
-"fact": null,
-"source": null
+"fact": "\"Theologians\" appears on Wilco's A Ghost Is Born (2004), and its lyrics gave the album its title. The record was produced by the band with Jim O'Rourke.",
+"source": "https://pastemagazine.com/music/wilco/wilco-in-the-company-of-ghosts"
 },
 {
 "artist": "Wilco",
