@@ -501,7 +501,8 @@
     document.addEventListener('DOMContentLoaded', () => {
       // First render after widget has had a chance to load (one poll = 10s)
       setTimeout(renderRecentPlays, 1000);
-      setInterval(renderRecentPlays, 10_000);
+      var _ri = setInterval(renderRecentPlays, 10_000);
+      (window.__pageCleanup = window.__pageCleanup || []).push(function(){ clearInterval(_ri); });
     });
   </script>
 

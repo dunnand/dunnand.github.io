@@ -118,7 +118,7 @@
   function sync(){var i=window.WCYTNav?WCYTNav.getStation():0;document.querySelectorAll('.sw button').forEach(function(x){x.classList.toggle('on',+x.dataset.i===i)});if(i!==station){station=i;load()}
     $('listen').classList.toggle('playing',!!(window.WCYTNav&&WCYTNav.isPlaying()))}
   $('listen').onclick=function(){if(window.WCYTNav)WCYTNav.toggle();setTimeout(sync,50)};
-  window.addEventListener('load',function(){station=window.WCYTNav?WCYTNav.getStation():0;sync();load();setInterval(sync,1000);setInterval(load,30000)});
+  window.addEventListener('load',function(){station=window.WCYTNav?WCYTNav.getStation():0;sync();load();var a=setInterval(sync,1000),b=setInterval(load,30000);(window.__pageCleanup=window.__pageCleanup||[]).push(function(){clearInterval(a);clearInterval(b)})});
 })();
 </script>
 <script src="/nav.js"></script>

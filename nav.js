@@ -195,8 +195,12 @@
 
   /* ── INJECT ──────────────────────────────────────────────────────────── */
   function inject() {
+    // remember what belongs to the page (so a page swap can replace it)
+    spaPageNodes = Array.from(document.body.children).filter(el => el.id !== 'wcyt-sticky');
+    document.head.querySelectorAll('style:not([data-wn])').forEach(s => s.setAttribute('data-page', '1'));
     // CSS
     const style = document.createElement('style');
+    style.setAttribute('data-wn', '1');
     style.textContent = css;
     document.head.appendChild(style);
 
@@ -231,6 +235,7 @@
     });
 
     initPlayer();
+    initSpa();
 
     // Hamburger
     const burger = nav.querySelector('.wn-burger');
@@ -321,6 +326,123 @@
     // lets pages (homepage toggle / hero button) drive the same player
     window.WCYTNav = { setStation: setStation, toggle: () => $('wn-np-btn').click(), getStation: () => station,
       isPlaying: () => $('wn-np').classList.contains('playing') };
+  }
+
+
+  /* ── PAGE SWAPS (keeps the stream playing between pages) ─────────────── */
+  let spaPageNodes = [], spaKey = '', spaBusy = false;
+  const SPA_PATHS = ['/', '/about', '/awards', '/contact', '/team', '/sports', '/podcasts', '/playlist'];
+
+  function spaNorm(u) {
+    let p = u.pathname.replace(/index\.html$/, '').replace(/\.html$/, '');
+    if (p.length > 1) p = p.replace(/\/$/, '');
+    return p || '/';
+  }
+  function spaEligible(a, e) {
+    if (e.defaultPrevented || e.button !== 0 || e.metaKey || e.ctrlKey || e.shiftKey || e.altKey) return null;
+    if (!a || a.target && a.target !== '_self' || a.hasAttribute('download')) return null;
+    let u; try { u = new URL(a.href, location.href); } catch (x) { return null; }
+    if (u.origin !== location.origin || SPA_PATHS.indexOf(spaNorm(u)) < 0) return null;
+    return u;
+  }
+  function spaLoadScript(src) {
+    return new Promise(res => {
+      const s = document.createElement('script');
+      s.src = src; s.onload = s.onerror = () => { s.remove(); res(); };
+      document.head.appendChild(s);
+    });
+  }
+  async function spaRunScripts(scripts) {
+    // run inline scripts in a private scope (no const/let clashes), page order preserved
+    const dae = document.addEventListener, wae = window.addEventListener;
+    document.addEventListener = function (t, f, o) { if (t === 'DOMContentLoaded') { setTimeout(f, 0); return; } return dae.call(this, t, f, o); };
+    window.addEventListener = function (t, f, o) { if (t === 'load') { setTimeout(f, 0); return; } return wae.call(this, t, f, o); };
+    let chunk = [];
+    const flush = () => {
+      if (!chunk.length) return;
+      let code = chunk.join('\n;\n'); chunk = [];
+      const names = []; code.replace(/^\s*(?:async\s+)?function\s+([A-Za-z_$][\w$]*)/gm, (m, nm) => { names.push(nm); });
+      code += '\n;' + names.map(nm => 'try{if(typeof ' + nm + "!=='undefined')window." + nm + '=' + nm + ';}catch(e){}').join('');
+      try { new Function(code)(); } catch (err) { console.error('[wcyt nav] page script failed', err); }
+    };
+    try {
+      for (const s of scripts) {
+        const src = s.getAttribute('src');
+        if (!src) { chunk.push(s.textContent); continue; }
+        flush();
+        const p = new URL(src, location.href).pathname;
+        if (p === '/nav.js') continue;
+        if (p === '/playlist-widget.js' && window.WCYTPlaylist) continue;
+        await spaLoadScript(src);
+      }
+      flush();
+    } finally {
+      setTimeout(() => { document.addEventListener = dae; window.addEventListener = wae; }, 50);
+    }
+  }
+  async function spaGo(u, push) {
+    if (spaBusy) { location.href = u.href; return; }
+    spaBusy = true;
+    try {
+      const res = await fetch(u.pathname + u.search, { credentials: 'same-origin' });
+      if (!res.ok) throw new Error('HTTP ' + res.status);
+      const doc = new DOMParser().parseFromString(await res.text(), 'text/html');
+      if (!doc.body) throw new Error('no body');
+
+      // page-specific cleanup (intervals etc.)
+      (window.__pageCleanup || []).forEach(f => { try { f(); } catch (x) {} });
+      window.__pageCleanup = [];
+
+      // head: swap page styles, title
+      document.head.querySelectorAll('style[data-page]').forEach(s => s.remove());
+      doc.head.querySelectorAll('style').forEach(s => {
+        const c = document.importNode(s, true); c.setAttribute('data-page', '1'); document.head.appendChild(c);
+      });
+      doc.head.querySelectorAll('link[rel="stylesheet"]').forEach(l => {
+        if (!document.head.querySelector('link[href="' + l.getAttribute('href') + '"]')) document.head.appendChild(document.importNode(l, true));
+      });
+      document.title = doc.title || document.title;
+      document.body.className = doc.body.className;
+
+      // body: replace page nodes, keep nav + player
+      spaPageNodes.forEach(el => el.remove());
+      const scripts = Array.from(doc.body.querySelectorAll('script'));
+      scripts.forEach(s => s.remove());
+      doc.body.querySelectorAll('#wcyt-nav, #wcyt-mobile-menu').forEach(el => el.remove());
+      spaPageNodes = Array.from(doc.body.childNodes).map(nd => document.importNode(nd, true));
+      spaPageNodes.forEach(nd => document.body.appendChild(nd));
+      spaPageNodes = spaPageNodes.filter(nd => nd.nodeType === 1);
+
+      if (push) history.pushState({ spa: 1 }, '', u.pathname + u.search + u.hash);
+      spaKey = u.pathname + u.search;
+      window.scrollTo(0, u.hash ? 0 : 0);
+      document.querySelectorAll('.wn-folder.open').forEach(f => f.classList.remove('open'));
+      const sq = document.querySelector('header#header'); if (sq) sq.style.cssText = 'display:none!important';
+
+      await spaRunScripts(scripts);
+      if (u.hash) { const t = document.getElementById(u.hash.slice(1)); if (t) t.scrollIntoView(); }
+      refresh();
+    } catch (err) {
+      console.warn('[wcyt nav] falling back to full load', err);
+      location.href = u.href;
+    } finally { spaBusy = false; }
+  }
+  function initSpa() {
+    spaKey = location.pathname + location.search;
+    document.addEventListener('click', e => {
+      const a = e.target.closest && e.target.closest('a[href]');
+      const u = a && spaEligible(a, e);
+      if (!u) return;
+      if (u.pathname + u.search === spaKey && u.hash) return;      // same-page anchor: browser handles it
+      e.preventDefault();
+      spaGo(u, true);
+    });
+    window.addEventListener('popstate', () => {
+      if (location.pathname + location.search === spaKey) return;   // hash-only change
+      const u = new URL(location.href);
+      if (SPA_PATHS.indexOf(spaNorm(u)) < 0) { location.reload(); return; }
+      spaGo(u, false);
+    });
   }
 
   if (document.readyState === 'loading') {
