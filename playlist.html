@@ -8,7 +8,7 @@
   <link rel="icon" type="image/x-icon" href="/images/squarespace/favicon.ico">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&display=swap">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&family=Space+Mono&display=swap">
 
   <style>
     *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
@@ -413,6 +413,15 @@
     .wcyt-backdrop{display:none!important}
     .wcyt-full-now-card{background:none!important}
     .wcyt-history-art--full,.recent-show-img{border-radius:4px!important}
+  
+    /* cover grid */
+    .recent-shows-list{display:grid!important;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:26px 16px!important}
+    .recent-show-item{display:block!important;border-top:none!important;padding:0!important}
+    .recent-show-time{font:12px 'Space Mono',monospace;color:#888;margin-bottom:8px;letter-spacing:.04em}
+    .recent-show-img{display:block;width:100%!important;height:auto!important;aspect-ratio:1;margin-bottom:8px}
+    .recent-show-name{white-space:normal!important;font-size:14px!important;line-height:1.25}
+    .recent-show-meta{font-size:12px!important;color:#999!important;margin-top:2px!important}
+    @media(max-width:600px){.recent-shows-list{grid-template-columns:repeat(2,1fr)!important}}
   </style>
 </head>
 
@@ -478,15 +487,14 @@
         el.innerHTML = '<div class="wcyt-loading" style="color:#555">No recent plays yet — check back soon.</div>';
         return;
       }
-      el.innerHTML = plays.map(s => `
+      el.innerHTML = plays.slice(0, 20).map(s => `
         <div class="recent-show-item">
+          <div class="recent-show-time">${escHtml(s.time)}</div>
           <img class="recent-show-img${s.artUrl ? '' : ' fallback'}"
             src="${escHtml(s.artUrl || FALLBACK_IMG)}" alt="${escHtml(s.artist)}"
             onerror="this.src='${FALLBACK_IMG}';this.classList.add('fallback')">
-          <div class="recent-show-info">
-            <div class="recent-show-name">${escHtml(s.artist)}</div>
-            <div class="recent-show-meta">${escHtml(s.title)}<span class="recent-show-station">${escHtml(s.time)}</span></div>
-          </div>
+          <div class="recent-show-name">${escHtml(s.artist)}</div>
+          <div class="recent-show-meta">${escHtml(s.title)}</div>
         </div>`).join('');
     }
 
