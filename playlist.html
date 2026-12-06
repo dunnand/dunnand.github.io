@@ -20,7 +20,7 @@
       --card:    #161616;
       --border:  #2a2a2a;
       --muted:   #888888;
-      --accent:  #c8102e;
+      --accent:  #ffffff;
       --white:   #ffffff;
       --font:    'Space Grotesk', sans-serif;
     }
@@ -34,7 +34,7 @@
       background: var(--dark);
       color: var(--white);
       padding: 48px 32px 40px;
-      border-bottom: 3px solid var(--accent);
+      border-bottom: 1px solid #262626;
     }
     .page-header-eyebrow {
       font-size: 11px;
@@ -196,7 +196,7 @@
       border-radius: 50%;
       border: none;
       background: var(--accent);
-      color: var(--white);
+      color: #000;
       cursor: pointer;
       display: inline-flex;
       align-items: center;
@@ -272,7 +272,7 @@
       font-variant-numeric: tabular-nums;
       width: 52px;
       text-align: center;
-      background: rgba(200,16,46,.12);
+      background: rgba(255,255,255,.12);
       padding: 4px 6px;
       border-radius: 4px;
     }
@@ -370,7 +370,7 @@
       font-size: 11px;
       font-weight: 700;
       color: var(--accent);
-      background: rgba(200,16,46,.1);
+      background: rgba(255,255,255,.1);
       padding: 2px 7px;
       border-radius: 4px;
       margin-left: 8px;
@@ -397,6 +397,14 @@
       .wcyt-full-song { flex-direction: column; align-items: center; }
       .wcyt-full-art { width: 260px; height: 260px; }
     }
+  
+    /* flat, no boxes */
+    .stat-card,.feature-card,.info-card,.where-card,.sport-card,.episode-card,.team-card,.wcyt-full-now-card{background:none!important;border:none!important;border-top:1px solid #262626!important;border-radius:0!important;box-shadow:none!important}
+    .team-card{border-top:none!important}
+    .team-card:hover,.episode-card:hover,.sport-card:hover{transform:none!important}
+    .info-card-icon,.where-card-icon,.sport-card-icon{background:none!important;border:none!important;border-radius:0!important;padding:0}
+    .stat-card{text-align:left!important;padding-left:0!important}
+    .info-card,.where-card{padding-left:0!important;padding-right:0!important}
   </style>
 </head>
 

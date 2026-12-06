@@ -12,14 +12,14 @@
     *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
     :root {
       --black:#0d0d0d; --dark:#111111; --mid:#1a1a1a; --card:#161616;
-      --border:#2a2a2a; --muted:#888888; --accent:#c8102e; --white:#ffffff;
+      --border:#2a2a2a; --muted:#888888; --accent:#ffffff; --white:#ffffff;
       --font:'Space Grotesk', sans-serif;
     }
     html { font-family: var(--font); background: var(--black); color: var(--white); }
     body { min-height: 100vh; display: flex; flex-direction: column; }
 
     header {
-      background: var(--dark); border-bottom: 3px solid var(--accent);
+      background: var(--dark); border-bottom: 1px solid #262626;
       padding: 18px 22px; display: flex; align-items: baseline; gap: 14px; flex-wrap: wrap;
     }
     .eyebrow { font-size: 11px; font-weight: 700; letter-spacing: .18em; text-transform: uppercase; color: var(--accent); }
@@ -43,7 +43,7 @@
       background: var(--card); color: var(--muted); font: inherit; font-size: 12.5px;
       font-weight: 600; cursor: pointer; transition: all .15s; white-space: nowrap;
     }
-    .chip.active { background: var(--accent); border-color: var(--accent); color: #fff; }
+    .chip.active { background: var(--accent); border-color: var(--accent); color: #000; }
     .chip .n { opacity: .6; font-weight: 400; }
     select.chip { appearance: none; padding-right: 26px;
       background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='10' height='6'%3E%3Cpath d='M0 0l5 6 5-6z' fill='%23888'/%3E%3C/svg%3E");
@@ -113,7 +113,7 @@
 <header>
   <div>
     <div class="eyebrow">WCYT · The Point 91 FM</div>
-    <h1>🎵 Music Library</h1>
+    <h1>Music Library</h1>
   </div>
   <div class="live-tag">Live from the station playlist · <a href="planner.html">Broadcast Planner →</a></div>
 </header>
@@ -301,5 +301,6 @@
   load();
 </script>
 
+  <script src="/nav.js"></script>
 </body>
 </html>
