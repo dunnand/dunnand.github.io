@@ -445,7 +445,6 @@
   // For artists whose music isn't on iTunes (e.g. Bandcamp-only releases).
   // Key: normalized artist name (lowercase, no punctuation). Value: image URL.
   const ART_OVERRIDES = {
-    'cindylee': 'https://f4.bcbits.com/img/a1091823768_10.jpg',
   };
 
   // Song-level overrides exported from the art review tool.
@@ -493,8 +492,7 @@
         }
       }
     }
-    const key = normArtist(artist);
-    return ART_OVERRIDES[key] ?? null;
+    return null;
   }
 
   // ── Album art ─────────────────────────────────────────────────────────────
