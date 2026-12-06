@@ -100,7 +100,12 @@
     for(var k=0;k<src.length;k++){var s=src[k];if(s&&String(s.listenurl||'').endsWith(SUFFIX[i])&&s.title){var t=String(s.title),p=t.indexOf(' - ');if(p>0)return{artist:t.slice(0,p).trim(),title:t.slice(p+3).trim()}}}}catch(e){}return null}
   var station=0,seq=0;
   async function load(){var my=++seq,j;try{j=await(await fetch(RAWS[station],{cache:'no-store'})).json()}catch(e){return}
-    if(!j||!j.now)return;var now=j.now,lv=await live(station);
+    if(!j||!j.now)return;
+    var BAD=['liner','legal id','btyb','sponsor'],blk=function(r){var h=((r.artist||'')+' '+(r.title||'')).toLowerCase();return BAD.some(function(t){return h.indexOf(t)>-1})};
+    var now=j.now,lv=await live(station);
+    if(lv&&blk(lv))lv=null;
+    j.recent=(j.recent||[]).filter(function(r){return!blk(r)});
+    if(blk(now))now=j.recent.shift()||now;
     if(lv&&(lv.artist!==now.artist||lv.title!==now.title)){j.recent=[now].concat(j.recent||[]);now=lv;}
     var rest=(j.recent||[]).filter(function(r){return!(r.artist===now.artist&&r.title===now.title)});
     var seen={},list=[now].concat(rest).filter(function(r){var k=(r.artist+'|'+r.title).toLowerCase();if(seen[k])return false;return seen[k]=true}).slice(0,8);

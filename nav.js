@@ -298,8 +298,11 @@
   async function refresh() {
     const idx = station;
     let n = null;
+    const BAD = ['liner', 'legal id', 'btyb', 'sponsor'];
+    const blk = r => !r || BAD.some(t => ((r.artist || '') + ' ' + (r.title || '')).toLowerCase().indexOf(t) > -1);
     try { n = await liveNow(idx); } catch (e) {}
-    if (!n) { try { const j = await (await fetch(ST[idx].json, { cache: 'no-store' })).json(); n = j.now; } catch (e) {} }
+    if (blk(n)) n = null;
+    if (!n) { try { const j = await (await fetch(ST[idx].json, { cache: 'no-store' })).json(); n = blk(j.now) ? (j.recent || []).find(r => !blk(r)) : j.now; } catch (e) {} }
     if (idx !== station) return;
     if (!n) { $('wn-np-song').textContent = ST[idx].name; return; }
     $('wn-np-song').innerHTML = '<b>' + esc(n.artist) + '</b> — ' + esc(n.title);
