@@ -3758,8 +3758,8 @@
 "files": [
 "Alvvays-10"
 ],
-"fact": null,
-"source": null
+"fact": "\"Pharmacist\" opens Blue Rev, the third album by Canadian indie-pop band Alvvays. It was the album's first single, released July 6, 2022 on Polyvinyl. It was also the band's first new music since their 2017 album Antisocialites.",
+"source": "https://en.wikipedia.org/wiki/Pharmacist_(song)"
 },
 {
 "artist": "Alvvays",
@@ -12123,8 +12123,8 @@
 "files": [
 "BECK-33"
 ],
-"fact": null,
-"source": null
+"fact": "\"Gimme\" is a 2013 standalone single from Beck, built around a xylophone groove. It was the third in a trio of singles that year, following \"Defriended\" and \"I Won't Be Long\". It was not tied to a full album at the time.",
+"source": "https://www.rollingstone.com/music/music-news/beck-breaks-out-the-xylophone-on-gimme-195602/"
 },
 {
 "artist": "Beck",
@@ -20073,8 +20073,8 @@
 "files": [
 "Bombino-00"
 ],
-"fact": null,
-"source": null
+"fact": "\"Darfuq\" is the sixth track on Sahel, the 2023 album from Niger's Tuareg guitarist Bombino. Sahel was his first full album in over five years, following 2018's Deran. The song is credited to Goumour Almoctar, Bombino's legal name.",
+"source": "https://www.prestomusic.com/jazz/products/9535590--sahel"
 },
 {
 "artist": "Bon Iver",
@@ -23251,6 +23251,18 @@
 "source": null
 },
 {
+"artist": "Buck Meek",
+"title": "Under The Bridge",
+"album": "",
+"year": null,
+"station": "WCYT",
+"files": [
+"BuckMeek-08"
+],
+"fact": null,
+"source": null
+},
+{
 "artist": "Buck Owens and the Buckaroos",
 "title": "Act Naturally",
 "album": "single",
@@ -23725,8 +23737,8 @@
 "files": [
 "BUILTT-19"
 ],
-"fact": null,
-"source": null
+"fact": "\"The Plan\" opens Built to Spill's 1999 album Keep It Like a Secret, released February 2, 1999. It was the Idaho indie-rock band's fourth studio album and their second for Warner Bros. Records.",
+"source": "https://en.wikipedia.org/wiki/Keep_It_Like_a_Secret"
 },
 {
 "artist": "Built to Spill",
@@ -26020,8 +26032,8 @@
 "CarrieUnderwood- (1)",
 "CarrieUnderwood-01"
 ],
-"fact": null,
-"source": null
+"fact": "Carrie Underwood co-wrote \"Undo It\" with Kara DioGuardi, Marti Frederiksen and Luke Laird. A single from her album Play On, it went to number one on Billboard's country chart in 2010.",
+"source": "https://en.wikipedia.org/wiki/Undo_It"
 },
 {
 "artist": "Carson McHone",
@@ -27924,6 +27936,18 @@
 "station": "2.0",
 "files": [
 "CharlesWright-00"
+],
+"fact": null,
+"source": null
+},
+{
+"artist": "Charli xcx",
+"title": "Camera",
+"album": "",
+"year": null,
+"station": "2.0",
+"files": [
+"Charliexcx-02"
 ],
 "fact": null,
 "source": null
@@ -29901,6 +29925,18 @@
 "source": null
 },
 {
+"artist": "CHVRCHES",
+"title": "Evil",
+"album": "",
+"year": null,
+"station": "WCYT",
+"files": [
+"Chvrches-16"
+],
+"fact": null,
+"source": null
+},
+{
 "artist": "Chvrches",
 "title": "Get Out",
 "album": "Love is Dead",
@@ -31351,8 +31387,8 @@
 "Coldplay- (7)",
 "Coldplay-05"
 ],
-"fact": null,
-"source": null
+"fact": "Chris Martin came up with the piano riff late in the making of A Rush of Blood to the Head, and the band nearly saved the song for a future album. \"Clocks\" went on to win the Grammy for Record of the Year in 2004.",
+"source": "https://en.wikipedia.org/wiki/Clocks_(song)"
 },
 {
 "artist": "Coldplay",
@@ -31377,8 +31413,8 @@
 "Coldplay- (1)",
 "Coldplay-07"
 ],
-"fact": null,
-"source": null
+"fact": "\"Fix You\" opens quietly with organ before building into a full-band rock finish. It was the second single from the 2005 album X&Y and reached number four in the UK.",
+"source": "https://en.wikipedia.org/wiki/Fix_You"
 },
 {
 "artist": "Coldplay",
@@ -31390,8 +31426,8 @@
 "Coldplay- (10)",
 "Coldplay-08"
 ],
-"fact": null,
-"source": null
+"fact": "\"In My Place\" was the lead single from A Rush of Blood to the Head in 2002 and reached number two in the UK. It won Coldplay a Grammy for Best Rock Performance by a Duo or Group with Vocal.",
+"source": "https://en.wikipedia.org/wiki/In_My_Place"
 },
 {
 "artist": "Coldplay",
@@ -31440,8 +31476,8 @@
 "Coldplay- (5)",
 "Coldplay-10"
 ],
-"fact": null,
-"source": null
+"fact": "Coldplay had been listening to Kate Bush when they made \"Speed of Sound,\" and its drumbeat recalls her \"Running Up That Hill.\" The song reached number eight on the Billboard Hot 100.",
+"source": "https://en.wikipedia.org/wiki/Speed_of_Sound_(song)"
 },
 {
 "artist": "Coldplay",
@@ -31453,8 +31489,8 @@
 "Coldplay- (8)",
 "Coldplay-11"
 ],
-"fact": null,
-"source": null
+"fact": "The main riff in \"Talk\" is borrowed from \"Computer Love\" by German electronic pioneers Kraftwerk, with guitar taking over the synthesizer line. Coldplay got Kraftwerk's permission to use it.",
+"source": "https://en.wikipedia.org/wiki/Talk_(Coldplay_song)"
 },
 {
 "artist": "Coldplay",
@@ -31466,8 +31502,8 @@
 "Coldplay- (6)",
 "Coldplay-12"
 ],
-"fact": null,
-"source": null
+"fact": "The music video, directed by Jamie Thraves, plays its story in reverse, so Chris Martin had to learn to sing the song backwards. It won three MTV Video Music Awards in 2003.",
+"source": "https://en.wikipedia.org/wiki/The_Scientist_(song)"
 },
 {
 "artist": "Coldplay",
@@ -31479,8 +31515,8 @@
 "Coldplay- (9)",
 "Coldplay-13"
 ],
-"fact": null,
-"source": null
+"fact": "\"Trouble,\" from Coldplay's debut album Parachutes, reached the top 10 in the UK. A second music video made by Tim Hope won an MTV Video Music Award for Best Art Direction.",
+"source": "https://en.wikipedia.org/wiki/Trouble_(Coldplay_song)"
 },
 {
 "artist": "Coldplay",
@@ -31516,8 +31552,8 @@
 "Coldplay- (4)",
 "Coldplay-14"
 ],
-"fact": null,
-"source": null
+"fact": "Chris Martin has said the title \"Yellow\" was inspired by a copy of the Yellow Pages he spotted in the studio. The video, filmed at Studland Bay in Dorset, shows him walking along the beach in one continuous take.",
+"source": "https://en.wikipedia.org/wiki/Yellow_(Coldplay_song)"
 },
 {
 "artist": "Coleman Hawkins",
@@ -40410,8 +40446,8 @@
 "files": [
 "DIIV-13"
 ],
-"fact": null,
-"source": null
+"fact": "\"Dare Me\" is track 4 on DIIV's 2026 album ZIRP!, which came out October 30, 2026. The record was produced by A. G. Cook. The song mixes the band's shoegaze sound with pop and electronic textures.",
+"source": "https://stereogum.com/2515877/diiv-dare-me-zirp-song/music"
 },
 {
 "artist": "DIIV",
@@ -50819,8 +50855,8 @@
 "files": [
 "FleetwoodMac-08"
 ],
-"fact": null,
-"source": null
+"fact": "Written and sung by Christine McVie, \"Over My Head\" came from the band's self-titled 1975 album. It reached number 20 on the Billboard Hot 100, ending a six-year stretch without a Fleetwood Mac single on that chart.",
+"source": "https://en.wikipedia.org/wiki/Over_My_Head_(Fleetwood_Mac_song)"
 },
 {
 "artist": "Fleetwood Mac",
@@ -57986,6 +58022,18 @@
 },
 {
 "artist": "Greg Freeman",
+"title": "Indu",
+"album": "",
+"year": null,
+"station": "WCYT",
+"files": [
+"GregFreeman-02"
+],
+"fact": null,
+"source": null
+},
+{
+"artist": "Greg Freeman",
 "title": "Point and Shoot",
 "album": "Burnover",
 "year": 2025,
@@ -61502,8 +61550,8 @@
 "files": [
 "HOSH-00"
 ],
-"fact": null,
-"source": null
+"fact": "\"Come Back to Life\" opens Destruction In Yr Soul, the third album from Hospital Ships. The record came out in 2013 on Graveface Records. Stereogum called the song \"a triumphant slow-burner.\"",
+"source": "https://www.tinymixtapes.com/news/hospital-ships-announce-new-album-for-june-18-release"
 },
 {
 "artist": "Hospitality",
@@ -67922,8 +67970,8 @@
 "files": [
 "JimCroce-00"
 ],
-"fact": null,
-"source": null
+"fact": "Jim Croce wrote \"Time in a Bottle\" around the time he learned he was going to be a father. Featuring a distinctive harpsichord alongside Maury Muehleisen's guitar work, it reached number one on the Billboard Hot 100 in late 1973.",
+"source": "https://en.wikipedia.org/wiki/Time_in_a_Bottle"
 },
 {
 "artist": "Jim Ed Brown",
@@ -70241,8 +70289,8 @@
 "JonathanRichman-02",
 "JonathanRichman-03"
 ],
-"fact": null,
-"source": null
+"fact": "\"When Harpo Played His Harp\" is a calypso-flavored tribute to Marx Brothers comedian Harpo Marx. It appears on Modern Lovers 88, the 1987 Rounder Records album by Jonathan Richman and the Modern Lovers. Rounder also issued it as the B-side of a Spanish 7-inch single, \"California Desert Party.\"",
+"source": "https://en.wikipedia.org/wiki/Modern_Lovers_88"
 },
 {
 "artist": "Jonathan Richman and the Modern Lovers",
@@ -71440,8 +71488,8 @@
 "files": [
 "JulienBaker-05"
 ],
-"fact": null,
-"source": null
+"fact": "\"Hound\" is the lead single and opening track of Julien Baker's album This World or the Next, due February 12, 2027 on Matador Records. It is Baker's first solo album since 2021's Little Oblivions. It was mostly self-produced, with help from longtime collaborators Matt Gilliam and Calvin Lauber.",
+"source": "https://stereogum.com/2518378/julien-baker-announces-new-album-this-world-or-the-next-hear-hound/music"
 },
 {
 "artist": "Julien Baker",
@@ -72436,8 +72484,8 @@
 "KamasiWashington- (4)",
 "KamasiWashington-00"
 ],
-"fact": null,
-"source": null
+"fact": "\"Final Thought\" comes from The Epic, saxophonist Kamasi Washington's sprawling 2015 album on the Brainfeeder label. The set runs nearly three hours, and this track appears in its first volume, The Plan.",
+"source": "https://en.wikipedia.org/wiki/The_Epic_(album)"
 },
 {
 "artist": "Kamasi Washington",
@@ -72449,8 +72497,8 @@
 "KamasiWashington- (1)",
 "KamasiWashington-01"
 ],
-"fact": null,
-"source": null
+"fact": "\"Miss Understanding\" was released as a single from The Epic, Kamasi Washington's 2015 album on the Brainfeeder label. The full set runs nearly three hours.",
+"source": "https://en.wikipedia.org/wiki/The_Epic_(album)"
 },
 {
 "artist": "Kamasi Washington",
@@ -72462,8 +72510,8 @@
 "KamasiWashington- (2)",
 "KamasiWashington-02"
 ],
-"fact": null,
-"source": null
+"fact": "\"Show Us the Way\" appears on the \"Heaven\" disc of Kamasi Washington's 2018 double album Heaven and Earth. The record pairs his saxophone and band with big choral arrangements.",
+"source": "https://en.wikipedia.org/wiki/Heaven_and_Earth_(Kamasi_Washington_album)"
 },
 {
 "artist": "Kamasi Washington",
@@ -72475,8 +72523,8 @@
 "KamasiWashington- (3)",
 "KamasiWashington-03"
 ],
-"fact": null,
-"source": null
+"fact": "Kamasi Washington took inspiration from the arcade game Street Fighter for \"Street Fighter Mas.\" It was one of the songs released from his 2018 double album Heaven and Earth.",
+"source": "https://www.npr.org/2018/06/22/621960606/kamasi-washingtons-heaven-exists-in-his-mind"
 },
 {
 "artist": "Kansas",
@@ -73309,8 +73357,8 @@
 "KendrickLamar-",
 "KendrickLamar-04"
 ],
-"fact": null,
-"source": null
+"fact": "\"Humble\" became Kendrick Lamar's first Billboard Hot 100 number one as a lead artist in 2017. It was released from his album Damn.",
+"source": "https://en.wikipedia.org/wiki/Humble_(song)"
 },
 {
 "artist": "Kendrick Lamar",
@@ -73322,8 +73370,8 @@
 "KendrickLamar-  (2)",
 "KendrickLamar-05"
 ],
-"fact": null,
-"source": null
+"fact": "\"i\" is built on the Isley Brothers' \"That Lady,\" and Kendrick Lamar sought Ronald Isley's blessing to use it. The song won two Grammys in 2015.",
+"source": "https://en.wikipedia.org/wiki/I_(Kendrick_Lamar_song)"
 },
 {
 "artist": "Kendrick Lamar",
@@ -74528,6 +74576,18 @@
 "source": "https://en.wikipedia.org/wiki/Play_Me_(Kim_Gordon_album)"
 },
 {
+"artist": "Kim Petras",
+"title": "Brutalist",
+"album": "",
+"year": null,
+"station": "2.0",
+"files": [
+"KimPetras-00"
+],
+"fact": null,
+"source": null
+},
+{
 "artist": "Kim Wilde",
 "title": "Kids in America",
 "album": "Kim Wilde",
@@ -74669,6 +74729,18 @@
 "station": "WCYT",
 "files": [
 "KINGG-18"
+],
+"fact": null,
+"source": null
+},
+{
+"artist": "King Gizzard & the Lizard Wizard",
+"title": "Angel",
+"album": "",
+"year": null,
+"station": "WCYT",
+"files": [
+"KingGizzard-37"
 ],
 "fact": null,
 "source": null
@@ -75042,8 +75114,8 @@
 "files": [
 "KingGizzard-16"
 ],
-"fact": null,
-"source": null
+"fact": "\"Iron Lung\" is a roughly nine-minute track from King Gizzard & the Lizard Wizard's 2022 album Ice, Death, Planets, Lungs, Mushrooms and Lava, the Australian band's 21st studio album. It was the album's second single, after \"Ice V\". Each song on the album is built on one of the seven modes of the major scale.",
+"source": "https://en.wikipedia.org/wiki/Ice,_Death,_Planets,_Lungs,_Mushrooms_and_Lava"
 },
 {
 "artist": "King Gizzard & The Lizard Wizard",
@@ -78202,8 +78274,8 @@
 "LanaDelRey- (4)",
 "LanaDelRey-01"
 ],
-"fact": null,
-"source": null
+"fact": "Lana Del Rey has said she wrote \"Brooklyn Baby\" hoping to collaborate with Lou Reed, though the session never happened. Barrie O'Neill co-wrote the song, which appears on Ultraviolence, her 2014 album largely produced by Dan Auerbach of the Black Keys.",
+"source": "https://en.wikipedia.org/wiki/Brooklyn_Baby"
 },
 {
 "artist": "Lana Del Rey",
@@ -78228,8 +78300,8 @@
 "LanaDelRey- (3)",
 "LanaDelRey-03"
 ],
-"fact": null,
-"source": null
+"fact": "A dance remix by Cedric Gervais turned \"Summertime Sadness\" into Lana Del Rey's first top 10 hit in the United States. The remix won the Grammy for Best Remixed Recording, Non-Classical in 2014.",
+"source": "https://en.wikipedia.org/wiki/Summertime_Sadness"
 },
 {
 "artist": "Lana Del Rey",
@@ -79327,8 +79399,8 @@
 "LeonBridges- (2)",
 "LeonBridges-01"
 ],
-"fact": null,
-"source": null
+"fact": "\"Beyond\" is a romantic ballad from Leon Bridges' 2018 album Good Thing. The Texas soul singer co-wrote it with collaborators including Justin Tranter and Ricky Reed.",
+"source": "https://en.wikipedia.org/wiki/Good_Thing_(Leon_Bridges_album)"
 },
 {
 "artist": "Leon Bridges",
@@ -80717,8 +80789,8 @@
 "files": [
 "LizPhair-02"
 ],
-"fact": null,
-"source": null
+"fact": "\"Supernova\" was a 1994 single from Liz Phair's second album, Whip-Smart. It became a hit on alternative radio, reaching number six on Billboard's Modern Rock chart.",
+"source": "https://en.wikipedia.org/wiki/Supernova_(Liz_Phair_song)"
 },
 {
 "artist": "Lizzo",
@@ -82762,8 +82834,8 @@
 "files": [
 "LusciousJackson-00"
 ],
-"fact": null,
-"source": null
+"fact": "\"Naked Eye\" comes from Fever In Fever Out, the 1996 album the New York band Luscious Jackson made with producers including Daniel Lanois. It reached the Billboard Hot 100's top 40 and number 25 in the UK.",
+"source": "https://en.wikipedia.org/wiki/Naked_Eye_(Luscious_Jackson_song)"
 },
 {
 "artist": "Lush",
@@ -90931,8 +91003,8 @@
 "files": [
 "MorMor-00"
 ],
-"fact": null,
-"source": null
+"fact": "\"Seasons Change\" is a 2022 single by Toronto artist MorMor (Seth Nyquist) from his debut full-length album Semblance, which was due out November 4, 2022. KEXP picked it as a Song of the Day in October 2022. The video was directed by Camille Summers.",
+"source": "https://kexp.org/podcasts/song-of-the-day/2022/10/3/mormor-seasons-change"
 },
 {
 "artist": "Morrissey",
@@ -92249,8 +92321,8 @@
 "files": [
 "NakedEyes-02"
 ],
-"fact": null,
-"source": null
+"fact": "This Burt Bacharach and Hal David song had been recorded by several singers in the 1960s before the English duo Naked Eyes gave it a synth-pop makeover. Their version reached number eight on the Billboard Hot 100 in 1983.",
+"source": "https://en.wikipedia.org/wiki/Always_Something_There_to_Remind_Me"
 },
 {
 "artist": "Naked Eyes",
@@ -92444,8 +92516,8 @@
 "files": [
 "NAPS-00"
 ],
-"fact": null,
-"source": null
+"fact": "\"Social Skills\" is a 2016 single from Naps, a band from Tallahassee, Florida. Stereogum premiered it as the first single from a tape shared with fellow Tallahassee band Yikes. That tape became The Most Beautiful Place on Earth / Commercial Music. It was released through Lavender Sounds, a digital singles imprint run by the band's label Viridian Sounds.",
+"source": "https://stereogum.com/?p=1853701"
 },
 {
 "artist": "Narrow Head",
@@ -93008,8 +93080,8 @@
 "files": [
 "NeilDiamond-05"
 ],
-"fact": null,
-"source": null
+"fact": "Neil Diamond wrote \"America\" for the 1980 film The Jazz Singer, in which he also starred. Released as a single in 1981, it reached number eight on the Billboard Hot 100 and topped the Adult Contemporary chart.",
+"source": "https://en.wikipedia.org/wiki/America_(Neil_Diamond_song)"
 },
 {
 "artist": "Neil Diamond",
@@ -94632,8 +94704,8 @@
 "files": [
 "NickCave&TheBad Seeds-02"
 ],
-"fact": null,
-"source": null
+"fact": "\"Song of the Lake\" opens Wild God, the eighteenth studio album from Nick Cave and the Bad Seeds. The album was released August 30, 2024, and was their first in five years, following Ghosteen. Reviewers noted the thick bass on the track from Radiohead's Colin Greenwood.",
+"source": "https://en.wikipedia.org/wiki/Wild_God"
 },
 {
 "artist": "Nick Cave & the Bad Seeds",
@@ -95402,8 +95474,8 @@
 "files": [
 "NineInchNails-01"
 ],
-"fact": null,
-"source": null
+"fact": "\"Head Like a Hole\" was released in 1990 as the second single from Pretty Hate Machine, the debut album by Nine Inch Nails. The single came packed with multiple remixes of the song.",
+"source": "https://en.wikipedia.org/wiki/Head_Like_a_Hole"
 },
 {
 "artist": "Nine Inch Nails",
@@ -96555,8 +96627,8 @@
 "files": [
 "OingoBoingo-10"
 ],
-"fact": null,
-"source": null
+"fact": "Frontman Danny Elfman wrote \"Weird Science\" as the theme for John Hughes' 1985 film of the same name. It reached number 45 on the Billboard Hot 100, and Elfman went on to become a major film composer.",
+"source": "https://en.wikipedia.org/wiki/Weird_Science_(song)"
 },
 {
 "artist": "Ok Cowgirl",
@@ -99348,8 +99420,8 @@
 "files": [
 "PatBenatar-00"
 ],
-"fact": null,
-"source": null
+"fact": "Holly Knight and Mike Chapman wrote this song, and Neil Giraldo helped turn it from a slower tune into an uptempo track. It reached number five on the Billboard Hot 100, and Bob Giraldi directed its story-driven video.",
+"source": "https://en.wikipedia.org/wiki/Love_Is_a_Battlefield"
 },
 {
 "artist": "Patrice Rushen",
@@ -100882,8 +100954,8 @@
 "files": [
 "Penguins-00"
 ],
-"fact": null,
-"source": null
+"fact": "The Penguins first recorded \"Earth Angel\" as a demo in a Los Angeles garage, and it came out on the small Dootone label in 1954. The recording was inducted into the Grammy Hall of Fame in 1998.",
+"source": "https://en.wikipedia.org/wiki/Earth_Angel"
 },
 {
 "artist": "Percy Sledge",
@@ -102634,8 +102706,8 @@
 "files": [
 "PHOSPHORESCENT-09"
 ],
-"fact": null,
-"source": null
+"fact": "\"Christmas Down Under\" was the second single from Phosphorescent's 2018 album C'est La Vie, released on Dead Oceans. Phosphorescent is the project of Matthew Houck. Reviewers noted the song's Auto-Tuned vocals paired with soothing pedal steel guitar.",
+"source": "https://www.thelineofbestfit.com/news/latest-news/phosphorescent-finds-golden-light-on-new-track-christmas-down-under"
 },
 {
 "artist": "Phosphorescent",
@@ -103837,8 +103909,8 @@
 "files": [
 "Poison-02"
 ],
-"fact": null,
-"source": null
+"fact": "This was the lead single from Poison's 1988 album Open Up and Say... Ahh!, the band's most successful release. The song reached number six on the Billboard Hot 100.",
+"source": "https://ultimateclassicrock.com/poison-nothin-but-a-good-time/"
 },
 {
 "artist": "Poison",
@@ -103885,8 +103957,8 @@
 "files": [
 "POLICA-04"
 ],
-"fact": null,
-"source": null
+"fact": "\"Forget Me Now\" is track 8 on Poliça's 2020 album When We Stay Alive. The Minneapolis band released the 10-track record on January 31, 2020, through the UK label Memphis Industries.",
+"source": "https://www.thecurrent.org/feature/2020/01/28/track-by-track-polica-when-we-stay-alive"
 },
 {
 "artist": "POLICA",
@@ -107826,8 +107898,8 @@
 "Radiohead- (20)",
 "Radiohead-28"
 ],
-"fact": null,
-"source": null
+"fact": "\"High and Dry\" comes from Radiohead's 1995 second album, The Bends. It was released as a double A-side single with \"Planet Telex\" on February 27, 1995, and peaked at No. 17 on the UK Singles Chart.",
+"source": "https://en.wikipedia.org/wiki/High_and_Dry_/_Planet_Telex"
 },
 {
 "artist": "Radiohead",
@@ -108789,8 +108861,8 @@
 "files": [
 "RahulDevBurman-00"
 ],
-"fact": null,
-"source": null
+"fact": "Composer R. D. Burman sang this one himself for the hit 1975 Indian film Sholay, and it earned him a Filmfare nomination for Best Male Playback Singer. The tune draws on \"Say You Love Me,\" a song recorded by Greek singer Demis Roussos.",
+"source": "https://www.cinemasangeet.com/hindi-film-music/down-melody-lane/mehbooba-o-mehbooba.html"
 },
 {
 "artist": "Ram Jam",
@@ -108854,8 +108926,8 @@
 "Ramones-00",
 "Ramones-10"
 ],
-"fact": null,
-"source": null
+"fact": "This song opens the Ramones' 1980 album End of the Century, produced by Phil Spector. It starts with a mock DJ introduction and adds saxophone to the band's sound as it salutes early rock and roll.",
+"source": "https://en.wikipedia.org/wiki/Do_You_Remember_Rock_%27n%27_Roll_Radio%3F"
 },
 {
 "artist": "Ramones",
@@ -109028,8 +109100,8 @@
 "files": [
 "RandyNewman-01"
 ],
-"fact": null,
-"source": null
+"fact": "Randy Newman wrote \"I Love to See You Smile\" for the 1989 film Parenthood. It earned him an Academy Award nomination for Best Original Song.",
+"source": "https://en.wikipedia.org/wiki/List_of_awards_and_nominations_received_by_Randy_Newman"
 },
 {
 "artist": "Randy Newman",
@@ -110425,8 +110497,8 @@
 "files": [
 "RickieLeeJones-00"
 ],
-"fact": null,
-"source": null
+"fact": "The title character is Chuck E. Weiss, a musician friend of Rickie Lee Jones. The song reached number four on the Billboard Hot 100 in 1979, and Jones went on to win the Grammy for Best New Artist.",
+"source": "https://en.wikipedia.org/wiki/Chuck_E.%27s_in_Love"
 },
 {
 "artist": "Ricky Martin",
@@ -111197,8 +111269,8 @@
 "files": [
 "RobertPalmer-03"
 ],
-"fact": null,
-"source": null
+"fact": "The song was originally recorded as a duet with Chaka Khan, who is still credited with the vocal arrangement even though her voice was left off the release. It went to number one in the US and won Robert Palmer his first Grammy, for Best Male Rock Vocal Performance.",
+"source": "https://en.wikipedia.org/wiki/Addicted_to_Love_(song)"
 },
 {
 "artist": "Robert Palmer",
@@ -112790,8 +112862,8 @@
 "files": [
 "RoxyMusic-01"
 ],
-"fact": null,
-"source": null
+"fact": "Bryan Ferry heard Haitian singer Yanick Étienne in an adjacent studio during the making of the album and invited her to contribute. Her backing vocals became a distinctive part of \"Avalon.\"",
+"source": "https://en.wikipedia.org/wiki/Avalon_(Roxy_Music_song)"
 },
 {
 "artist": "Roxy Music",
@@ -113733,8 +113805,8 @@
 "files": [
 "Sade-00"
 ],
-"fact": null,
-"source": null
+"fact": "\"The Sweetest Taboo\" was the lead single from Sade's 1985 album Promise. It reached number five on the Billboard Hot 100.",
+"source": "https://en.wikipedia.org/wiki/The_Sweetest_Taboo"
 },
 {
 "artist": "Sade",
@@ -116305,8 +116377,8 @@
 "files": [
 "SharonVanEtten-01"
 ],
-"fact": null,
-"source": null
+"fact": "\"Porta\" is a 2022 single from Sharon Van Etten and her first new solo release since 2020. It is a lush, 1980s-style synth-pop track. Van Etten produced it with Daniel Knowles, and her live band played on it: drummer Jorge Balbi, guitarist Charley Damski and bassist Devin Hoff.",
+"source": "https://www.npr.org/sections/now-playing/2022/02/10/1079861844/sharon-van-etten-porta"
 },
 {
 "artist": "Sharon Van Etten",
@@ -118031,6 +118103,18 @@
 "source": null
 },
 {
+"artist": "Slayyyter",
+"title": "brand new chanel$",
+"album": "",
+"year": null,
+"station": "2.0",
+"files": [
+"Slayyyter-00"
+],
+"fact": null,
+"source": null
+},
+{
 "artist": "Sleater Kinney",
 "title": "Words and Guitar",
 "album": "Dig Me Out",
@@ -119366,8 +119450,8 @@
 "files": [
 "SmashingPumpkins-02"
 ],
-"fact": null,
-"source": null
+"fact": "\"Hummer\" is on Siamese Dream, the 1993 album that Billy Corgan produced with Butch Vig. At about seven minutes, it is one of the longer songs on the record.",
+"source": "https://en.wikipedia.org/wiki/Siamese_Dream"
 },
 {
 "artist": "Smashing Pumpkins",
@@ -121697,8 +121781,8 @@
 "files": [
 "Sparks-08"
 ],
-"fact": null,
-"source": null
+"fact": "\"When I'm with You\" comes from Sparks' 1980 album Terminal Jive, with Giorgio Moroder and Harold Faltermeyer linked to its production. It was such a hit in France that the Los Angeles band spent a long stretch there promoting the record.",
+"source": "https://en.wikipedia.org/wiki/When_I%27m_with_You_(Sparks_song)"
 },
 {
 "artist": "SPELLLING",
@@ -122672,8 +122756,8 @@
 "files": [
 "Spoon-40"
 ],
-"fact": null,
-"source": null
+"fact": "\"Rhythm & Soul\" is a track from Spoon's sixth studio album, Ga Ga Ga Ga Ga, released July 10, 2007 on Merge Records. Britt Daniel is credited as the songwriter.",
+"source": "https://en.wikipedia.org/wiki/Ga_Ga_Ga_Ga_Ga"
 },
 {
 "artist": "Spoon",
@@ -123883,6 +123967,18 @@
 "station": "WCYT",
 "files": [
 "StarMoles-00"
+],
+"fact": "\"Born Again\" is a 2026 single from Philadelphia artist Emily Moales, who records as Star Moles. It arrived alongside the news that she had signed to Dead Oceans. She recorded it with Kevin Basko of Rubber Band Gun, who also produced her 2025 album Highway to Hell.",
+"source": "https://www.thelineofbestfit.com/news/star-moles-signs-to-dead-oceans-and-shares-new-single-born-again"
+},
+{
+"artist": "Star Moles",
+"title": "The End",
+"album": "",
+"year": null,
+"station": "WCYT",
+"files": [
+"StarMoles-01"
 ],
 "fact": null,
 "source": null
@@ -138094,8 +138190,8 @@
 "files": [
 "TheCongos-00"
 ],
-"fact": null,
-"source": null
+"fact": "\"Fisherman\" is from Heart of the Congos, the 1977 roots reggae classic produced by Lee \"Scratch\" Perry. It was recorded at Perry's Black Ark studio in Kingston, Jamaica.",
+"source": "https://en.wikipedia.org/wiki/Heart_of_the_Congos"
 },
 {
 "artist": "The Contours",
@@ -138413,8 +138509,8 @@
 "TheCure-29",
 "TheCure-32"
 ],
-"fact": null,
-"source": null
+"fact": "\"A Letter to Elise\" was the third single from The Cure's 1992 album Wish. The band had played an earlier version with quite different lyrics on MTV Unplugged before releasing it.",
+"source": "https://en.wikipedia.org/wiki/A_Letter_to_Elise"
 },
 {
 "artist": "The Cure",
@@ -147234,8 +147330,8 @@
 "files": [
 "PsychedelicFurs-00"
 ],
-"fact": null,
-"source": null
+"fact": "Todd Rundgren produced \"Love My Way\" and played the marimba part that gives it its signature sound. Flo & Eddie of The Turtles added backing vocals.",
+"source": "https://en.wikipedia.org/wiki/Love_My_Way_(song)"
 },
 {
 "artist": "The Psychedelic Furs",
@@ -147282,8 +147378,8 @@
 "files": [
 "TheRaincoats-00"
 ],
-"fact": null,
-"source": null
+"fact": "\"In Love,\" a song by bassist Gina Birch, appeared on the Raincoats' 1979 debut single on Rough Trade along with \"Fairytale in the Supermarket.\" It also turned up on the London band's self-titled album later that year.",
+"source": "https://en.wikipedia.org/wiki/The_Raincoats_(album)"
 },
 {
 "artist": "The Rapture",
@@ -147523,8 +147619,8 @@
 "files": [
 "Romantics-01"
 ],
-"fact": null,
-"source": null
+"fact": "Drummer Jimmy Marinos sang lead on \"What I Like About You,\" from the Detroit band's self-titled 1980 debut album. He co-wrote it with bandmates Wally Palmar and Mike Skill.",
+"source": "https://www.songfacts.com/facts/the-romantics/what-i-like-about-you"
 },
 {
 "artist": "The Ronettes",
@@ -148904,8 +149000,8 @@
 "TheSmiths-- (11)",
 "TheSmiths-17"
 ],
-"fact": null,
-"source": null
+"fact": "\"The Boy with the Thorn in His Side\" was released as a single in September 1985 and reached No. 23 on the UK chart. It was the band's first single with a promotional video. A slightly remixed version, with added synthesized strings, appeared on their 1986 album The Queen Is Dead.",
+"source": "https://en.wikipedia.org/wiki/The_Boy_with_the_Thorn_in_His_Side"
 },
 {
 "artist": "The Smiths",
@@ -149102,8 +149198,8 @@
 "TheSonics- (1)",
 "TheSonics-03"
 ],
-"fact": null,
-"source": null
+"fact": "\"The Witch\" was the debut single by Tacoma, Washington garage rockers The Sonics, released in 1964 on Etiquette Records. Keyboardist and singer Gerry Roslie wrote it, and it became a big regional hit in the Pacific Northwest.",
+"source": "https://en.wikipedia.org/wiki/The_Witch_(song)"
 },
 {
 "artist": "The Sophs",
@@ -150927,8 +151023,8 @@
 "VelvetUnderground (9)",
 "VelvetUnderground-00"
 ],
-"fact": null,
-"source": null
+"fact": "Drummer Moe Tucker sings lead on this gentle closer to the band's self-titled 1969 album. Lou Reed wrote it but felt it was so innocent and pure that he couldn't sing it himself.",
+"source": "https://en.wikipedia.org/wiki/After_Hours_(The_Velvet_Underground_song)"
 },
 {
 "artist": "The Velvet Underground",
@@ -150940,8 +151036,8 @@
 "VelvetUnderground (6)",
 "VelvetUnderground-01"
 ],
-"fact": null,
-"source": null
+"fact": "Sung by Nico, this was reportedly Andy Warhol's favorite Velvet Underground song. John Cale's use of prepared piano gives it its distinctive driving sound.",
+"source": "https://en.wikipedia.org/wiki/All_Tomorrow%27s_Parties"
 },
 {
 "artist": "The Velvet Underground",
@@ -150953,8 +151049,8 @@
 "VelvetUnderground (2)",
 "VelvetUnderground-02"
 ],
-"fact": null,
-"source": null
+"fact": "This upbeat rocker opens side two of the band's self-titled third album from 1969. That record marked a turn toward a quieter, more melodic sound, with this song among its livelier moments.",
+"source": "https://en.wikipedia.org/wiki/The_Velvet_Underground_(album)"
 },
 {
 "artist": "The Velvet Underground",
@@ -150979,8 +151075,8 @@
 "VelvetUnderground (15)",
 "VelvetUnderground-04"
 ],
-"fact": null,
-"source": null
+"fact": "Lou Reed wrote \"Femme Fatale\" at the request of Andy Warhol. Nico sings lead on the recording, which appears on the 1967 album The Velvet Underground & Nico.",
+"source": "https://en.wikipedia.org/wiki/Femme_Fatale_(The_Velvet_Underground_song)"
 },
 {
 "artist": "The Velvet Underground",
@@ -150992,8 +151088,8 @@
 "VelvetUnderground (16)",
 "VelvetUnderground-05"
 ],
-"fact": null,
-"source": null
+"fact": "Lou Reed wrote \"I'll Be Your Mirror\" for Nico, who sings it on the 1967 album The Velvet Underground & Nico. The band pushed for a soft, delicate vocal, which took many takes to capture.",
+"source": "https://en.wikipedia.org/wiki/I%27ll_Be_Your_Mirror"
 },
 {
 "artist": "The Velvet Underground",
@@ -152227,8 +152323,8 @@
 "TheWho- (9)",
 "TheWho-02"
 ],
-"fact": null,
-"source": null
+"fact": "This psychedelic track opens The Who Sell Out from 1967. It was written by Speedy Keen, a friend of the band, making it the only song on the album not written by a member of The Who.",
+"source": "https://en.wikipedia.org/wiki/Armenia_City_in_the_Sky"
 },
 {
 "artist": "The Who",
@@ -152239,8 +152335,8 @@
 "files": [
 "Who-06"
 ],
-"fact": null,
-"source": null
+"fact": "The title combines the names of two of Pete Townshend's influences: spiritual teacher Meher Baba and minimalist composer Terry Riley. The violin at the end was played by Dave Arbus.",
+"source": "https://en.wikipedia.org/wiki/Baba_O%27Riley"
 },
 {
 "artist": "The Who",
@@ -152325,8 +152421,8 @@
 "TheWho- (5)",
 "TheWho-04"
 ],
-"fact": null,
-"source": null
+"fact": "\"My Generation\" is famous for John Entwistle's bass solo, one of the best-known early examples in rock. The 1965 single climbed to number two on the UK chart.",
+"source": "https://en.wikipedia.org/wiki/My_Generation"
 },
 {
 "artist": "The Who",
@@ -152362,8 +152458,8 @@
 "TheWho- (1)",
 "TheWho-05"
 ],
-"fact": null,
-"source": null
+"fact": "Pete Townshend was struck by the way Smokey Robinson sang the word \"substitute\" in \"The Tracks of My Tears\" and built a song around it. The Who's single reached number five in the UK in 1966.",
+"source": "https://en.wikipedia.org/wiki/Substitute_(The_Who_song)"
 },
 {
 "artist": "The Who",
@@ -152375,8 +152471,8 @@
 "TheWho- (8)",
 "TheWho-06"
 ],
-"fact": null,
-"source": null
+"fact": "Pete Townshend wrote \"Tattoo\" for the 1967 album The Who Sell Out. It tells a coming-of-age story about two teenage brothers who decide that getting tattoos will make them men.",
+"source": "https://en.wikipedia.org/wiki/Tattoo_(The_Who_song)"
 },
 {
 "artist": "The Who",
@@ -152388,8 +152484,8 @@
 "TheWho- (4)",
 "TheWho-07"
 ],
-"fact": null,
-"source": null
+"fact": "This song first appeared on The Who's 1965 debut album, My Generation. It later lent its name to The Kids Are Alright, Jeff Stein's 1979 documentary about the band.",
+"source": "https://en.wikipedia.org/wiki/The_Kids_Are_Alright_(1979_film)"
 },
 {
 "artist": "The Who",
@@ -155225,8 +155321,8 @@
 "TootsTheMaytals- (1)",
 "TootsTheMaytals-02"
 ],
-"fact": null,
-"source": null
+"fact": "Toots Hibbert described \"Pressure Drop\" as a song about karmic justice. Produced by Leslie Kong, it reached a worldwide audience through the soundtrack to The Harder They Come, and The Clash later covered it.",
+"source": "https://en.wikipedia.org/wiki/Pressure_Drop_(song)"
 },
 {
 "artist": "TOPS",
@@ -155778,8 +155874,8 @@
 "TownesVanZandt- (3)",
 "TownesVanZandt-01"
 ],
-"fact": null,
-"source": null
+"fact": "This song is on Townes Van Zandt's self-titled third album from 1969. The Texas songwriter recorded the album at Bradley's Barn in Nashville.",
+"source": "https://en.wikipedia.org/wiki/Townes_Van_Zandt_(album)"
 },
 {
 "artist": "Townes Van Zandt",
@@ -155791,8 +155887,8 @@
 "TownesVanZandt- (6)",
 "TownesVanZandt-02"
 ],
-"fact": null,
-"source": null
+"fact": "\"For the Sake of the Song\" was the title track of Townes Van Zandt's 1968 debut album. He recorded it again for his self-titled album in 1969.",
+"source": "https://en.wikipedia.org/wiki/Townes_Van_Zandt_(album)"
 },
 {
 "artist": "Townes Van Zandt",
@@ -155804,8 +155900,8 @@
 "TownesVanZandt- (4)",
 "TownesVanZandt-03"
 ],
-"fact": null,
-"source": null
+"fact": "This song first appeared on Townes Van Zandt's 1968 debut, For the Sake of the Song. He re-recorded it for his self-titled album, released on Poppy Records in 1969.",
+"source": "https://en.wikipedia.org/wiki/Townes_Van_Zandt_(album)"
 },
 {
 "artist": "Townes Van Zandt",
@@ -155830,8 +155926,8 @@
 "TownesVanZandt- (1)",
 "TownesVanZandt-05"
 ],
-"fact": null,
-"source": null
+"fact": "\"Lungs\" appears on Townes Van Zandt's self-titled 1969 album, recorded at Bradley's Barn in Nashville. The album is among the key records by the Texas songwriter.",
+"source": "https://en.wikipedia.org/wiki/Townes_Van_Zandt_(album)"
 },
 {
 "artist": "Townes Van Zandt",
@@ -156858,8 +156954,8 @@
 "files": [
 "TVOT-07"
 ],
-"fact": null,
-"source": null
+"fact": "\"Halfway Home\" opens Return to Cookie Mountain, the second album by Brooklyn band TV on the Radio. It was released in 2006 and produced by band member David Andrew Sitek. Spin magazine named it its album of the year for 2006.",
+"source": "https://en.wikipedia.org/wiki/Return_to_Cookie_Mountain"
 },
 {
 "artist": "TV on the Radio",
@@ -161671,6 +161767,18 @@
 ],
 "fact": "'Where's Your Love Now' is actually a cover -- Katie Crutchfield, who records as Waxahatchee, fell for the song by songwriter Nate Amos of This Is Lorelei and called it 'one of the best songs I've ever heard.' Her studio version even features Amos himself singing backing vocals. Crutchfield had been performing the song live for a while before officially releasing her take.",
 "source": "https://www.thelineofbestfit.com/news/one-of-the-best-songs-ive-ever-heard-waxahatchee-covers-this-is-lorelei"
+},
+{
+"artist": "Waxahatchee & Kevin Morby",
+"title": "South On 35",
+"album": "",
+"year": null,
+"station": "WCYT",
+"files": [
+"Waxahatchee-24"
+],
+"fact": null,
+"source": null
 },
 {
 "artist": "Way Dynamic",
@@ -166708,8 +166816,8 @@
 "files": [
 "X-00"
 ],
-"fact": null,
-"source": null
+"fact": "\"Burning House of Love\" is a track from the Los Angeles punk band X's album Ain't Love Grand. The record was produced by Michael Wagener, a change from the band's earlier Ray Manzarek-produced albums. The song got airplay on mainstream rock radio.",
+"source": "https://music.apple.com/de/album/aint-love-grand-deluxe-version/692839422?l=en-GB"
 },
 {
 "artist": "X",
