@@ -405,19 +405,18 @@
     .info-card-icon,.where-card-icon,.sport-card-icon{background:none!important;border:none!important;border-radius:0!important;padding:0}
     .stat-card{text-align:left!important;padding-left:0!important}
     .info-card,.where-card{padding-left:0!important;padding-right:0!important}
+  
+    /* flat rows, no boxes */
+    .wcyt-full-history-item,.recent-show-item{background:none!important;border:none!important;border-top:1px solid #262626!important;border-radius:0!important;padding-left:0!important;padding-right:0!important;transform:none!important}
+    .wcyt-full-history-item:hover{background:none!important}
+    .wcyt-full-now-card{padding-left:0!important;padding-right:0!important;border-top:none!important}
+    .wcyt-backdrop{display:none!important}
+    .wcyt-full-now-card{background:none!important}
+    .wcyt-history-art--full,.recent-show-img{border-radius:4px!important}
   </style>
 </head>
 
 <body>
-
-  <!-- Page header -->
-  <header class="page-header">
-    <div class="page-header-eyebrow" id="pl-eyebrow">The Point 91 FM &middot; WCYT</div>
-    <h1>Live <strong>Playlist</strong></h1>
-    <p class="page-header-note">
-      Showing what's on air right now &mdash; recently played updates automatically.
-    </p>
-  </header>
 
   <!-- Widget mount point -->
   <main class="playlist-main">
@@ -455,7 +454,7 @@
     const _stationIdx = _s === '2' ? 1 : 0;
     if (_stationIdx === 1) {
       document.title = '2.0 Next Level of Radio \u2014 Live Playlist \u00b7 WCYT';
-      document.getElementById('pl-eyebrow').textContent = '2.0 Next Level of Radio \u00b7 WCYT';
+      var _e=document.getElementById('pl-eyebrow'); if(_e) _e.textContent = '2.0 Next Level of Radio \u00b7 WCYT';
     }
     WCYTPlaylist.init(null, null, document.getElementById('wcyt-full-widget'), _stationIdx);
   </script>
