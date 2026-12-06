@@ -91,9 +91,10 @@
   var esc=function(s){return String(s==null?'':s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;')};
   var n=0;
   function jsonp(url){return new Promise(function(res){var cb='__h'+(n++),sc=document.createElement('script');var done=function(v){res(v);delete window[cb];sc.remove()};window[cb]=done;sc.onerror=function(){done(null)};sc.src=url+'&callback='+cb;document.head.appendChild(sc);setTimeout(function(){done(null)},8000)})}
-  var cache={};
-  function artFor(s){var alb=(s.album||'').split('•')[0].trim(),k=s.artist+'|'+(alb||s.title);if(cache[k])return cache[k];
-    return cache[k]=jsonp('https://itunes.apple.com/search?term='+encodeURIComponent(s.artist+' '+(alb||s.title))+'&entity=album&limit=1').then(function(j){var u=j&&j.results&&j.results[0]&&j.results[0].artworkUrl100;return u?u.replace('100x100bb','600x600bb'):null})}
+  var OV=null;
+  async function artFor(s){if(!OV){try{OV=(await(await fetch('/images/art_overrides.json')).json()).overrides||{}}catch(e){OV={}}}
+    var a=(s.artist||'').toLowerCase(),al=(s.album||'').split('•')[0].trim().toLowerCase();
+    return OV[a+'|'+(s.title||'').toLowerCase()]||(s.album&&OV[a+'|'+s.album.toLowerCase()])||(al&&OV[a+'|'+al])||null}
   function setArt(el,url,seed){if(url){el.style.background='';el.style.backgroundImage="url('"+url+"')";return}var h=[].reduce.call(String(seed||'x'),function(a,c){return(a*31+c.charCodeAt(0))|0},7),g=(Math.abs(h)%40)+25;el.style.background='linear-gradient(135deg,hsl(0 0% '+g+'%),hsl(0 0% '+Math.max(g-18,6)+'%))'}
   async function live(i){try{var j=await(await fetch(ICE,{cache:'no-store'})).json(),src=j.icestats.source;src=Array.isArray(src)?src:[src];
     for(var k=0;k<src.length;k++){var s=src[k];if(s&&String(s.listenurl||'').endsWith(SUFFIX[i])&&s.title){var t=String(s.title),p=t.indexOf(' - ');if(p>0)return{artist:t.slice(0,p).trim(),title:t.slice(p+3).trim()}}}}catch(e){}return null}

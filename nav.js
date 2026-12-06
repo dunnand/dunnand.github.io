@@ -274,11 +274,12 @@
       setTimeout(() => done(null), 8000);
     });
   }
+  var OV = null;
   async function artFor(n) {
-    const alb = (n.album || '').split('•')[0].trim();
-    const j = await jsonp('https://itunes.apple.com/search?entity=album&limit=1&term=' + encodeURIComponent(n.artist + ' ' + (alb || n.title)));
-    const u = j && j.results && j.results[0] && j.results[0].artworkUrl100;
-    return u ? u.replace('100x100bb', '200x200bb') : null;
+    if (!OV) { try { OV = (await (await fetch('/images/art_overrides.json')).json()).overrides || {}; } catch (e) { OV = {}; } }
+    var a = (n.artist || '').toLowerCase();
+    var al = (n.album || '').split('•')[0].trim().toLowerCase();
+    return OV[a + '|' + (n.title || '').toLowerCase()] || (n.album && OV[a + '|' + n.album.toLowerCase()]) || (al && OV[a + '|' + al]) || null;
   }
   async function liveNow(idx) {
     // live stream metadata is the freshest source ("Artist - Title")
