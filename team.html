@@ -18,7 +18,7 @@
       --dark:   #111111;
       --mid:    #1a1a1a;
       --border: #222222;
-      --accent: #c8102e;
+      --accent: #ffffff;
       --muted:  #888888;
       --white:  #ffffff;
       --font:   'Space Grotesk', sans-serif;
@@ -33,7 +33,7 @@
       background: var(--black);
       color: var(--white);
       padding: 48px 32px 40px;
-      border-bottom: 3px solid var(--accent);
+      border-bottom: 1px solid #262626;
     }
     .page-header-eyebrow {
       font-size: 11px;
@@ -177,16 +177,18 @@
       .team-main { padding: 32px 16px 60px; }
       .team-grid { grid-template-columns: repeat(auto-fill, minmax(130px, 1fr)); gap: 16px; }
     }
+  
+    /* flat, no boxes */
+    .stat-card,.feature-card,.info-card,.where-card,.sport-card,.episode-card,.team-card,.wcyt-full-now-card{background:none!important;border:none!important;border-top:1px solid #262626!important;border-radius:0!important;box-shadow:none!important}
+    .team-card{border-top:none!important}
+    .team-card:hover,.episode-card:hover,.sport-card:hover{transform:none!important}
+    .info-card-icon,.where-card-icon,.sport-card-icon{background:none!important;border:none!important;border-radius:0!important;padding:0}
+    .stat-card{text-align:left!important;padding-left:0!important}
+    .info-card,.where-card{padding-left:0!important;padding-right:0!important}
   </style>
 </head>
 
 <body>
-
-  <header class="page-header">
-    <div class="page-header-eyebrow">The Point 91 FM &middot; WCYT</div>
-    <h1>Our <strong>Team</strong></h1>
-    <p class="page-header-note">The student DJs, hosts, and staff behind the station.</p>
-  </header>
 
   <main class="team-main">
     <div class="team-section-heading">Radio Personalities</div>

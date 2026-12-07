@@ -201,7 +201,21 @@
     } catch {}
   }
 
+  // Nav-bar player owns the audio so it survives page swaps; the widget mirrors it.
+  function navSync() {
+    if (!window.WCYTNav) return;
+    const p = WCYTNav.isPlaying();
+    const mine = audioState === 'playing' || audioState === 'buffering';
+    if (p && !mine) setAudioState('playing');
+    else if (!p && mine) setAudioState('stopped');
+  }
   function togglePlay() {
+    if (window.WCYTNav) {
+      if (WCYTNav.getStation() !== activeStation) WCYTNav.setStation(activeStation);
+      WCYTNav.toggle();
+      setTimeout(navSync, 50);
+      return;
+    }
     const a = getAudio();
     if (audioState === 'playing' || audioState === 'buffering') {
       a.pause();
@@ -445,7 +459,6 @@
   // For artists whose music isn't on iTunes (e.g. Bandcamp-only releases).
   // Key: normalized artist name (lowercase, no punctuation). Value: image URL.
   const ART_OVERRIDES = {
-    'cindylee': 'https://f4.bcbits.com/img/a1091823768_10.jpg',
   };
 
   // Song-level overrides exported from the art review tool.
@@ -493,8 +506,7 @@
         }
       }
     }
-    const key = normArtist(artist);
-    return ART_OVERRIDES[key] ?? null;
+    return null;
   }
 
   // ── Album art ─────────────────────────────────────────────────────────────
@@ -1112,6 +1124,7 @@
   function initStickyPlayer() {
     const style = document.createElement('style');
     style.textContent = STICKY_CSS;
+    style.setAttribute('data-wn','1');
     document.head.appendChild(style);
 
     stickyEl = document.createElement('div');
@@ -1214,6 +1227,13 @@
       compactEl = compact;
       fullEl    = full;
       if (initialStation === 0 || initialStation === 1) activeStation = initialStation;
+      if (window.__wcytInited) {   // page swapped in without reload: just re-bind containers
+        render();
+        fetchNowPlaying();
+        return;
+      }
+      window.__wcytInited = true;
+      setInterval(navSync, 500);
       lfmLoad();
       lfmHandleCallback();
       initStickyPlayer();

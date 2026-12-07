@@ -19,7 +19,7 @@
       --mid:    #222222;
       --border: #333333;
       --muted:  #888888;
-      --accent: #c8102e;
+      --accent: #ffffff;
       --white:  #ffffff;
       --font:   'Space Grotesk', sans-serif;
     }
@@ -31,7 +31,7 @@
     /* ── Hero ── */
     .about-hero {
       background: var(--dark);
-      border-bottom: 3px solid var(--accent);
+      border-bottom: 1px solid #262626;
       padding: 72px 32px 64px;
       text-align: center;
     }
@@ -134,7 +134,7 @@
       border: 1px solid var(--border);
       border-radius: 12px;
       padding: 24px 20px;
-      border-top: 3px solid var(--accent);
+      border-top: 1px solid #262626;
     }
     .feature-card-icon { font-size: 28px; margin-bottom: 12px; display: block; }
     .feature-card h3 { font-size: 16px; font-weight: 700; margin-bottom: 6px; }
@@ -163,7 +163,7 @@
       align-items: center;
       gap: 8px;
       background: var(--accent);
-      color: var(--white);
+      color: #000;
       font-weight: 700;
       font-size: 14px;
       padding: 13px 24px;
@@ -198,17 +198,20 @@
       .about-main { padding: 40px 20px 60px; gap: 48px; }
       .about-cta { padding: 28px 20px; }
     }
+  
+    /* flat, no boxes */
+    .stat-card,.feature-card,.info-card,.where-card,.sport-card,.episode-card,.team-card,.wcyt-full-now-card{background:none!important;border:none!important;border-top:1px solid #262626!important;border-radius:0!important;box-shadow:none!important}
+    .team-card{border-top:none!important}
+    .team-card:hover,.episode-card:hover,.sport-card:hover{transform:none!important}
+    .info-card-icon,.where-card-icon,.sport-card-icon{background:none!important;border:none!important;border-radius:0!important;padding:0}
+    .stat-card{text-align:left!important;padding-left:0!important}
+    .info-card,.where-card{padding-left:0!important;padding-right:0!important}
   </style>
 </head>
 
 <body>
 
   <!-- Hero -->
-  <header class="about-hero">
-    <p class="about-hero-eyebrow">The Point 91 FM &middot; WCYT</p>
-    <h1>Your <strong>Independent</strong> Music Source</h1>
-    <p class="about-hero-tagline">Your alternative to commercial radio. Where music is the point.</p>
-  </header>
 
   <main class="about-main">
 
@@ -259,22 +262,18 @@
     </div>
     <div class="feature-grid">
       <div class="feature-card">
-        <span class="feature-card-icon">🎙️</span>
         <h3>On-Air Broadcasting</h3>
         <p>Student DJs host live shows and keep 91.1 FM running 24/7.</p>
       </div>
       <div class="feature-card">
-        <span class="feature-card-icon">🏈</span>
         <h3>Sports Play-by-Play</h3>
         <p>Live coverage of Homestead Spartan athletics throughout the school year.</p>
       </div>
       <div class="feature-card">
-        <span class="feature-card-icon">🎧</span>
         <h3>Podcasts</h3>
         <p>Student-produced shows available on all major podcast platforms.</p>
       </div>
       <div class="feature-card">
-        <span class="feature-card-icon">🎬</span>
         <h3>Production</h3>
         <p>Students handle everything behind the scenes, from audio to video.</p>
       </div>

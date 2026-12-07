@@ -8,7 +8,7 @@
   <link rel="icon" type="image/x-icon" href="/images/squarespace/favicon.ico">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&display=swap">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&family=Space+Mono&display=swap">
 
   <style>
     *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
@@ -20,7 +20,7 @@
       --card:    #161616;
       --border:  #2a2a2a;
       --muted:   #888888;
-      --accent:  #c8102e;
+      --accent:  #ffffff;
       --white:   #ffffff;
       --font:    'Space Grotesk', sans-serif;
     }
@@ -34,7 +34,7 @@
       background: var(--dark);
       color: var(--white);
       padding: 48px 32px 40px;
-      border-bottom: 3px solid var(--accent);
+      border-bottom: 1px solid #262626;
     }
     .page-header-eyebrow {
       font-size: 11px;
@@ -196,7 +196,7 @@
       border-radius: 50%;
       border: none;
       background: var(--accent);
-      color: var(--white);
+      color: #000;
       cursor: pointer;
       display: inline-flex;
       align-items: center;
@@ -272,7 +272,7 @@
       font-variant-numeric: tabular-nums;
       width: 52px;
       text-align: center;
-      background: rgba(200,16,46,.12);
+      background: rgba(255,255,255,.12);
       padding: 4px 6px;
       border-radius: 4px;
     }
@@ -370,7 +370,7 @@
       font-size: 11px;
       font-weight: 700;
       color: var(--accent);
-      background: rgba(200,16,46,.1);
+      background: rgba(255,255,255,.1);
       padding: 2px 7px;
       border-radius: 4px;
       margin-left: 8px;
@@ -397,19 +397,35 @@
       .wcyt-full-song { flex-direction: column; align-items: center; }
       .wcyt-full-art { width: 260px; height: 260px; }
     }
+  
+    /* flat, no boxes */
+    .stat-card,.feature-card,.info-card,.where-card,.sport-card,.episode-card,.team-card,.wcyt-full-now-card{background:none!important;border:none!important;border-top:1px solid #262626!important;border-radius:0!important;box-shadow:none!important}
+    .team-card{border-top:none!important}
+    .team-card:hover,.episode-card:hover,.sport-card:hover{transform:none!important}
+    .info-card-icon,.where-card-icon,.sport-card-icon{background:none!important;border:none!important;border-radius:0!important;padding:0}
+    .stat-card{text-align:left!important;padding-left:0!important}
+    .info-card,.where-card{padding-left:0!important;padding-right:0!important}
+  
+    /* flat rows, no boxes */
+    .wcyt-full-history-item,.recent-show-item{background:none!important;border:none!important;border-top:1px solid #262626!important;border-radius:0!important;padding-left:0!important;padding-right:0!important;transform:none!important}
+    .wcyt-full-history-item:hover{background:none!important}
+    .wcyt-full-now-card{padding-left:0!important;padding-right:0!important;border-top:none!important}
+    .wcyt-backdrop{display:none!important}
+    .wcyt-full-now-card{background:none!important}
+    .wcyt-history-art--full,.recent-show-img{border-radius:4px!important}
+  
+    /* cover grid */
+    .recent-shows-list{display:grid!important;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:26px 16px!important}
+    .recent-show-item{display:block!important;border-top:none!important;padding:0!important}
+    .recent-show-time{font:12px 'Space Mono',monospace;color:#888;margin-bottom:8px;letter-spacing:.04em}
+    .recent-show-img{display:block;width:100%!important;height:auto!important;aspect-ratio:1;margin-bottom:8px}
+    .recent-show-name{white-space:normal!important;font-size:14px!important;line-height:1.25}
+    .recent-show-meta{font-size:12px!important;color:#999!important;margin-top:2px!important}
+    @media(max-width:600px){.recent-shows-list{grid-template-columns:repeat(2,1fr)!important}}
   </style>
 </head>
 
 <body>
-
-  <!-- Page header -->
-  <header class="page-header">
-    <div class="page-header-eyebrow" id="pl-eyebrow">The Point 91 FM &middot; WCYT</div>
-    <h1>Live <strong>Playlist</strong></h1>
-    <p class="page-header-note">
-      Showing what's on air right now &mdash; recently played updates automatically.
-    </p>
-  </header>
 
   <!-- Widget mount point -->
   <main class="playlist-main">
@@ -447,7 +463,7 @@
     const _stationIdx = _s === '2' ? 1 : 0;
     if (_stationIdx === 1) {
       document.title = '2.0 Next Level of Radio \u2014 Live Playlist \u00b7 WCYT';
-      document.getElementById('pl-eyebrow').textContent = '2.0 Next Level of Radio \u00b7 WCYT';
+      var _e=document.getElementById('pl-eyebrow'); if(_e) _e.textContent = '2.0 Next Level of Radio \u00b7 WCYT';
     }
     WCYTPlaylist.init(null, null, document.getElementById('wcyt-full-widget'), _stationIdx);
   </script>
@@ -471,22 +487,22 @@
         el.innerHTML = '<div class="wcyt-loading" style="color:#555">No recent plays yet — check back soon.</div>';
         return;
       }
-      el.innerHTML = plays.map(s => `
+      el.innerHTML = plays.slice(0, 20).map(s => `
         <div class="recent-show-item">
+          <div class="recent-show-time">${escHtml(s.time)}</div>
           <img class="recent-show-img${s.artUrl ? '' : ' fallback'}"
             src="${escHtml(s.artUrl || FALLBACK_IMG)}" alt="${escHtml(s.artist)}"
             onerror="this.src='${FALLBACK_IMG}';this.classList.add('fallback')">
-          <div class="recent-show-info">
-            <div class="recent-show-name">${escHtml(s.artist)}</div>
-            <div class="recent-show-meta">${escHtml(s.title)}<span class="recent-show-station">${escHtml(s.time)}</span></div>
-          </div>
+          <div class="recent-show-name">${escHtml(s.artist)}</div>
+          <div class="recent-show-meta">${escHtml(s.title)}</div>
         </div>`).join('');
     }
 
     document.addEventListener('DOMContentLoaded', () => {
       // First render after widget has had a chance to load (one poll = 10s)
       setTimeout(renderRecentPlays, 1000);
-      setInterval(renderRecentPlays, 10_000);
+      var _ri = setInterval(renderRecentPlays, 10_000);
+      (window.__pageCleanup = window.__pageCleanup || []).push(function(){ clearInterval(_ri); });
     });
   </script>
 

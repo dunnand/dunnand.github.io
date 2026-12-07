@@ -19,7 +19,7 @@
       --mid:    #222222;
       --border: #333333;
       --muted:  #888888;
-      --accent: #c8102e;
+      --accent: #ffffff;
       --white:  #ffffff;
       --font:   'Space Grotesk', sans-serif;
     }
@@ -33,7 +33,7 @@
       background: var(--dark);
       color: var(--white);
       padding: 56px 32px 48px;
-      border-bottom: 3px solid var(--accent);
+      border-bottom: 1px solid #262626;
     }
     .page-header-eyebrow {
       font-size: 11px;
@@ -153,8 +153,8 @@
       width: 44px;
       height: 44px;
       border-radius: 10px;
-      background: rgba(200,16,46,.15);
-      border: 1px solid rgba(200,16,46,.25);
+      background: rgba(255,255,255,.15);
+      border: 1px solid rgba(255,255,255,.25);
       display: flex;
       align-items: center;
       justify-content: center;
@@ -191,7 +191,7 @@
     .sport-card {
       background: var(--mid);
       border: 1px solid var(--border);
-      border-top: 3px solid var(--accent);
+      border-top: 1px solid #262626;
       border-radius: 10px;
       padding: 24px 20px;
       text-align: center;
@@ -262,6 +262,14 @@
       .sports-blurb { padding: 24px 20px; }
       .yt-cta { padding: 24px 20px; }
     }
+  
+    /* flat, no boxes */
+    .stat-card,.feature-card,.info-card,.where-card,.sport-card,.episode-card,.team-card,.wcyt-full-now-card{background:none!important;border:none!important;border-top:1px solid #262626!important;border-radius:0!important;box-shadow:none!important}
+    .team-card{border-top:none!important}
+    .team-card:hover,.episode-card:hover,.sport-card:hover{transform:none!important}
+    .info-card-icon,.where-card-icon,.sport-card-icon{background:none!important;border:none!important;border-radius:0!important;padding:0}
+    .stat-card{text-align:left!important;padding-left:0!important}
+    .info-card,.where-card{padding-left:0!important;padding-right:0!important}
   </style>
 </head>
 
@@ -269,34 +277,10 @@
 
 
   <!-- Page header -->
-  <header class="page-header">
-    <div class="page-header-eyebrow">The Point 91 FM &middot; WCYT</div>
-    <h1>Spartan <strong>Sports</strong></h1>
-    <p>Live play-by-play coverage of Homestead High School athletics.</p>
-  </header>
 
   <main class="sports-main">
 
-    <!-- Latest broadcast -->
-    <section class="latest-broadcast">
-      <p class="section-label">Latest Broadcast</p>
-      <div class="video-wrap">
-        <!-- Update LATEST_VIDEO_ID after each game -->
-        <iframe
-          id="sports-video"
-          src="https://www.youtube.com/embed/O5gEje1oZeg?rel=0"
-          title="Latest WCYT Sports Broadcast"
-          allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
-          allowfullscreen>
-        </iframe>
-      </div>
-      <div class="video-caption">
-        <span>Watch the latest game broadcast from WCYT Sports</span>
-        <a href="https://www.youtube.com/channel/UCDxOxuNn8Sh9jSBjD7MJeLA" target="_blank" rel="noopener">All broadcasts &rarr;</a>
-      </div>
-    </section>
-
-    <!-- About WCYT Sports -->
+<!-- About WCYT Sports -->
     <section class="sports-blurb">
       <h2>The Voice of Homestead Athletics</h2>
       <p>
@@ -349,9 +333,9 @@
     <section>
       <p class="section-label">Sports We Cover</p>
       <div class="sports-grid">
-        <div class="sport-card"><span class="sport-card-icon">🏈</span>Football</div>
-        <div class="sport-card"><span class="sport-card-icon">🏀</span>Basketball</div>
-        <div class="sport-card"><span class="sport-card-icon">🏐</span>Volleyball</div>
+        <div class="sport-card">Football</div>
+        <div class="sport-card">Basketball</div>
+        <div class="sport-card">Volleyball</div>
       </div>
     </section>
 

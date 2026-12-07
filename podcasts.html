@@ -18,7 +18,7 @@
       --dark:   #111111;
       --mid:    #1a1a1a;
       --border: #222222;
-      --accent: #c8102e;
+      --accent: #ffffff;
       --muted:  #888888;
       --white:  #ffffff;
       --font:   'Space Grotesk', sans-serif;
@@ -60,7 +60,7 @@
       background: var(--black);
       color: var(--white);
       padding: 48px 32px 40px;
-      border-bottom: 3px solid var(--accent);
+      border-bottom: 1px solid #262626;
     }
     .page-header-eyebrow {
       font-size: 11px;
@@ -199,7 +199,7 @@
       gap: 6px;
       padding: 9px 18px;
       background: var(--accent);
-      color: var(--white);
+      color: #000;
       border-radius: 6px;
       font-size: 13px;
       font-weight: 700;
@@ -261,7 +261,7 @@
       border-radius: 6px;
       transition: background .2s, color .2s;
     }
-    .episode-listen:hover { background: var(--accent); color: var(--white); }
+    .episode-listen:hover { background: var(--accent); color: #000; }
 
     /* ── Loading / error ── */
     .ep-loading, .ep-error {
@@ -290,6 +290,14 @@
       .featured-art { width: 80px; height: 80px; }
       .episode-listen { display: none; }
     }
+  
+    /* flat, no boxes */
+    .stat-card,.feature-card,.info-card,.where-card,.sport-card,.episode-card,.team-card,.wcyt-full-now-card{background:none!important;border:none!important;border-top:1px solid #262626!important;border-radius:0!important;box-shadow:none!important}
+    .team-card{border-top:none!important}
+    .team-card:hover,.episode-card:hover,.sport-card:hover{transform:none!important}
+    .info-card-icon,.where-card-icon,.sport-card-icon{background:none!important;border:none!important;border-radius:0!important;padding:0}
+    .stat-card{text-align:left!important;padding-left:0!important}
+    .info-card,.where-card{padding-left:0!important;padding-right:0!important}
   </style>
 </head>
 
@@ -422,5 +430,6 @@
       });
   </script>
 
+  <script src="/nav.js"></script>
 </body>
 </html>

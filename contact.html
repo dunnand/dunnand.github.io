@@ -19,7 +19,7 @@
       --mid:    #222222;
       --border: #333333;
       --muted:  #888888;
-      --accent: #c8102e;
+      --accent: #ffffff;
       --white:  #ffffff;
       --font:   'Space Grotesk', sans-serif;
     }
@@ -33,7 +33,7 @@
       background: var(--dark);
       color: var(--white);
       padding: 56px 32px 48px;
-      border-bottom: 3px solid var(--accent);
+      border-bottom: 1px solid #262626;
     }
     .page-header-eyebrow {
       font-size: 11px;
@@ -88,8 +88,8 @@
       width: 44px;
       height: 44px;
       border-radius: 10px;
-      background: rgba(200,16,46,.15);
-      border: 1px solid rgba(200,16,46,.25);
+      background: rgba(255,255,255,.15);
+      border: 1px solid rgba(255,255,255,.25);
       display: flex;
       align-items: center;
       justify-content: center;
@@ -163,7 +163,7 @@
 
     .form-submit {
       background: var(--accent);
-      color: var(--white);
+      color: #000;
       font-family: var(--font);
       font-size: 15px;
       font-weight: 700;
@@ -178,8 +178,8 @@
 
     .form-success {
       display: none;
-      background: rgba(200,16,46,.1);
-      border: 1px solid rgba(200,16,46,.3);
+      background: rgba(255,255,255,.1);
+      border: 1px solid rgba(255,255,255,.3);
       border-radius: 8px;
       padding: 16px 20px;
       font-size: 14px;
@@ -202,17 +202,25 @@
     @media (max-width: 480px) {
       .page-header { padding: 36px 20px 32px; }
     }
+  
+    /* flat, no boxes */
+    .stat-card,.feature-card,.info-card,.where-card,.sport-card,.episode-card,.team-card,.wcyt-full-now-card{background:none!important;border:none!important;border-top:1px solid #262626!important;border-radius:0!important;box-shadow:none!important}
+    .team-card{border-top:none!important}
+    .team-card:hover,.episode-card:hover,.sport-card:hover{transform:none!important}
+    .info-card-icon,.where-card-icon,.sport-card-icon{background:none!important;border:none!important;border-radius:0!important;padding:0}
+    .stat-card{text-align:left!important;padding-left:0!important}
+    .info-card,.where-card{padding-left:0!important;padding-right:0!important}
+  
+    /* underline-only fields */
+    .form-field input,.form-field select,.form-field textarea{background:transparent!important;border:none!important;border-bottom:1px solid #444!important;border-radius:0!important;padding-left:0!important;padding-right:0!important;box-shadow:none!important}
+    .form-field input:focus,.form-field select:focus,.form-field textarea:focus{border-bottom-color:#fff!important;outline:none!important}
+    .form-field input::placeholder,.form-field textarea::placeholder{color:#777}
   </style>
 </head>
 
 <body>
 
   <!-- Page header -->
-  <header class="page-header">
-    <div class="page-header-eyebrow">The Point 91 FM &middot; WCYT</div>
-    <h1>Get in <strong>Touch</strong></h1>
-    <p>Song requests, shoutouts, or general inquiries — we'd love to hear from you.</p>
-  </header>
 
   <main class="contact-main">
 
