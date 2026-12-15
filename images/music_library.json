@@ -2706,6 +2706,18 @@
 },
 {
 "artist": "Alex G",
+"title": "Ain't It Easy",
+"album": "God Save the Animals",
+"year": 2022,
+"station": "WCYT",
+"files": [
+"AlexG-23"
+],
+"fact": "\"Ain't It Easy\" appears on Alex G's 2022 album God Save the Animals, a record where he uses the idea of \"God\" as a general stand-in for faith and connection rather than any specific religion. Critics have described the song's outlook as one of persistent hope and acceptance of uncertainty, fitting the album's overall arc from hardship toward endurance.",
+"source": "https://northerntransmissions.com/alex-g-god-save-the-animals"
+},
+{
+"artist": "Alex G",
 "title": "Bobby",
 "album": "Rocket",
 "year": 2017,
@@ -2835,6 +2847,18 @@
 ],
 "fact": "\"Judge\" is from Rocket, the 2017 album Alex G released on Domino under the name (Sandy) Alex G. It is a compact track, about two and a half minutes long, on a 14-song record.",
 "source": "https://en.wikipedia.org/wiki/Rocket_(Alex_G_album)"
+},
+{
+"artist": "Alex G",
+"title": "June Guitar",
+"album": "Headlights",
+"year": 2025,
+"station": "WCYT",
+"files": [
+"AlexG-27"
+],
+"fact": "\"June Guitar\" is a single from (Sandy) Alex G's 2025 album Headlights, his first release on a major label after a decade of putting out music independently and through Domino. The track was co-produced by Alex G and Jacob Portrait, bassist for Unknown Mortal Orchestra, and Alex G performed it live on The Tonight Show Starring Jimmy Fallon around the album's release.",
+"source": "https://www.jambase.com/article/alex-g-june-guitar-fallon"
 },
 {
 "artist": "Alex G",
@@ -3422,8 +3446,8 @@
 "files": [
 "ALTJ-05"
 ],
-"fact": null,
-"source": null
+"fact": "\"Breezeblocks\" is from alt-J's debut album, An Awesome Wave (2012). The band formed while its members were students at the University of Leeds. The album won the 2012 Mercury Prize, a major UK award, and a breezeblock is a lightweight concrete building block common in Britain.",
+"source": "https://leeds.ac.uk/news/article/3318/alt-j-win-mercury-prize"
 },
 {
 "artist": "Alt J",
@@ -5703,8 +5727,8 @@
 "files": [
 "AnimalCollective-07"
 ],
-"fact": null,
-"source": null
+"fact": "\"Gem & I\" is on Animal Collective's 2023 album Isn't It Now?, released on Domino. The band had been playing the song live since 2019, and it was the last single before the album came out on September 29, 2023. The album was recorded in Brooklyn with producer Russell Elevado.",
+"source": "https://en.wikipedia.org/wiki/Isn%27t_It_Now%3F"
 },
 {
 "artist": "Animal Collective",
@@ -8709,8 +8733,8 @@
 "BadBrains-01",
 "BadBrains-03"
 ],
-"fact": null,
-"source": null
+"fact": "I Against I was released on SST Records on November 21, 1986, and was recorded at Long View Farm with producer Ron Saint Germain. It blends hardcore punk with funk, soul, reggae and metal. It is the band's best-selling album, and Jeff Buckley later covered the title track in 1992.",
+"source": "https://en.wikipedia.org/wiki/I_Against_I"
 },
 {
 "artist": "Bad Brains",
@@ -20181,8 +20205,8 @@
 "files": [
 "BONI-03"
 ],
-"fact": null,
-"source": null
+"fact": "\"Blood Bank\" is the title track of Bon Iver's 2009 EP, which Justin Vernon produced himself. It was recorded over about 18 months at five places, including a hunting lodge in Wisconsin, a Montreal apartment and a house in Eau Claire. The EP entered the Billboard 200 at No. 16 and reached No. 1 on the UK Indie Chart.",
+"source": "https://en.wikipedia.org/wiki/Blood_Bank_(EP)"
 },
 {
 "artist": "Bon Iver",
@@ -25502,8 +25526,8 @@
 "files": [
 "CARIBOU-02"
 ],
-"fact": null,
-"source": null
+"fact": "\"Silver\" is track 2 on Caribou's 2014 album Our Love, written and produced by Dan Snaith. David Wrench mixed the album. It was shortlisted for the 2015 Polaris Music Prize and nominated for a Grammy for Best Dance/Electronic Album.",
+"source": "https://en.wikipedia.org/wiki/Our_Love_(Caribou_album)"
 },
 {
 "artist": "Caribou",
@@ -25790,8 +25814,8 @@
 "files": [
 "CarolinePolachek-"
 ],
-"fact": null,
-"source": null
+"fact": "\"Dang\" samples a viral 2020 video of Polachek yelling at geese in London's Hyde Park, and the single's cover art shows her arm painted like a mute swan. It also includes a giggle from co-producer Danny L Harle's baby daughter. Polachek debuted it on The Late Show with Stephen Colbert in October 2023, performing it as a classroom-style lecture with slides.",
+"source": "https://en.wikipedia.org/wiki/Dang_(song)"
 },
 {
 "artist": "Caroline Polachek",
@@ -38242,8 +38266,8 @@
 "files": [
 "DEERHUNTER-22"
 ],
-"fact": null,
-"source": null
+"fact": "\"Cryptograms\" is the title track of Deerhunter's 2007 album on the Kranky label. The band's first attempt to record it in New York didn't work out, so they went back to a Georgia studio and made the album in two separate sessions. That gave the record two different moods: the first half is hazy and ambient, and the second half is more pop-leaning.",
+"source": "https://en.wikipedia.org/wiki/Cryptograms_(album)"
 },
 {
 "artist": "Deerhunter",
@@ -48182,8 +48206,8 @@
 "files": [
 "FaithNoMore-00"
 ],
-"fact": null,
-"source": null
+"fact": "Faith No More recorded \"We Care a Lot\" three times. The 1985 original was one of the first five songs finished for their debut album, recorded at Prairie Sun Studios in California. A 1987 re-recording with updated lyrics became the lead single from Introduce Yourself and reached No. 53 on the UK Singles Chart. MC Hammer's 1990 song \"Pray\" also interpolates it.",
+"source": "https://en.wikipedia.org/wiki/We_Care_a_Lot_(song)"
 },
 {
 "artist": "Fake Names",
@@ -50312,8 +50336,8 @@
 "files": [
 "FLEETF-07"
 ],
-"fact": null,
-"source": null
+"fact": "\"Bedouin Dress\" is track 2 on Fleet Foxes' second album, Helplessness Blues (2011). It features Alina To on violin. The album was recorded at several studios, including Reciprocal Recording in Seattle and Dreamland Studios in West Hurley, New York, and was co-produced by Phil Ek. It reached No. 4 on the US Billboard 200 and No. 2 in the UK.",
+"source": "https://en.wikipedia.org/wiki/Helplessness_Blues"
 },
 {
 "artist": "Fleet Foxes",
@@ -66936,8 +66960,8 @@
 "files": [
 "JAYS-04"
 ],
-"fact": null,
-"source": null
+"fact": "\"One More Time, Please\" is on Everybody Works (2017), the debut album by Jay Som, the project of Oakland songwriter Melina Duterte. She says it was the last song she wrote for the album and her favorite. She deliberately paired an upbeat sound with sadder lyrics, meaning it as a reminder to keep your head up and move forward.",
+"source": "https://www.thelineofbestfit.com/features/track-by-track/track-by-track-jay-som-on-everybody-works"
 },
 {
 "artist": "Jay Som",
@@ -81759,8 +81783,8 @@
 "files": [
 "LOW-16"
 ],
-"fact": null,
-"source": null
+"fact": "\"Disarray\" is on Double Negative, Low's twelfth studio album, released on Sub Pop on September 14, 2018. The album was made with producer BJ Burton, who helped give it a heavily distorted, glitchy sound. The song was released as a single in August 2018.",
+"source": "https://en.wikipedia.org/wiki/Double_Negative_(album)"
 },
 {
 "artist": "Low",
@@ -82582,8 +82606,8 @@
 "files": [
 "LUCYD-06"
 ],
-"fact": null,
-"source": null
+"fact": "\"Next of Kin\" was the third single from Lucy Dacus's second album, Historian, released February 13, 2018. Dacus and her band recorded the album in one week in March 2017 in Nashville. She co-produced it with Jacob Blizard and Collin Pastore. Paste magazine named Historian its No. 1 album of 2018.",
+"source": "https://en.wikipedia.org/wiki/Historian_(album)"
 },
 {
 "artist": "Lucy Dacus",
@@ -87748,8 +87772,8 @@
 "files": [
 "MGMT-12"
 ],
-"fact": null,
-"source": null
+"fact": "Ben Goldwasser said the song's refrain was originally \"me and my girl\", but the band found that \"so boring and cheesy\" that they changed it to \"me and Michael\". The 2018 music video jokingly claims MGMT lifted the song from the Filipino band True Faith. In reality MGMT invited True Faith to record their own version, \"Ako at si Michael\", and to appear in the video. It was the fourth single from Little Dark Age.",
+"source": "https://en.wikipedia.org/wiki/Me_and_Michael"
 },
 {
 "artist": "MGMT",
@@ -94636,8 +94660,8 @@
 "NickCaveBadSeeds-05",
 "NickCaveTheBadSeeds-12"
 ],
-"fact": null,
-"source": null
+"fact": "\"Into My Arms\" was the lead single from The Boatman's Call, released in January 1997. It was recorded at Sarm West and Abbey Road in London and produced by Flood and the Bad Seeds. The arrangement is only piano and electric bass. It was nominated for Single of the Year at the 1997 ARIA Awards, and Mojo ranked it No. 2 among Cave's greatest songs.",
+"source": "https://en.wikipedia.org/wiki/Into_My_Arms"
 },
 {
 "artist": "Nick Cave & the Bad Seeds",
@@ -95286,8 +95310,8 @@
 "files": [
 "NiluferYanya-02"
 ],
-"fact": null,
-"source": null
+"fact": "\"the dealer\" opens Nilüfer Yanya's second album, PAINLESS (2022), and was the album's final single, released four days before the album. It was written by Yanya with producers Will Archer and Jazzi Bobbi, and Ellis Dupuy plays drums on it.",
+"source": "https://en.wikipedia.org/wiki/Painless_(album)"
 },
 {
 "artist": "Nilufer Yanya",
@@ -101267,8 +101291,8 @@
 "files": [
 "PERFUMEG-01"
 ],
-"fact": null,
-"source": null
+"fact": "\"Queen\" was the first single from Perfume Genius's 2014 album Too Bright, released on Matador. The album was produced by Adrian Utley of Portishead, working with Ali Chant. The song has since turned up in TV shows including Mr. Robot and The Great.",
+"source": "https://en.wikipedia.org/wiki/Too_Bright"
 },
 {
 "artist": "Perfume Genius",
@@ -107527,8 +107551,8 @@
 "files": [
 "RADIOHEAD-54"
 ],
-"fact": null,
-"source": null
+"fact": "\"A Wolf at the Door\" closes Radiohead's 2003 album Hail to the Thief, and its alternate title is \"It Girl. Rag Doll.\" Most of the album was recorded in about two weeks at Ocean Way Recording in Hollywood, with producer Nigel Godrich.",
+"source": "https://en.wikipedia.org/wiki/Hail_to_the_Thief"
 },
 {
 "artist": "Radiohead",
@@ -115101,8 +115125,8 @@
 "SAULT-08",
 "Sault-02"
 ],
-"fact": null,
-"source": null
+"fact": "\"Wildfires\" is on SAULT's third album, Untitled (Black Is), which came out on June 19, 2020 and was produced by Inflo. SAULT is a largely anonymous British collective that has released its music with very little publicity. NPR Music named this album its No. 1 album of 2020, and The Guardian ranked it fifth on its best-of-year list.",
+"source": "https://en.wikipedia.org/wiki/Untitled_(Black_Is)"
 },
 {
 "artist": "Savage Garden",
@@ -122912,8 +122936,8 @@
 "files": [
 "Spoon-37"
 ],
-"fact": null,
-"source": null
+"fact": "\"The Hardest Cut\" was the lead single from Spoon's album Lucifer on the Sofa. The band released it on October 28, 2021, the same day they announced the album. It was written by Britt Daniel and Alex Fischel and produced by Mark Rankin with the band. The album was recorded in Austin, Texas, and Los Angeles.",
+"source": "https://en.wikipedia.org/wiki/Lucifer_on_the_Sofa"
 },
 {
 "artist": "Spoon",
@@ -132057,8 +132081,8 @@
 "files": [
 "ANTLERS-15"
 ],
-"fact": null,
-"source": null
+"fact": "\"I Don't Want Love\" is the opening track of Burst Apart, the 2011 album by the Brooklyn band The Antlers. It was the follow-up to their well-reviewed 2009 album Hospice, and Frenchkiss released it.",
+"source": "https://en.wikipedia.org/wiki/Burst_Apart"
 },
 {
 "artist": "The Antlers",
@@ -144591,8 +144615,8 @@
 "files": [
 "MAGNETICF-27"
 ],
-"fact": null,
-"source": null
+"fact": "This short song (about 1:55) is on 69 Love Songs, the 1999 three-volume album by The Magnetic Fields with 69 tracks. Songwriter Stephin Merritt wrote each track in a different style, and this one is a folk pastiche with a title in Scots dialect.",
+"source": "https://en.wikipedia.org/wiki/69_Love_Songs"
 },
 {
 "artist": "The Magnetic Fields",
@@ -166323,8 +166347,8 @@
 "files": [
 "WOLFP-01"
 ],
-"fact": null,
-"source": null
+"fact": "\"Yulia\" is track 10 on Wolf Parade's third album, Expo 86, and was written by Dan Boeckner. The album was recorded in 2009 at Hotel2Tango in Montreal, Quebec. Howard Bilerman recorded and mixed it there.",
+"source": "https://en.wikipedia.org/wiki/Expo_86_(album)"
 },
 {
 "artist": "Wonders",
